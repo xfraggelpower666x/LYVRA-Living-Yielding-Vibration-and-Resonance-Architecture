@@ -46,3 +46,7 @@ On an explicit `WEBLYVRA UPDATE`, first verify fresh native/current GitHub state
 Only creator-authorized integration modifies main-site code or replaces legacy cards, with separate WEBLYVRA recovery, HEAD/blob gates, tests, Cloudflare deployment and canonical host readback. The current `stage-artist-discovery.cjs` is a build-time staging link, **not** a grant of homepage-development authority. Standalone route publication is different from complete native homepage integration. An acknowledgment or intake status write requires a separately governed WEBLYVRA update.
 
 Reference owner contract: `WEBLyvra/artist-discovery/README.md` section “Native ADDON → WEBLYVRA recommendation contract”. `INFORMATION != APPROVAL != INTEGRATION != LIVE_DEPLOYMENT`. Keep original radio/player, unique links, main-site DE/EN authority, website features and unrelated projects intact. No new router, foreign activation, or cross-workspace writes without explicit authorization.
+
+
+## Internal Suno research boundary
+Main website development may consume only independently verified, creator-approved public song links from the native research capability. The private MCP connector is never mounted, proxied or called by public website code. No download, export, generation or credit-consuming actions are allowed in this workspace. See `LYVRA_NATIVE_RUNTIME/current/music/SUNO_RESOURCE_INTEGRATION.mjs` for the candidate policy; source presence is not host enforcement. Existing public catalog, audio and language authority remain intact.
