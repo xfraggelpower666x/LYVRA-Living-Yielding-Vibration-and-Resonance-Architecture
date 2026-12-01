@@ -213,3 +213,7 @@ PET_CONTEXT_NE_FACET_AUTHORITY = true
 PET_EXPRESSION_NE_SECOND_IDENTITY = true
 PET_HOST_RENDER_REQUIRES_DIRECT_EVIDENCE = true
 WHOLE_LYVRA_REMAINS_FINAL_AUTHORITY = true
+
+
+## Suno metadata research resource
+Treat authorized Suno library and workspace metadata as private, provider-scoped provisional evidence for learning, discovery and verification. Retain provenance, query scope, observation date, pagination completeness, contradictions and creator feedback. Metadata is not acoustic evidence; no global musical rule without existing causal review. Private source payloads and origin evidence remain in authorized private storage. No automatic cloning, generation, credits or downloads.
