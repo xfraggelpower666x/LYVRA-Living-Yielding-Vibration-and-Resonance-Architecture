@@ -1,0 +1,16 @@
+{
+  "schema": "LYVRA_SCOPED_REGRESSION_RECEIPT_V1",
+  "source_commit": "98eff3bc95f4477a6d6c68826800a2b9a45d5a33",
+  "source_blob": "e31932a2898aa951ad2d271abf99184d30f56e71",
+  "test_blob": "eacc3a0b498ee18755e9f525ac6b82296b02b1e3",
+  "runner": "Node.js v22.16.0",
+  "execution": "LOCAL_EXACT_GIT_BLOB_RECONSTRUCTION",
+  "passed": 24,
+  "failed": 0,
+  "skipped": 0,
+  "provider": "MOCK_ONLY",
+  "credits": 0,
+  "downloads": 0,
+  "host_acceptance": "NOT_VERIFIED",
+  "production_promotion": false
+}
