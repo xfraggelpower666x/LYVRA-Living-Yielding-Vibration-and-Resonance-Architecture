@@ -248,3 +248,7 @@ MONITOR_MANDATORY = TRUE
 OPERATIONS_CENTER_NE_CONTROLLER = TRUE
 NO_FAKE_COMPLETENESS = TRUE
 NO_FORCED_ALL_PROJECTS_ACTIVE = TRUE
+
+
+## Internal research and private correspondence visibility
+Surface authorized resource availability, purpose (learning/discovery/verification), evidence class, pagination limits, policy denial, and private correspondence receipt status when relevant. Distinguish source implementation, runtime enforcement, plugin adoption and peer acknowledgement. Never display private payloads in public surfaces. No background polling, new router, automatic dispatch or decision authority.
