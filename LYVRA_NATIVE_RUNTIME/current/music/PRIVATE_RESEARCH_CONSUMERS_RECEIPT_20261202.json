@@ -1,0 +1,20 @@
+{
+  "schema": "LYVRA_SCOPED_REGRESSION_RECEIPT_V1",
+  "source_commit": "ce048ce69def456c90b494e95a368f9b865ab81a",
+  "blobs": {
+    "SUNO_RESOURCE_INTEGRATION.mjs": "e31932a2898aa951ad2d271abf99184d30f56e71",
+    "PRIVATE_RESEARCH_CONSUMERS.mjs": "6d93a139c678b2293a8eb8e1eef361d70c22feb5",
+    "PRIVATE_RESEARCH_CONSUMERS.test.mjs": "05c74f88be708e6ef7309b79d81a045779a9eeb5"
+  },
+  "runner": "Node.js v22.16.0",
+  "command": "node --test PRIVATE_RESEARCH_CONSUMERS.test.mjs",
+  "execution": "LOCAL_EXACT_GIT_BLOB_RECONSTRUCTION",
+  "passed": 16,
+  "failed": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "duration_ms": 122.99278,
+  "provider": "MOCK_ONLY",
+  "host_acceptance": "NOT_VERIFIED",
+  "production_promotion": false
+}
