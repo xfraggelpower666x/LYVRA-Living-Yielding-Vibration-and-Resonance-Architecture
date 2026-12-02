@@ -1,0 +1,82 @@
+{
+  "status": "RELEASE_VERIFIED_DEVELOPMENT_CANDIDATE",
+  "maintainer": "LYVRA",
+  "sourceCommit": "0fbbc554e0e1d135c3b3101f286e88dde02c9243",
+  "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
+  "pluginId": "plugin_asdk_app_6b08c6cae0348191a9d796cecb409a45",
+  "releaseId": "pluginrel_6b0f8c4df99c819196e1b84ccd6c16ab",
+  "version": "1.0.3",
+  "previousVersion": "1.0.2",
+  "appBinding": {
+    "apps": {
+      "dev-6b08c6cae0348191a9d796cecb409a45": {
+        "id": "asdk_app_6b08c6cae0348191a9d796cecb409a45"
+      }
+    }
+  },
+  "displayName": "Lyv.Kai. – SUNO – MCP",
+  "scope": "USER",
+  "discoverability": "PRIVATE",
+  "skills": [
+    "skills/lyvkai-audio-analytics/SKILL.md",
+    "skills/lyvkai-continuous-guidance/SKILL.md",
+    "skills/lyvkai-music-memory/SKILL.md",
+    "skills/lyvkai-speech-design/SKILL.md",
+    "skills/lyvkai-studio2/SKILL.md",
+    "skills/lyvra-suno-provider-intelligence/SKILL.md",
+    "skills/lyvra-suno-safe-connect/SKILL.md",
+    "skills/lyvra-suno-skill-integration/SKILL.md",
+    "skills/lyvra-suno-track-design/SKILL.md",
+    "skills/lyvra-suno-visual-copy-center/SKILL.md",
+    "skills/lyvra-suno-visual-guide/SKILL.md"
+  ],
+  "carriers": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-music-memory/SKILL.md",
+      "blob": "e4bb43d93919d8d450874ca78be1883f707a12c3",
+      "releasePath": "skills/lyvkai-music-memory/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-speech-design/SKILL.md",
+      "blob": "eb7b784197ce3870f0e1b3cc2196c4bcbb6abe52",
+      "releasePath": "skills/lyvkai-speech-design/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-studio2/SKILL.md",
+      "blob": "57529cd5de1731b66d0a080916b32a4d1ecd6984",
+      "releasePath": "skills/lyvkai-studio2/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-audio-analytics/SKILL.md",
+      "blob": "704bb07f481a89397f086e3a0e49dbb2c075b103",
+      "releasePath": "skills/lyvkai-audio-analytics/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-continuous-guidance/SKILL.md",
+      "blob": "0b52adb07baca5977da8656f36e10aa82a369255",
+      "releasePath": "skills/lyvkai-continuous-guidance/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-provider-intelligence/SKILL.md",
+      "blob": "923b79a70d3358b5f74f8add9b457e2e42e14348",
+      "releasePath": "skills/lyvra-suno-provider-intelligence/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-visual-guide/SKILL.md",
+      "blob": "ef7442323bb37233d4885dd208b1e36e81743b3a",
+      "releasePath": "skills/lyvra-suno-visual-guide/SKILL.md",
+      "exact": true
+    }
+  ],
+  "hostAcceptance": "PENDING",
+  "productionPromotion": false,
+  "testReceipt": "LYVRA_NATIVE_RUNTIME/development/practical/CONTINUOUS_GUIDANCE_TEST_RECEIPT.json",
+  "testReceiptIndependentExecutionEvidence": "PENDING_RECONCILIATION",
+  "backup": "backup/lyvra-pre-guidance-release-closure-20261202-0fbbc55"
+}
