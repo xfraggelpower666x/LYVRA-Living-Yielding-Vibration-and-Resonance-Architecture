@@ -1,0 +1,70 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "398bb6ba3a55818979bdcf7596c1d3147f8b6de9",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_010_RECEIPT_20261202.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 48,
+  "additional_matches": [
+    {
+      "index": 40,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/ADDITIVE_MUSIC_FACET_EVOLUTION_CONTRACT.md",
+      "expected": "124e8292a588ed911e6a0e946f6f31fa70688e1b",
+      "observed": "124e8292a588ed911e6a0e946f6f31fa70688e1b",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    },
+    {
+      "index": 41,
+      "path": "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md",
+      "expected": "fe4c2073d8fba2524991d06ece9344e90921d254",
+      "observed": "fe4c2073d8fba2524991d06ece9344e90921d254",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    },
+    {
+      "index": 42,
+      "path": "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md",
+      "expected": "13b3526ba5de15d5f5a6e1d80021c75663084303",
+      "observed": "13b3526ba5de15d5f5a6e1d80021c75663084303",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    },
+    {
+      "index": 43,
+      "path": "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json",
+      "expected": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
+      "observed": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    },
+    {
+      "index": 44,
+      "path": "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json",
+      "expected": "9625823d27bed9d8fc99f468fdf9150dc937b798",
+      "observed": "9625823d27bed9d8fc99f468fdf9150dc937b798",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    },
+    {
+      "index": 45,
+      "path": "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json",
+      "expected": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
+      "observed": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    },
+    {
+      "index": 46,
+      "path": "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md",
+      "expected": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
+      "observed": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    },
+    {
+      "index": 47,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md",
+      "expected": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
+      "observed": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
+      "source_commit": "ccb410c0338e43c93c8b21514313d7464fe5165e"
+    }
+  ],
+  "next_index": 48,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false
+}
