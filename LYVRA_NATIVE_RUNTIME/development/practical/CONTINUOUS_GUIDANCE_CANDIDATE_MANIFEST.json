@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "b0f6512ce73e508a67460c75ba3d957917e5c5f7",
+  "sourceCommit": "a6c84f699dd60201e50c3e30d9830fb2f336858b",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b104ace06248191b45dae9a2af3b259",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -144,6 +144,16 @@
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_HOST_ACCEPTANCE_IMPORTED_RECEIPT.json",
       "gitBlobSha1": "b56fb6a8ffc537a7dde252a174cf3713888d1fb0",
       "utf8Length": 1371
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_OVERLAY.json",
+      "gitBlobSha1": "8e5cbc158ec172f698c3c17fbdd6a59a6fcb3720",
+      "utf8Length": 26467
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_CANDIDATE.json",
+      "gitBlobSha1": "fd33c578cef63e957be58d7a8be9f8890d859c35",
+      "utf8Length": 3213
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
@@ -239,7 +249,7 @@
     }
   },
   "releaseReadiness": {
-    "status": "SOURCE_DELTA_VERIFIED_PUBLICATION_NOT_AUTHORIZED",
+    "status": "ASSEMBLED_OVERLAY_VERIFIED_NOT_PUBLISHED",
     "baseRelease": "1.0.4",
     "baseReleaseId": "pluginrel_6b104ace06248191b45dae9a2af3b259",
     "changedSkills": [
@@ -267,8 +277,20 @@
     "installedReleaseUnchanged": true,
     "hostAcceptance": "PARTIAL",
     "productionPromotion": false,
-    "packageAssembly": "NOT_PERFORMED",
+    "packageAssembly": "SIX_FILE_UTF8_OVERLAY_STORED_AND_EXACT_READBACK",
     "pythonExecuted": false,
-    "windows": "HOLD"
+    "windows": "HOLD",
+    "candidateVersion": "1.0.5",
+    "candidateReceipt": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_CANDIDATE.json",
+      "blob": "fd33c578cef63e957be58d7a8be9f8890d859c35"
+    },
+    "assembledOverlay": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_OVERLAY.json",
+      "blob": "8e5cbc158ec172f698c3c17fbdd6a59a6fcb3720"
+    },
+    "unchangedFileByteParity": "NOT_PROVEN",
+    "catalogueTransport": "914_BYTE_DIFFERENCE_CONSISTENT_WITH_CRLF_EXCLUDED_FROM_DELTA",
+    "releaseAuthorization": false
   }
 }
