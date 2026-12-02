@@ -15,7 +15,7 @@ export function inspect(d,discovery){
  if(!d||typeof d!=='object')return {status:'HOLD',errors:['DRAFT_REQUIRED']};
  for(const [k,n] of Object.entries(LIMITS)){const v=d[k]??'';if(typeof v!=='string'){errors.push('TYPE_'+k);continue;}counts[k]=v.length;if(v.length>n)errors.push('LIMIT_'+k);}
  for(const k of ['title','extended','style','lyrics'])if(typeof d[k]!=='string'||!d[k].trim())errors.push('REQUIRED_'+k);
- if(typeof d.title==='string'&&!/^[A-Za-z0-9]+(?:[ -][A-Za-z0-9]+)*$/.test(d.title))errors.push('TITLE_CHARACTERS');
+ if(typeof d.title==='string'&&!/^[A-Za-z0-9]+(?:(?: +| *- *)[A-Za-z0-9]+)*$/.test(d.title))errors.push('TITLE_CHARACTERS');
  if(d.mode!=='custom')errors.push('CUSTOM_REQUIRED');
  if(!discovery?.revision||d.discoveryRevision!==discovery.revision)errors.push('DISCOVERY_STALE');
  if(!Array.isArray(discovery?.models)||!discovery.models.some(m=>typeof d.modelId==='string'&&d.modelId.length>0&&m?.id===d.modelId&&m?.can_use===true))errors.push('MODEL_NOT_VERIFIED');
