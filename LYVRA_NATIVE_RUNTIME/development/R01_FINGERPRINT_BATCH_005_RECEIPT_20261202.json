@@ -1,0 +1,134 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "source_commit": "0ed70e706fd9d997d33e42d5c9d7a3c9946a6ec6",
+  "registry_blob": "36ca92fda1b900ca3038ffd99161f14872e0512c",
+  "registered": 307,
+  "verified": 20,
+  "scope": "indices 0 through 19 on immutable source commit; direct readbacks observed in preceding conversation turns",
+  "matches": [
+    {
+      "index": 0,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/README.md",
+      "expected": "9f30633b000e013e1cd8982360845457a345daf1",
+      "observed": "9f30633b000e013e1cd8982360845457a345daf1"
+    },
+    {
+      "index": 1,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/SKILL.md",
+      "expected": "fc44b7f9d8f3921e584cc9c019aaf956b21b3f31",
+      "observed": "fc44b7f9d8f3921e584cc9c019aaf956b21b3f31"
+    },
+    {
+      "index": 2,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/START.html",
+      "expected": "3bc6a32b3ffa34144fdf93950bc9984545f8b5e5",
+      "observed": "3bc6a32b3ffa34144fdf93950bc9984545f8b5e5"
+    },
+    {
+      "index": 3,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/charts.html",
+      "expected": "8e16c26bab7a06756bb97e61d1f8089b09ca8e5f",
+      "observed": "8e16c26bab7a06756bb97e61d1f8089b09ca8e5f"
+    },
+    {
+      "index": 4,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/companion.js",
+      "expected": "6fcc0c6dcfff0c1dd21d187c188316240f58e2cc",
+      "observed": "6fcc0c6dcfff0c1dd21d187c188316240f58e2cc"
+    },
+    {
+      "index": 5,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/ui-template.html",
+      "expected": "5cb1905caa1596e69b16ebe150b3354fa4c639bf",
+      "observed": "5cb1905caa1596e69b16ebe150b3354fa4c639bf"
+    },
+    {
+      "index": 6,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/visual-daemon.html",
+      "expected": "2408b2eec314bc932f62c8edd3b4a808edc47cf8",
+      "observed": "2408b2eec314bc932f62c8edd3b4a808edc47cf8"
+    },
+    {
+      "index": 7,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/visualform-menu.html",
+      "expected": "59ac869b9a22bef3a4f4ac56272139498b85da17",
+      "observed": "59ac869b9a22bef3a4f4ac56272139498b85da17"
+    },
+    {
+      "index": 8,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/scripts/render_ui.py",
+      "expected": "a0480a9e17aa85d1d6cc0ef869dae3ce47b40dec",
+      "observed": "a0480a9e17aa85d1d6cc0ef869dae3ce47b40dec"
+    },
+    {
+      "index": 9,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/scripts/render_whole_lyvra.py",
+      "expected": "dce5036c923814ed556a97a1a4a03aa74a34498c",
+      "observed": "dce5036c923814ed556a97a1a4a03aa74a34498c"
+    },
+    {
+      "index": 10,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/view.example.json",
+      "expected": "3e002118fab7ee90bd64d2685c4d7b2b598c2b79",
+      "observed": "3e002118fab7ee90bd64d2685c4d7b2b598c2b79"
+    },
+    {
+      "index": 11,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md",
+      "expected": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd",
+      "observed": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd"
+    },
+    {
+      "index": 12,
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md",
+      "expected": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061",
+      "observed": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061"
+    },
+    {
+      "index": 13,
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json",
+      "expected": "7ac6b8e4ed50e81a5787072baac7be974fa6f631",
+      "observed": "7ac6b8e4ed50e81a5787072baac7be974fa6f631"
+    },
+    {
+      "index": 14,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_VISUAL_CONTINUITY_LEARNING_20261024.md",
+      "expected": "e847e7e3aadf5b8ec7262349d47c37adece1646d",
+      "observed": "e847e7e3aadf5b8ec7262349d47c37adece1646d"
+    },
+    {
+      "index": 15,
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md",
+      "expected": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9",
+      "observed": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9"
+    },
+    {
+      "index": 16,
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md",
+      "expected": "16bc26bf0f27ce490445d830240c357a0f118700",
+      "observed": "16bc26bf0f27ce490445d830240c357a0f118700"
+    },
+    {
+      "index": 17,
+      "path": "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md",
+      "expected": "09ca57a846a91b0a1b94755f0a7b08caf4b366ff",
+      "observed": "09ca57a846a91b0a1b94755f0a7b08caf4b366ff"
+    },
+    {
+      "index": 18,
+      "path": "LYVRA_NATIVE_RUNTIME/current/specialists/SPECIALIST_CONTINUITY.md",
+      "expected": "69d7a10aa605c7dc1579db99a24ae063009d767c",
+      "observed": "69d7a10aa605c7dc1579db99a24ae063009d767c"
+    },
+    {
+      "index": 19,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_MUSIC_INTELLIGENCE.md",
+      "expected": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44",
+      "observed": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44"
+    }
+  ],
+  "next_index": 20,
+  "whole_validation": "PARTIAL",
+  "candidate_guard_changes_after_source_commit": true,
+  "production_promotion": false
+}
