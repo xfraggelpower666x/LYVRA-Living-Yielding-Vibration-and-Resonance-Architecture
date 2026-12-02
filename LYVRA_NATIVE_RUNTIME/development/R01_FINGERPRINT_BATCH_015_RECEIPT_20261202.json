@@ -1,0 +1,70 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "568cbec52ead79314f97570d3f1d3be2b38c1ada",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_013_RECEIPT_20261202.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 60,
+  "additional_matches": [
+    {
+      "index": 52,
+      "path": "LYVRA_PET/FACET_INTEGRATION_CONTRACT.md",
+      "expected": "d443d434c4e265b0daa807614b9637c340ef0a01",
+      "observed": "d443d434c4e265b0daa807614b9637c340ef0a01",
+      "source_commit": "1d01ae44da2b47fee50b6a87a6aac7330f20c4f2"
+    },
+    {
+      "index": 53,
+      "path": "LYVRA_PET/evolution/ADAPTIVE_LEARNING_CONTRACT.md",
+      "expected": "7a5631fd783f57cdd3541a8c6e1bd559072a1702",
+      "observed": "7a5631fd783f57cdd3541a8c6e1bd559072a1702",
+      "source_commit": "1d01ae44da2b47fee50b6a87a6aac7330f20c4f2"
+    },
+    {
+      "index": 54,
+      "path": "LYVRA_NATIVE_RUNTIME/dashboard/PET_FACET_ADAPTIVE_LEARNING_DASHBOARD.md",
+      "expected": "781f65dc3089e2fb66309cb0a4977cd47df96c93",
+      "observed": "781f65dc3089e2fb66309cb0a4977cd47df96c93",
+      "source_commit": "1d01ae44da2b47fee50b6a87a6aac7330f20c4f2"
+    },
+    {
+      "index": 55,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/LYVRA_PET_AUTO_REPO_HANDOFF_CURRENT.json",
+      "expected": "9db1d88fe4bc1a1626d9115ccbdc8a7199227830",
+      "observed": "9db1d88fe4bc1a1626d9115ccbdc8a7199227830",
+      "source_commit": "1d01ae44da2b47fee50b6a87a6aac7330f20c4f2"
+    },
+    {
+      "index": 56,
+      "path": "WEBLyvra/PET_INTEGRATION_HANDOFF.md",
+      "expected": "54f00f8928c486ce2c22f6ab9746a0ff81bf3b34",
+      "observed": "54f00f8928c486ce2c22f6ab9746a0ff81bf3b34",
+      "source_commit": "ceafe47730f40f4377de1d11ad47847bac90154e"
+    },
+    {
+      "index": 57,
+      "path": "WEBLyvra/live/dist/index.html",
+      "expected": "76d92daa4381e196a88ce1b21357a30561c786bd",
+      "observed": "76d92daa4381e196a88ce1b21357a30561c786bd",
+      "source_commit": "ceafe47730f40f4377de1d11ad47847bac90154e"
+    },
+    {
+      "index": 58,
+      "path": "WEBLyvra/live/dist/pet-presence.css",
+      "expected": "4775196c7d791c16623d01afe137eed8b05090d4",
+      "observed": "4775196c7d791c16623d01afe137eed8b05090d4",
+      "source_commit": "ceafe47730f40f4377de1d11ad47847bac90154e"
+    },
+    {
+      "index": 59,
+      "path": "WEBLyvra/live/dist/pet-presence.js",
+      "expected": "725e189d72166fdd4f0ee60bb376e3417e0506e4",
+      "observed": "725e189d72166fdd4f0ee60bb376e3417e0506e4",
+      "source_commit": "ceafe47730f40f4377de1d11ad47847bac90154e"
+    }
+  ],
+  "next_index": 60,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false
+}
