@@ -1,0 +1,42 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "fbc981dfa4c84a45d90c3dd77cda6093b746951e",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_015_RECEIPT_20261202.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 64,
+  "additional_matches": [
+    {
+      "index": 60,
+      "path": "WEBLyvra/live/tests/preservation-baseline.json",
+      "expected": "d0187375833170632ce1128c014ae0c5b2b33a30",
+      "observed": "d0187375833170632ce1128c014ae0c5b2b33a30",
+      "source_commit": "0995c808c4f3711b4934c8ecff3f620ccda3ce48"
+    },
+    {
+      "index": 61,
+      "path": "WEBLyvra/deployment/PET_PRODUCTION_STATUS_2026-10-05.json",
+      "expected": "79fae81a5c331ff9d68c25715a23c0a5ff546801",
+      "observed": "79fae81a5c331ff9d68c25715a23c0a5ff546801",
+      "source_commit": "0995c808c4f3711b4934c8ecff3f620ccda3ce48"
+    },
+    {
+      "index": 62,
+      "path": "LYVRA_NATIVE_RUNTIME/development/CODEFORGE_BRANCH_STEWARDSHIP.md",
+      "expected": "d2b9e0c2140724069cc76bb5bf9bc0f2a369274f",
+      "observed": "d2b9e0c2140724069cc76bb5bf9bc0f2a369274f",
+      "source_commit": "0995c808c4f3711b4934c8ecff3f620ccda3ce48"
+    },
+    {
+      "index": 63,
+      "path": "LYVRA_NATIVE_RUNTIME/development/CODEFORGE_RECOVERY_POINT_POLICY.md",
+      "expected": "bdf04d501147fa39da8f98416c8b25431be1ee9e",
+      "observed": "bdf04d501147fa39da8f98416c8b25431be1ee9e",
+      "source_commit": "0995c808c4f3711b4934c8ecff3f620ccda3ce48"
+    }
+  ],
+  "next_index": 64,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false
+}
