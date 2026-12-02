@@ -2764,5 +2764,19 @@
     "plugin_adoption": "PENDING",
     "test_receipts": "RECORDED_NOT_INDEPENDENTLY_REEXECUTED_IN_THIS_ROUND",
     "no_foreign_autoload": true
+  },
+  "python_drift_guard_20261202": {
+    "status": "CANDIDATE_SOURCE_INTEGRATED",
+    "carriers": [
+      "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md"
+    ],
+    "gpt_native_first": true,
+    "python_explicit_current_creator_request_required": true,
+    "automatic_python_fallback": false,
+    "native_simulation": false,
+    "windows_development": "HOLD",
+    "existing_python_sources_preserved": true,
+    "plugin_host_acceptance": "PENDING"
   }
 }
