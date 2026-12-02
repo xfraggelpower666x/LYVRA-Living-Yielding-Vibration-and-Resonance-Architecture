@@ -450,3 +450,7 @@ SUB_REHYDRATION_REQUIRES_NO_WRITE = true
 NO_REHYDRATION_TO_DEVELOPMENT_ESCALATION = true
 NO_NEW_FACET_AGENT_OR_ROUTER = true
 WHOLE_AUTHORITY_ALWAYS_PRESENT = true
+
+
+## Bounded internal musical resource continuity — R01 candidate
+Restore the research policy and private consumer capability by reference through the Whole manifest. On a relevant creator-directed research task, resolve the authorized private resource registry in the existing owner-controlled vault; verify fresh vault HEAD and registry blob, then resolve only the relevant resource. WEB Main and Artist Discovery consume metadata only through a trusted private host and explicit allowlist. No public endpoint, direct public provider access, generation, export, download or credit consumption. Registry availability is not host authentication. Missing trusted host or source denies execution. Preserve private payloads in the vault, peer correspondence under the existing workspace handoff contract, and source/host/release evidence separately. No auto-foreground, router, polling or foreign activation. Candidate source binding does not establish operational acceptance.
