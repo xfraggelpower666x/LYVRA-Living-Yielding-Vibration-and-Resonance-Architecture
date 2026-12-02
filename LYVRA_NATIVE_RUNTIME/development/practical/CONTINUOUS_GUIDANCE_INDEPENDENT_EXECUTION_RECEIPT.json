@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "sourceCommit": "e917ae1374b9e9074f0399504067478b83e29528",
+  "execution": "Independent container Node run; source reconstructed from prior full readbacks; both git hash-object results matched manifest before execution",
+  "runtime": "v22.16.0",
+  "command": "node --test continuous-guidance.test.mjs",
+  "blobs": {
+    "continuous-guidance.mjs": "9195e279f77072db376ef6de14bf02f751f7c883",
+    "continuous-guidance.test.mjs": "7e26e6676df6ca7b1e599ebb634c5c7a463639f3"
+  },
+  "tests": 16,
+  "pass": 16,
+  "fail": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "duration_ms": 124.028663,
+  "exit_code": 0,
+  "backupRef": "backup/lyvra-guidance-candidate-20261202-e917ae1",
+  "backupReadback": "e917ae1374b9e9074f0399504067478b83e29528",
+  "hostAcceptance": "PENDING",
+  "productionPromotion": false,
+  "supersedesUnconfirmedExecutionClaim": "CONTINUOUS_GUIDANCE_TEST_RECEIPT.json"
+}
