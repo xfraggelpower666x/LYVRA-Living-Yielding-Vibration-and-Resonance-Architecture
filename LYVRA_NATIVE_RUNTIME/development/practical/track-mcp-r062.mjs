@@ -1,6 +1,13 @@
 // R06.2: lokaler Renderer-Adapter, keine Provider-Ausführung oder neue Authority.
 import {createHash} from 'node:crypto';
 export const LIMITS=Object.freeze({title:80,extended:1000,style:1000,lyrics:5000,taste:2000});
+// Creator-bestätigte Präferenzen: keine automatische Freigabe und keine festen Track-Schablonen.
+export const CREATOR_PROFILE=Object.freeze({modelName:'666SD_ PsyTrance',mode:'custom',maxMode:true,variety:0,tasteMode:'OFF',durationMin:350,durationMax:360,durationStrict:false});
+export function preferredDraft(discovery){
+ const models=Array.isArray(discovery?.models)?discovery.models:[];
+ const model=models.find(m=>m?.name===CREATOR_PROFILE.modelName&&m.can_use===true&&typeof m.id==='string'&&m.id.trim());
+ return {mode:'custom',modelId:model?.id??null,discoveryRevision:discovery?.revision??null,maxMode:true,variety:0,tasteMode:'OFF',duration:355,durationStrict:false,providerExecution:false};
+}
 const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
 export function inspect(d,discovery){
@@ -27,9 +34,9 @@ export function inspect(d,discovery){
  if(d.audit?.sourceRevision!==d.sourceRevision||!d.sourceRevision)errors.push('AUDIT_SOURCE');
  // Creator-Evidenz: Extended wird in Stile ausschliessen eingegeben.
  // negative_style hat providerseitig Ausschlusssemantik; Audio-Wirkung bleibt ungetestet.
- if(d.duration<350||d.duration>360)warnings.push('DURATION_OUTSIDE_CREATOR_PREFERENCE');
+ if(d.duration<CREATOR_PROFILE.durationMin||d.duration>CREATOR_PROFILE.durationMax)warnings.push('DURATION_OUTSIDE_CREATOR_PREFERENCE');
  if(d.maxMode!==true&&d.maxMode!==false)errors.push('MAX_DECISION');
- const payload=errors.length?null:{title:d.title,style:d.style,lyrics:d.lyrics,negative_style:d.extended,custom_model_id:d.modelId,controls:{weirdness:d.weirdness/100,style_influence:d.styleInfluence/100,variety:d.variety},duration:d.duration,duration_strict:false,max_mode:d.maxMode};
+ const payload=errors.length?null:{title:d.title,style:d.style,lyrics:d.lyrics,negative_style:d.extended,custom_model_id:d.modelId,controls:{weirdness:d.weirdness/100,style_influence:d.styleInfluence/100,variety:d.variety},duration:d.duration,duration_strict:false,duration_guidance:true,max_mode:d.maxMode};
  // Freigabe bindet den gesamten Entwurf inklusive Audit, Discovery und kompiliertem Inhalt.
  const revision=payload?digest(canonical({draft:d,discovery,payload})):null;
  return {status:errors.length?'HOLD':'REVIEW_REQUIRED',errors,warnings,counts,revision,payload,providerExecution:false};
