@@ -37,3 +37,16 @@ export function interactiveView(draft,discovery,context={}){
  if(!bound)add('continuity','Quellbindung prüfen','UI-Kontext nicht revisionsgebunden','Native Kontinuität lesen','Keine fremde Aktivierung');
  return {...base,navigation:{active,items:NAV.map(label=>({label,selected:label===active,kind:'view'})),facets},actions:[...base.actions,...suggestions],providerExecution:false,contextStatus:bound?'VERIFIZIERT':'READBACK_PENDING'};
 }
+
+// Creator usability evidence 2026-12-02: direct clicks work; demos must retain development context.
+const CLICK_MODES=Object.freeze(['DEVELOPMENT','SIMULATION','PRODUCTION','EXECUTION']);
+export function clickIntent(view,actionId,context={}){
+ const action=view?.actions?.find(a=>a.id===actionId&&a.kind==='verify');
+ const mode=CLICK_MODES.includes(context.mode)?context.mode:'SIMULATION';
+ const revision=context.sourceRevision;
+ const bound=typeof revision==='string'&&revision!=='UNRESOLVED'&&revision.length>0&&view?.companion?.source_revision===revision&&view?.contextStatus==='VERIFIZIERT';
+ if(!action||!bound||mode==='EXECUTION')return {status:'HOLD',mode,providerExecution:false,workspaceSwitch:false};
+ const localProduction=mode==='PRODUCTION'&&context.projectKey==='LYVRA:TRACK_DESIGN'&&context.explicitProduction===true;
+ const route=localProduction?'LOCAL_TRACK_ANALYSIS':mode==='DEVELOPMENT'?'LOCAL_UI_TEST':'LOCAL_SIMULATION';
+ return {status:'LOCAL_ACTION_READY',mode,route,actionId,sourceRevision:revision,workspaceSwitch:false,providerExecution:false,requiresConfirmation:false};
+}
