@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "de3658445c5654fbb23c5c162077e4378e823223",
+  "sourceCommit": "dc53583075023d1e0c8ea8b9b89670bb64e7e14c",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b104ace06248191b45dae9a2af3b259",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -37,8 +37,8 @@
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
-      "gitBlobSha1": "b92e574d5c126604464a2ec9826eb9464d46742e",
-      "utf8Length": 9278
+      "gitBlobSha1": "0f121a0c79902c6c46b1a9369e7fc7654d5520be",
+      "utf8Length": 10630
     },
     {
       "path": ".github/workflows/lyvra-r062-candidate.yml",
@@ -203,7 +203,14 @@
     "privateContentCopied": false,
     "hostAcceptance": "PARTIAL",
     "releaseSourceParity": "CHANGED_CONSUMER_DEVELOPMENT_ONLY",
-    "productionPromotion": false
+    "productionPromotion": false,
+    "lifecycleStatus": "SOURCE_BOUND",
+    "kaironGuidanceWitness": {
+      "commit": "f659cc7dba3e8272bfb49e67dda08e3d0e351eee",
+      "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+      "blob": "cbb27e33f6e11a09d61bdb3dbc221e3a6321c5f8"
+    },
+    "kaironProductionAuthority": "UNRESOLVED_STAGED_MIGRATION"
   },
   "hostEvidence": {
     "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_HOST_ACCEPTANCE_IMPORTED_RECEIPT.json",
