@@ -1,6 +1,6 @@
 {
   "schema": "LYVKAI_RELEASE_CANDIDATE_V1",
-  "status": "ASSEMBLED_OVERLAY_VERIFIED_NOT_PUBLISHED",
+  "status": "PUBLISHED_PRIVATE_RELEASE_READBACK_VERIFIED",
   "version": "1.0.5",
   "sourceCommit": "c1abf2fb08a012c29368ff72eab3e53bf1b75bb6",
   "baseRelease": "1.0.4",
@@ -52,11 +52,11 @@
   ],
   "preserveAllOtherFiles": true,
   "changedSkillsAppendOnlyVerified": true,
-  "unchangedFileByteParity": "NOT_PROVEN_REMOTE_DELTA_PRESERVATION_REQUIRED",
+  "unchangedFileByteParity": "NOT_FULLY_VERIFIED",
   "privacy": "SCOPED_CHANGED_SKILL_PATTERN_AND_LOCATOR_SCREEN_PASS_NOT_FULL_SECURITY_AUDIT",
   "packageAssembly": "SIX_FILE_UTF8_OVERLAY_STORED_AND_EXACT_READBACK",
   "hostAcceptance": "PARTIAL",
-  "releaseAuthorization": false,
+  "releaseAuthorization": true,
   "productionPromotion": false,
   "pythonExecuted": false,
   "windows": "HOLD",
@@ -90,5 +90,15 @@
     },
     "evidence": "PRIOR_DIRECT_RELEASE_1.0.4_READBACK"
   },
-  "assemblyBackupRef": "backup/lyvra-pre-105-assembly-20261202-0689c15"
+  "assemblyBackupRef": "backup/lyvra-pre-105-assembly-20261202-0689c15",
+  "publishedRelease": {
+    "version": "1.0.5",
+    "releaseId": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
+    "previousReleaseId": "pluginrel_6b104ace06248191b45dae9a2af3b259",
+    "evidencePath": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_EVIDENCE.json",
+    "evidenceBlob": "ef2fd834d3fa05daab1cc4cf63a93c23a1706a89",
+    "files": 76,
+    "skills": 18,
+    "overlayExactReadback": 6
+  }
 }
