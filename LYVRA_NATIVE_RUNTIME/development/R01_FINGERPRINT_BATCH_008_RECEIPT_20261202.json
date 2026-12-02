@@ -1,0 +1,233 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "registered": 307,
+  "verified_historical_unique_paths": 32,
+  "prior_receipt_blob": "e602d43ff8ada8235728c11ff74019254cc49db8",
+  "prior_receipt_source": "0ed70e706fd9d997d33e42d5c9d7a3c9946a6ec6",
+  "prior_matches": [
+    {
+      "index": 0,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/README.md",
+      "expected": "9f30633b000e013e1cd8982360845457a345daf1",
+      "observed": "9f30633b000e013e1cd8982360845457a345daf1"
+    },
+    {
+      "index": 1,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/SKILL.md",
+      "expected": "fc44b7f9d8f3921e584cc9c019aaf956b21b3f31",
+      "observed": "fc44b7f9d8f3921e584cc9c019aaf956b21b3f31"
+    },
+    {
+      "index": 2,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/START.html",
+      "expected": "3bc6a32b3ffa34144fdf93950bc9984545f8b5e5",
+      "observed": "3bc6a32b3ffa34144fdf93950bc9984545f8b5e5"
+    },
+    {
+      "index": 3,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/charts.html",
+      "expected": "8e16c26bab7a06756bb97e61d1f8089b09ca8e5f",
+      "observed": "8e16c26bab7a06756bb97e61d1f8089b09ca8e5f"
+    },
+    {
+      "index": 4,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/companion.js",
+      "expected": "6fcc0c6dcfff0c1dd21d187c188316240f58e2cc",
+      "observed": "6fcc0c6dcfff0c1dd21d187c188316240f58e2cc"
+    },
+    {
+      "index": 5,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/ui-template.html",
+      "expected": "5cb1905caa1596e69b16ebe150b3354fa4c639bf",
+      "observed": "5cb1905caa1596e69b16ebe150b3354fa4c639bf"
+    },
+    {
+      "index": 6,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/visual-daemon.html",
+      "expected": "2408b2eec314bc932f62c8edd3b4a808edc47cf8",
+      "observed": "2408b2eec314bc932f62c8edd3b4a808edc47cf8"
+    },
+    {
+      "index": 7,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/assets/visualform-menu.html",
+      "expected": "59ac869b9a22bef3a4f4ac56272139498b85da17",
+      "observed": "59ac869b9a22bef3a4f4ac56272139498b85da17"
+    },
+    {
+      "index": 8,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/scripts/render_ui.py",
+      "expected": "a0480a9e17aa85d1d6cc0ef869dae3ce47b40dec",
+      "observed": "a0480a9e17aa85d1d6cc0ef869dae3ce47b40dec"
+    },
+    {
+      "index": 9,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/scripts/render_whole_lyvra.py",
+      "expected": "dce5036c923814ed556a97a1a4a03aa74a34498c",
+      "observed": "dce5036c923814ed556a97a1a4a03aa74a34498c"
+    },
+    {
+      "index": 10,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/view.example.json",
+      "expected": "3e002118fab7ee90bd64d2685c4d7b2b598c2b79",
+      "observed": "3e002118fab7ee90bd64d2685c4d7b2b598c2b79"
+    },
+    {
+      "index": 11,
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md",
+      "expected": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd",
+      "observed": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd"
+    },
+    {
+      "index": 12,
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md",
+      "expected": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061",
+      "observed": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061"
+    },
+    {
+      "index": 13,
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json",
+      "expected": "7ac6b8e4ed50e81a5787072baac7be974fa6f631",
+      "observed": "7ac6b8e4ed50e81a5787072baac7be974fa6f631"
+    },
+    {
+      "index": 14,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_VISUAL_CONTINUITY_LEARNING_20261024.md",
+      "expected": "e847e7e3aadf5b8ec7262349d47c37adece1646d",
+      "observed": "e847e7e3aadf5b8ec7262349d47c37adece1646d"
+    },
+    {
+      "index": 15,
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md",
+      "expected": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9",
+      "observed": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9"
+    },
+    {
+      "index": 16,
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md",
+      "expected": "16bc26bf0f27ce490445d830240c357a0f118700",
+      "observed": "16bc26bf0f27ce490445d830240c357a0f118700"
+    },
+    {
+      "index": 17,
+      "path": "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md",
+      "expected": "09ca57a846a91b0a1b94755f0a7b08caf4b366ff",
+      "observed": "09ca57a846a91b0a1b94755f0a7b08caf4b366ff"
+    },
+    {
+      "index": 18,
+      "path": "LYVRA_NATIVE_RUNTIME/current/specialists/SPECIALIST_CONTINUITY.md",
+      "expected": "69d7a10aa605c7dc1579db99a24ae063009d767c",
+      "observed": "69d7a10aa605c7dc1579db99a24ae063009d767c"
+    },
+    {
+      "index": 19,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_MUSIC_INTELLIGENCE.md",
+      "expected": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44",
+      "observed": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44"
+    }
+  ],
+  "additional_matches": [
+    {
+      "index": 20,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md",
+      "expected": "4ad0f7da305565b1353d405762717ef9ce80c8aa",
+      "observed": "4ad0f7da305565b1353d405762717ef9ce80c8aa",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 21,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_MUSIC_ANALYTICS.md",
+      "expected": "e6c51293d72b56ebc24b8a1e217804da285695de",
+      "observed": "e6c51293d72b56ebc24b8a1e217804da285695de",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 22,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/FACET_CONTRACT.md",
+      "expected": "783860c266e92cfc65bd613b7eb23a5026f44353",
+      "observed": "783860c266e92cfc65bd613b7eb23a5026f44353",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 23,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/CURRENT_STATE.json",
+      "expected": "8e94e0f93db9bb882bbe953f0d5318870fcd5aed",
+      "observed": "8e94e0f93db9bb882bbe953f0d5318870fcd5aed",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 24,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/CAPABILITY_REGISTRY.md",
+      "expected": "3af1e58f566bd0b4ff6742ba63d3e5ed8e793ca2",
+      "observed": "3af1e58f566bd0b4ff6742ba63d3e5ed8e793ca2",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 25,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/LYRICS_KNOWLEDGE_TRANSLATION.md",
+      "expected": "15dbfe63a57df46d299aa88dade2d8c062e26970",
+      "observed": "15dbfe63a57df46d299aa88dade2d8c062e26970",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 26,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/studio2/STUDIO2_EVIDENCE_MODEL.md",
+      "expected": "8beb0f685fd6675d2040fa42b3ac10e2144f9506",
+      "observed": "8beb0f685fd6675d2040fa42b3ac10e2144f9506",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 27,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/studio2/DUAL_CONTROL_HIERARCHY.md",
+      "expected": "06a91c3408616c081a247b27f5c33232b4133716",
+      "observed": "06a91c3408616c081a247b27f5c33232b4133716",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 28,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/music_memory/FACET_CONTRACT.md",
+      "expected": "51d013b2b2c3fc5b6daeeb629173de028fa0e5a6",
+      "observed": "51d013b2b2c3fc5b6daeeb629173de028fa0e5a6",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 29,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/music_memory/CURRENT_STATE.json",
+      "expected": "f6c4f560e256c948f8a421cd0e12d35a180dc041",
+      "observed": "f6c4f560e256c948f8a421cd0e12d35a180dc041",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 30,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/TRACK_DESIGN_SUNO_STUDIO2_REPO_HANDOFF_CONTRACT.md",
+      "expected": "d4293dafed9e0b7da4cee7b94ef9b167ac30bda7",
+      "observed": "d4293dafed9e0b7da4cee7b94ef9b167ac30bda7",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    },
+    {
+      "index": 31,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/TRACK_DESIGN_SUNO_STUDIO2_REPO_HANDOFF_CURRENT.json",
+      "expected": "a42dd4ad2cdd1db695ce5017c18b63cac480ce3f",
+      "observed": "a42dd4ad2cdd1db695ce5017c18b63cac480ce3f",
+      "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+      "provenance": "DIRECT_READBACK_PRECEDING_CHAT_TURNS"
+    }
+  ],
+  "registry_blob": "0f7bd7a014c0ff690b08220a3543d0119d3e9185",
+  "source_commit": "579dfcab57dbf80feb8bb75f64ef69517a79c1d5",
+  "next_index": 32,
+  "qualification": "Index 11 changed since prior receipt; new guard blob readback is separately evidenced in guard sync. Historical reads are not a full current-tree validation.",
+  "whole_validation": "PARTIAL",
+  "production_promotion": false
+}
