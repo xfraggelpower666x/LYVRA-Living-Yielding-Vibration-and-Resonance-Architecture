@@ -4,6 +4,7 @@ on:
     branches: [dev/lyvra-r062-native-mcp-20261127]
     paths:
       - 'LYVRA_NATIVE_RUNTIME/development/practical/track-mcp-r062*'
+      - 'LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/**'
       - '.github/workflows/lyvra-r062-candidate.yml'
 permissions:
   contents: read
@@ -17,3 +18,6 @@ jobs:
         with:
           node-version: '20'
       - run: node --test LYVRA_NATIVE_RUNTIME/development/practical/track-mcp-r062.test.mjs LYVRA_NATIVE_RUNTIME/development/practical/track-mcp-r062-view.test.mjs LYVRA_NATIVE_RUNTIME/development/practical/track-mcp-r062-delta.test.mjs
+      - run: python3 -m unittest discover -s LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-track-design/scripts -p 'test_*.py'
+      - run: python3 -m unittest discover -s LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-visual-guide/scripts -p 'test_*.py'
+      - run: node --test LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-visual-guide/scripts/consumer.test.mjs
