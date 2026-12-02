@@ -1,9 +1,9 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "a6c84f699dd60201e50c3e30d9830fb2f336858b",
+  "sourceCommit": "303e752ff47ad94ccf76d9844b256848f7d64370",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
-  "release": "pluginrel_6b104ace06248191b45dae9a2af3b259",
+  "release": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
   "rehydrationOrder": [
     "Whole LYVRA verified current",
@@ -152,8 +152,13 @@
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_CANDIDATE.json",
-      "gitBlobSha1": "fd33c578cef63e957be58d7a8be9f8890d859c35",
-      "utf8Length": 3213
+      "gitBlobSha1": "c21aa14b925f30d9630bfff30eb69fc77d6610a6",
+      "utf8Length": 3603
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_EVIDENCE.json",
+      "gitBlobSha1": "ef2fd834d3fa05daab1cc4cf63a93c23a1706a89",
+      "utf8Length": 1298
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
@@ -179,7 +184,9 @@
     "installedSkills": 18,
     "additionalCandidateSkills": 0,
     "hostAcceptance": "PENDING",
-    "productionPromotion": false
+    "productionPromotion": false,
+    "version": "1.0.5",
+    "additionalSkills": 0
   },
   "consumerIntegration": {
     "skill": "lyvra-suno-skill-integration",
@@ -199,11 +206,25 @@
     "hostAcceptance": "PENDING"
   },
   "releaseEvidence": {
-    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_RELEASE_EVIDENCE.json",
+    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_EVIDENCE.json",
     "packageFiles": 76,
     "deltaExactReadback": 9,
-    "status": "VERIFIED",
-    "unchangedFileByteParity": "NOT_FULLY_TESTED"
+    "status": "PUBLISHED_PRIVATE_RELEASE_READBACK_VERIFIED",
+    "unchangedFileByteParity": "NOT_FULLY_VERIFIED",
+    "previousReleaseEvidence": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_RELEASE_EVIDENCE.json",
+      "packageFiles": 76,
+      "deltaExactReadback": 9,
+      "status": "VERIFIED",
+      "unchangedFileByteParity": "NOT_FULLY_TESTED"
+    },
+    "previousReleaseId": "pluginrel_6b104ace06248191b45dae9a2af3b259",
+    "releaseId": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
+    "version": "1.0.5",
+    "blob": "ef2fd834d3fa05daab1cc4cf63a93c23a1706a89",
+    "files": 76,
+    "skills": 18,
+    "overlayExactReadback": 6
   },
   "dualNativeBinding": {
     "status": "CANDIDATE_SOURCE_BOUND_PARTIAL",
@@ -212,7 +233,7 @@
     "kaironPublicWitness": "566bf518e2879741512dee08cfa54698e5a2f2c4",
     "privateContentCopied": false,
     "hostAcceptance": "PARTIAL",
-    "releaseSourceParity": "FOUR_SKILL_DELTA_CANDIDATE_NOT_PUBLISHED",
+    "releaseSourceParity": "FOUR_SKILL_DELTA_PUBLISHED_EXACT_READBACK",
     "productionPromotion": false,
     "lifecycleStatus": "SOURCE_BOUND",
     "kaironGuidanceWitness": {
@@ -249,7 +270,7 @@
     }
   },
   "releaseReadiness": {
-    "status": "ASSEMBLED_OVERLAY_VERIFIED_NOT_PUBLISHED",
+    "status": "PUBLISHED_PRIVATE_RELEASE_READBACK_VERIFIED",
     "baseRelease": "1.0.4",
     "baseReleaseId": "pluginrel_6b104ace06248191b45dae9a2af3b259",
     "changedSkills": [
@@ -274,7 +295,7 @@
         "blob": "e2b903829250a55dfccd8cc2e77b7dd7e4e4cfa7"
       }
     ],
-    "installedReleaseUnchanged": true,
+    "installedReleaseUnchanged": false,
     "hostAcceptance": "PARTIAL",
     "productionPromotion": false,
     "packageAssembly": "SIX_FILE_UTF8_OVERLAY_STORED_AND_EXACT_READBACK",
@@ -283,7 +304,7 @@
     "candidateVersion": "1.0.5",
     "candidateReceipt": {
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_CANDIDATE.json",
-      "blob": "fd33c578cef63e957be58d7a8be9f8890d859c35"
+      "blob": "c21aa14b925f30d9630bfff30eb69fc77d6610a6"
     },
     "assembledOverlay": {
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_OVERLAY.json",
@@ -291,6 +312,13 @@
     },
     "unchangedFileByteParity": "NOT_PROVEN",
     "catalogueTransport": "914_BYTE_DIFFERENCE_CONSISTENT_WITH_CRLF_EXCLUDED_FROM_DELTA",
-    "releaseAuthorization": false
+    "releaseAuthorization": true,
+    "publishedReleaseId": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
+    "publishedVersion": "1.0.5",
+    "releaseEvidence": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_EVIDENCE.json",
+      "blob": "ef2fd834d3fa05daab1cc4cf63a93c23a1706a89"
+    },
+    "overlayExactReadback": 6
   }
 }
