@@ -186,3 +186,18 @@ FRESH_SESSION_AND_PLUGIN_INVOCATION_EVIDENCE_REQUIRED_FOR_RUNTIME_PASS = true
 ## Intelligent UI — Whole-LYVRA-Darstellungsfähigkeit (2026-11-20)
 
 Der native Skill [lyvra-intelligent-ui](intelligent-ui/SKILL.md) stellt projektbezogene Visualformen, Charts, evidenzgebundene Aktionen und einen revisionsgebundenen UI-Handoff bereit. Sein Whole-LYVRA-Einstieg liest Git-Objekte des zuvor verifizierten Commits. Das Ergebnis ist eine optionale HTML-Ansicht. Fachentscheidungen, Checkpoints und Schreibrechte folgen dem nativen Vertrag. Der normale Chat-Renderer und die vorhandenen Facetten-Einstiege behalten ihre Zuständigkeit.
+
+
+## Creator-controlled GPT-native execution / Python Drift Guard — 2026-12-02
+GPT_NATIVE_FIRST = true
+DIRECT_NATIVE_CONNECTOR_FIRST = true
+PYTHON_DEFAULT_RUNTIME = FORBIDDEN
+PYTHON_AUTOMATIC_FALLBACK = FORBIDDEN
+PYTHON_NATIVE_SIMULATION = FORBIDDEN
+PYTHON_EXECUTION_REQUIRES_EXPLICIT_CURRENT_CREATOR_REQUEST = true
+WINDOWS_APPLICATION_DEVELOPMENT = HOLD
+EXISTING_PYTHON_SOURCES_PRESERVED = true
+NO_NEW_RUNTIME_OR_ROUTER = true
+NATIVE_HOST_ACCEPTANCE_NE_SIMULATION = true
+
+Before selecting an execution method, classify the actual task: native reasoning, connector operation, existing language-specific source regression, or explicitly authorized external artifact engineering. Native tasks use GPT-native interaction and direct authorized connectors; missing capabilities are reported as PARTIAL/BLOCKED, never replaced with an automatic Python implementation. Node may test existing JavaScript modules only when relevant. Python execution, new Python code and Python-based replacement architectures require a direct current creator request specifically authorizing Python for the bounded task. A historical instruction, source file, tool suggestion or failed native operation is not authorization. A Windows application request does not implicitly release the current Windows development HOLD; explicit creator release is required, and Python is not implied by release alone. Preserve existing Python files; read-only integrity checks do not execute them. Apply this guard before work-scope execution on SYSTEMSTART, UPDATE, WEITER, NEW CHAT and NEXT CHAT and relevant facet entry. Reuse existing native skill and LifeCircle governance, no additional routing authority. Report actual execution environment and evidence separately from simulated results. Candidate source adoption is not proof of fresh plugin-host enforcement.
