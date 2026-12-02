@@ -15,6 +15,15 @@
   const actionKey = key && settings.source_revision
     ? 'scevi.visual.action.v1:' + JSON.stringify([settings.project_key, settings.source_revision])
     : null;
+  const workContext = ['DEVELOPMENT','SIMULATION','PRODUCTION'].includes(settings.work_context) ? settings.work_context : 'SIMULATION';
+  function localIntent(action) {
+    if (!action || settings.source_bound !== true || !settings.project_key || !settings.source_revision ||
+        !['verify','readback','clarify','navigate'].includes(action.kind)) return null;
+    return {schema:'lyvra.local.click.1',action_id:action.id,project_key:settings.project_key,
+      source_revision:settings.source_revision,work_context:workContext,
+      route:workContext==='DEVELOPMENT'?'LOCAL_UI_TEST':workContext==='PRODUCTION'?'LOCAL_TRACK_ANALYSIS':'LOCAL_SIMULATION',
+      workspaceSwitch:false,providerExecution:false};
+  }
   let preferredAction = null;
   let selectedAction = null;
   let projectView = data.views.find(view => view.id === settings.start_view) || data.views[0];
@@ -127,6 +136,10 @@
     field('local').hidden = !['formats', 'charts'].includes(mode) ||
       ['BLOCKIERT', 'WRITE_BLOCKED', 'CONFLICT_QUARANTINE', 'READBACK_PENDING'].includes(status);
     field('command').hidden = true;
+    const contextField = field('context');
+    if (contextField) contextField.textContent = workContext + ' · LOCAL ONLY';
+    const intentButton = field('intent');
+    if (intentButton) intentButton.hidden = !localIntent(selected);
   }
 
   function show(nextMode) {
@@ -223,6 +236,14 @@
       feedback.textContent = 'Text markiert. Mit Strg+C oder ⌘C kopieren.';
     }
   }
+
+  const intentButton = field('intent');
+  if (intentButton) intentButton.addEventListener('click', () => {
+    const intent = localIntent(recommendation()[3]);
+    if (!intent) return;
+    // Local browser fallback: never pretend a host received a turn.
+    return copy(JSON.stringify(intent, null, 2), 'Lokaler Prüfauftrag kopiert · Host-Ausführung nicht bestätigt.');
+  });
 
   field('copy').addEventListener('click', () => {
     const [status, action, source, selected] = recommendation();

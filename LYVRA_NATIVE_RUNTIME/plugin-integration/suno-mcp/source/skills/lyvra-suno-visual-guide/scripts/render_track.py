@@ -26,7 +26,7 @@ def item(label, content):
     return {"label": label, "text": content}
 
 
-def project_view(checkpoint, project, track, route, expected_source_ref=None, current=None):
+def project_view(checkpoint, project, track, route, expected_source_ref=None, current=None, work_context='SIMULATION'):
     packet = restore(checkpoint, project, track, route, expected_source_ref=expected_source_ref, current=current)
     state = packet["checkpoint"]
     music, visual = state["track"], state["visual"]
@@ -88,6 +88,9 @@ def project_view(checkpoint, project, track, route, expected_source_ref=None, cu
     companion = {"project_key": "suno:" + hashlib.sha256(identity.encode()).hexdigest(),
                  "source_revision": hashlib.sha256(binding.encode()).hexdigest(), "phase": "Track Design",
                  "next_step": next_step[:320], "last_evidence": state["last_step"][:320]}
+    # Arbeitskontext ist eine explizite lokale Eingabe, keine Track-Freigabe.
+    companion["work_context"] = work_context
+    companion["source_bound"] = source_status == "VERIFIZIERT"
     nav = state.get("navigation", {}).get("current_view")
     if nav in VIEWS:
         companion["start_view"] = VIEW_IDS[VIEWS.index(nav)]
@@ -105,6 +108,11 @@ def project_view(checkpoint, project, track, route, expected_source_ref=None, cu
                         "countercheck": "Track-Revision, belegte UI-Felder und exakte UTF-16-Werte abgleichen."})
     if packet["evidence_context_gaps"]:
         gaps.append(f"{len(packet['evidence_context_gaps'])} Evidenzeinträge mit offenem Kontext.")
+    if source_status == "VERIFIZIERT":
+        actions.append({"id": "causal-review", "kind": "verify", "label": "Kausale Beziehungen prüfen",
+                        "source": basis[:320], "reason": "Musikalische Entscheidungen und Evidenz abgleichen.",
+                        "effect": "Lokale Gegenprobe ohne Veränderung des Trackstands.",
+                        "countercheck": "Motor, Artikulation und Ending getrennt bewerten."})
     return {"title": "LYVRA · SUNO MCP", "basis": basis, "views": views,
             "companion": companion, "actions": actions, "gaps": gaps}
 
@@ -120,6 +128,7 @@ def main():
     parser.add_argument("--current", type=Path)
     parser.add_argument("--ui-handoff", type=Path)
     parser.add_argument("--fragment", action="store_true")
+    parser.add_argument("--work-context", choices=("DEVELOPMENT", "SIMULATION", "PRODUCTION"), default="SIMULATION")
     args = parser.parse_args()
 
     def read(path):
@@ -129,7 +138,7 @@ def main():
         current = read(args.current) if args.current else None
         if args.current and not isinstance(current, dict):
             raise ValueError("Lokaler Checkpoint: Objekt erwartet")
-        data = project_view(read(args.checkpoint), args.project, args.track, args.route, args.expected_source_ref, current)
+        data = project_view(read(args.checkpoint), args.project, args.track, args.route, args.expected_source_ref, current, args.work_context)
         if args.ui_handoff:
             try:
                 fresh = {**data, "companion": {key: value for key, value in data["companion"].items()

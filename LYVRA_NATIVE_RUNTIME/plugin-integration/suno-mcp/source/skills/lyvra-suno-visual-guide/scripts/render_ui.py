@@ -40,6 +40,10 @@ def require_text(value: object, name: str) -> str:
 def validate_companion(config: object) -> None:
     if not isinstance(config, dict):
         raise ValueError("companion: Objekt erforderlich")
+    if "work_context" in config and config["work_context"] not in ("DEVELOPMENT", "SIMULATION", "PRODUCTION"):
+        raise ValueError("companion.work_context: unbekannt oder gesperrt")
+    if "source_bound" in config and type(config["source_bound"]) is not bool:
+        raise ValueError("companion.source_bound: bool erforderlich")
     for key in ("phase", "last_evidence", "blocker", "next_step", "reason", "countercheck"):
         if key in config:
             if len(require_text(config[key], "companion." + key)) > 320:

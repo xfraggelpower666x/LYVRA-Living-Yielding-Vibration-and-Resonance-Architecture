@@ -15,3 +15,6 @@ Der Visual Daemon zeigt Quellenlücken und nächste Gegenproben. Beobachtung, er
 **UI-Handoff kopieren** übernimmt nur die Ansicht. Übergebe ihn bei erneuter Ausgabe mit `--ui-handoff ANSICHT.json` zusammen mit dem bestehenden Track-Checkpoint. Die Projektbindung umfasst Projekt und Track. Die Revisionsbindung umfasst Quellreferenz und Track-Revision. Bei einem veralteten oder fremden UI-Handoff verwendet der Renderer den Startstand aus dem gültigen Track-Checkpoint. Die separat gewählte lokale Darstellungspräferenz verändert keinen musikalischen Stand.
 
 Vorlage: LYVRA Intelligent UI Coding Template v0.85.1. Der 666CLIC-Entwurf dient als Referenz für Belegtrennung und Gegenprüfungen.
+
+## R06.2 Candidate: Arbeitskontext
+--work-context DEVELOPMENT, SIMULATION (Standard) oder PRODUCTION (explizit). Revisionsgebundene Vorschläge können als strukturierter lokaler Prüfauftrag kopiert werden. Keine automatische Facettenaktivierung oder Provider-Ausführung. Der HTML-Renderer besitzt keinen belegten ChatGPT-Turn-Adapter; der Kopierweg bleibt ausdrücklich als solcher gekennzeichnet. Die native Chat-Aktionsfläche benötigt eine getrennte Host-Abnahme.
