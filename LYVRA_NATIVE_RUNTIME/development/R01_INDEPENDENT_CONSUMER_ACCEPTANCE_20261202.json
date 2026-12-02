@@ -1,0 +1,25 @@
+{
+  "schema": "LYVRA_INDEPENDENT_TEST_RECEIPT_V1",
+  "source_commit": "e7fdbd1508166282cceae478ff19b91a19388915",
+  "runner": "Node.js v22.16.0",
+  "command": "node --test PRIVATE_RESEARCH_CONSUMERS.test.mjs",
+  "git_blob_matches": {
+    "PRIVATE_RESEARCH_CONSUMERS.mjs": "6d93a139c678b2293a8eb8e1eef361d70c22feb5",
+    "PRIVATE_RESEARCH_CONSUMERS.test.mjs": "05c74f88be708e6ef7309b79d81a045779a9eeb5",
+    "SUNO_RESOURCE_INTEGRATION.mjs": "e31932a2898aa951ad2d271abf99184d30f56e71"
+  },
+  "observed_tap": {
+    "tests": 16,
+    "pass": 16,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "duration_ms": 126.703344
+  },
+  "provider": "MOCK_ONLY",
+  "host_acceptance": "NOT_VERIFIED",
+  "production_promotion": false,
+  "credits": 0,
+  "downloads": 0
+}
