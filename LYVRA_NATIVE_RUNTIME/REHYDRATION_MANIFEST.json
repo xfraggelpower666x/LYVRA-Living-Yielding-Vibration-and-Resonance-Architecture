@@ -2778,5 +2778,16 @@
     "windows_development": "HOLD",
     "existing_python_sources_preserved": true,
     "plugin_host_acceptance": "PENDING"
+  },
+  "resource_integration_r01_observed_security_20261202": {
+    "status": "CANDIDATE_LOCAL_REGRESSION_VERIFIED",
+    "receipt": "LYVRA_NATIVE_RUNTIME/development/R01_OBSERVED_NODE_ACCEPTANCE_20261202.json",
+    "receipt_blob": "93fdaa25fa1bf9533a2766e33927b66ec71c70c6",
+    "security_tests": 30,
+    "consumer_tests": 16,
+    "explicit_private_request_required": true,
+    "provider": "MOCK_ONLY",
+    "host_acceptance": "PENDING",
+    "previous_execution_claims_superseded": true
   }
 }
