@@ -1,0 +1,70 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "4bc286bb9ac547c7536c78b724338ca49608053a",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_008_RECEIPT_20261202.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 40,
+  "additional_matches": [
+    {
+      "index": 32,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/VERSION_FRESHNESS_GUARD.md",
+      "expected": "115af69473f8738218a5c1041c5ff284905eccaf",
+      "observed": "115af69473f8738218a5c1041c5ff284905eccaf",
+      "source_commit": "97f3010c5bc5fd4460c462640faddb4b01ecc387"
+    },
+    {
+      "index": 33,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/current/V6_STUDIO2_CALIBRATION_2026-10-01.md",
+      "expected": "0743afce6c6cc307e2a6c47ee42c4c807aeb8ab6",
+      "observed": "0743afce6c6cc307e2a6c47ee42c4c807aeb8ab6",
+      "source_commit": "97f3010c5bc5fd4460c462640faddb4b01ecc387"
+    },
+    {
+      "index": 34,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/current/RESEARCH_REGISTER.md",
+      "expected": "e301da9da18e932a7fde687ce0f331613be2574c",
+      "observed": "e301da9da18e932a7fde687ce0f331613be2574c",
+      "source_commit": "97f3010c5bc5fd4460c462640faddb4b01ecc387"
+    },
+    {
+      "index": 35,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/current/OPEN_WORK.json",
+      "expected": "dee6392ac4e1b9be8d3510823f096bf9bf47f16c",
+      "observed": "dee6392ac4e1b9be8d3510823f096bf9bf47f16c",
+      "source_commit": "97f3010c5bc5fd4460c462640faddb4b01ecc387"
+    },
+    {
+      "index": 36,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/current/EXPERIMENT_REGISTER.json",
+      "expected": "91758b373d055a7c143537c856183ef8c3610702",
+      "observed": "91758b373d055a7c143537c856183ef8c3610702",
+      "source_commit": "6bd8d336f32ed52fa283ae699e85906163a71902"
+    },
+    {
+      "index": 37,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/current/MODEL_COVERAGE_REGISTER.json",
+      "expected": "ac2ea0a796d131c16b7f2e0bcba86acc07182010",
+      "observed": "ac2ea0a796d131c16b7f2e0bcba86acc07182010",
+      "source_commit": "6bd8d336f32ed52fa283ae699e85906163a71902"
+    },
+    {
+      "index": 38,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/studio2/current/CREATOR_CUSTOM_MODELS_AND_PLUGINS_EVIDENCE_2026-10-01.md",
+      "expected": "9609b5ecbc7d820cc710cb84802c6735b46dd35d",
+      "observed": "9609b5ecbc7d820cc710cb84802c6735b46dd35d",
+      "source_commit": "6bd8d336f32ed52fa283ae699e85906163a71902"
+    },
+    {
+      "index": 39,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/studio2/current/CUSTOM_PLUGIN_CAPABILITY_LEDGER.md",
+      "expected": "4d12d06bff42958d472a825cebd9590b9700db33",
+      "observed": "4d12d06bff42958d472a825cebd9590b9700db33",
+      "source_commit": "6bd8d336f32ed52fa283ae699e85906163a71902"
+    }
+  ],
+  "next_index": 40,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false
+}
