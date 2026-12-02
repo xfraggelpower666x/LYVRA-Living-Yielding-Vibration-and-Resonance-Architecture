@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "5eecf72cc5a1d717a4d54bd9ae9482b5ac766c9a",
+  "sourceCommit": "fc0432a0e120e6359282d5cbcdc683bc70935ef0",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b0f8c4df99c819196e1b84ccd6c16ab",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -37,8 +37,8 @@
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
-      "gitBlobSha1": "cb6ca3c7cb0d1d5ca87bdcfebeee412dc01fbe98",
-      "utf8Length": 6446
+      "gitBlobSha1": "eca389a040a798b53b47be9e6f08d740d687d272",
+      "utf8Length": 7470
     },
     {
       "path": ".github/workflows/lyvra-r062-candidate.yml",
@@ -84,6 +84,41 @@
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/CONTINUOUS_GUIDANCE_INDEPENDENT_EXECUTION_RECEIPT.json",
       "gitBlobSha1": "477b6ed4dd5e22b0df3d6cef95e8aae246b5eb2c",
       "utf8Length": 912
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-relational-music/SKILL.md",
+      "gitBlobSha1": "c50e0d20232dd54d2243bd88fc7448591033360a",
+      "utf8Length": 1671
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-psychoacoustic/SKILL.md",
+      "gitBlobSha1": "fc0b2fd87a12ba0899b13fe52ca8985e44e71c12",
+      "utf8Length": 1360
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-directed-chaos/SKILL.md",
+      "gitBlobSha1": "6fddd6fbc1677443c8f55417d5a96a1c439c586f",
+      "utf8Length": 1371
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-semantic-causal/SKILL.md",
+      "gitBlobSha1": "7fdca4c52915524ef080d978b569c7cf0f16423b",
+      "utf8Length": 1415
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-semantic-handoff/SKILL.md",
+      "gitBlobSha1": "ab19b3d9a50e52e6ec41b5aee56d0456f7842670",
+      "utf8Length": 1391
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-evidence-learning/SKILL.md",
+      "gitBlobSha1": "1a719c5e4b4c2289dddc62907f1636d5de49d7d9",
+      "utf8Length": 1347
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-execution-supervision/SKILL.md",
+      "gitBlobSha1": "7755f884281180f5bc7717ef412c7ecd5e427e4f",
+      "utf8Length": 1484
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
@@ -103,5 +138,12 @@
     "status": "RECEIPT_REGISTERED_EXECUTION_LOG_NOT_INDEPENDENTLY_OBSERVED",
     "historicalReceiptPreserved": true,
     "backupReadback": "e917ae1374b9e9074f0399504067478b83e29528"
+  },
+  "candidateSkillEvolution": {
+    "installedRelease": "1.0.3",
+    "installedSkills": 11,
+    "additionalCandidateSkills": 7,
+    "hostAcceptance": "PENDING",
+    "productionPromotion": false
   }
 }
