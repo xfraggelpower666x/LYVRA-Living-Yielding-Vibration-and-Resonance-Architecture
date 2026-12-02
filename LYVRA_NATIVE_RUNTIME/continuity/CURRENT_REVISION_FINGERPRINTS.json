@@ -17,7 +17,7 @@
     "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/scripts/render_ui.py": "a0480a9e17aa85d1d6cc0ef869dae3ce47b40dec",
     "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/scripts/render_whole_lyvra.py": "dce5036c923814ed556a97a1a4a03aa74a34498c",
     "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/view.example.json": "3e002118fab7ee90bd64d2685c4d7b2b598c2b79",
-    "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd",
+    "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md": "e7f94a50e8820646613ea231f412a7a1ac3d33eb",
     "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061",
     "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json": "7ac6b8e4ed50e81a5787072baac7be974fa6f631",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_VISUAL_CONTINUITY_LEARNING_20261024.md": "e847e7e3aadf5b8ec7262349d47c37adece1646d",
@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "f7115f90a29ba45bb38fd78033f0216f86e798be",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "3ed47367241c609e5a7fe836589d9543d209fe0e",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -110,7 +110,7 @@
     "LYVRA_NATIVE_RUNTIME/continuity/WORKSPACE_HANDOFF_CONTRACT.md": "db36bc925a542299697fd6703042acc72b20c3c3",
     "lyvra-plugin/native-runtime/releases/v0.1.16/PROVENANCE.json": "3a2b4c8d4433cf0d9ed4094efb1bad68d76a6317",
     "lyvra-plugin/account/releases/v0.13.16/PROVENANCE.json": "0987e1af78c2a00ce4aa650102841df807f27e56",
-    "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md": "17503db4249c05ea37ce7dd3391353d61d90f7e9",
+    "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md": "c2d54ceb12a7791ac5f280c5adec9913328ccbd5",
     "LYVRA_NATIVE_RUNTIME/current/governance/FACET_SUB_LIFECIRCLE_REGISTRY.md": "9b2be7f5f4897520234ac3cadc71d53a85675e73",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "fcd9352d20527a676df0c623a8225538de0ae8b9",
     "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md": "7b556e46a881b38e9a6da5290c46c14ac224f7cd",
@@ -2616,5 +2616,15 @@
     "whole_registry_validation": "PENDING",
     "host_acceptance": "PENDING",
     "historical_counts_not_fresh": true
+  },
+  "python_drift_guard_20261202": {
+    "status": "CANDIDATE_SCOPED_FINGERPRINT_SYNC",
+    "carriers": {
+      "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md": "e7f94a50e8820646613ea231f412a7a1ac3d33eb",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md": "c2d54ceb12a7791ac5f280c5adec9913328ccbd5"
+    },
+    "manifest_blob": "3ed47367241c609e5a7fe836589d9543d209fe0e",
+    "whole_validation": "PARTIAL",
+    "historical_receipts_preserved": true
   }
 }
