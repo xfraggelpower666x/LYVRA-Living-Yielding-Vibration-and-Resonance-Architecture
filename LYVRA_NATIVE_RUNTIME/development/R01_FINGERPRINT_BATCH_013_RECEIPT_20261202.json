@@ -1,0 +1,42 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "9f33bc8993d090168a627e49e90e61f5eb906da6",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_012_RECEIPT_20261202.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 52,
+  "additional_matches": [
+    {
+      "index": 48,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/studio2/PROJECT_CHAT_MIX_DIRECTOR_REV93.md",
+      "expected": "7de9212ce0e1a607d1ad713c3d20ce85ececbc50",
+      "observed": "7de9212ce0e1a607d1ad713c3d20ce85ececbc50",
+      "source_commit": "f29168c0fab5c0ac7b8192e8373c00b922299757"
+    },
+    {
+      "index": 49,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/studio2/AUDIO_ONLY_FX_ARCHITECTURE_REV93.md",
+      "expected": "dd646789f16f9267b598225e2c0c4656bdd60656",
+      "observed": "dd646789f16f9267b598225e2c0c4656bdd60656",
+      "source_commit": "f29168c0fab5c0ac7b8192e8373c00b922299757"
+    },
+    {
+      "index": 50,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_COMPILATION_REV93.md",
+      "expected": "10977b2d69065543090aac5b93ada16406bfca9f",
+      "observed": "10977b2d69065543090aac5b93ada16406bfca9f",
+      "source_commit": "f29168c0fab5c0ac7b8192e8373c00b922299757"
+    },
+    {
+      "index": 51,
+      "path": "LYVRA_PET/WHOLE_LYVRA_INTEGRATION_CONTRACT.md",
+      "expected": "b69d8d735d625a555a552cc3e8e9a94fc8e57c56",
+      "observed": "b69d8d735d625a555a552cc3e8e9a94fc8e57c56",
+      "source_commit": "f29168c0fab5c0ac7b8192e8373c00b922299757"
+    }
+  ],
+  "next_index": 52,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false
+}
