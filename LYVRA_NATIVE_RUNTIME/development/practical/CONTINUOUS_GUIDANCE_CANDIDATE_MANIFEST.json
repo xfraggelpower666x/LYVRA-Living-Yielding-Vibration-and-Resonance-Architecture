@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "9d3c4d223c48c94415089e04e98ac5797eabab9a",
+  "sourceCommit": "de3658445c5654fbb23c5c162077e4378e823223",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b104ace06248191b45dae9a2af3b259",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -122,8 +122,8 @@
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-skill-integration/SKILL.md",
-      "gitBlobSha1": "9224797ca86937432370f45ae7078a4bef79db18",
-      "utf8Length": 5921
+      "gitBlobSha1": "f9e6e20b7233ab495cb2dafa173e80fbb50ad85a",
+      "utf8Length": 8484
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/CONTINUOUS_GUIDANCE_OBSERVED_NODE_RECEIPT.json",
@@ -139,13 +139,18 @@
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_RELEASE_EVIDENCE.json",
       "gitBlobSha1": "282a12e953de02729b6e4c5e1c96f0c50a2556d9",
       "utf8Length": 1594
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_HOST_ACCEPTANCE_IMPORTED_RECEIPT.json",
+      "gitBlobSha1": "b56fb6a8ffc537a7dde252a174cf3713888d1fb0",
+      "utf8Length": 1371
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
   "gates": {
     "releaseReadback": "PASS",
     "testIndependentEvidence": "TAP_RECEIPT_REGISTERED_RAW_OUTPUT_REQUIRES_INDEPENDENT_INSPECTION",
-    "nativeHost": "PENDING",
+    "nativeHost": "PARTIAL",
     "wholeRehydration": "PENDING",
     "productionPromotion": false
   },
@@ -189,5 +194,21 @@
     "deltaExactReadback": 9,
     "status": "VERIFIED",
     "unchangedFileByteParity": "NOT_FULLY_TESTED"
+  },
+  "dualNativeBinding": {
+    "status": "CANDIDATE_SOURCE_BOUND_PARTIAL",
+    "lyvraAuthority": "PRODUCTIVE_GITHUB_BRANCH_LYVRA",
+    "kaironAuthority": "UNRESOLVED_STAGED_MIGRATION",
+    "kaironPublicWitness": "f659cc7dba3e8272bfb49e67dda08e3d0e351eee",
+    "privateContentCopied": false,
+    "hostAcceptance": "PARTIAL",
+    "releaseSourceParity": "CHANGED_CONSUMER_DEVELOPMENT_ONLY",
+    "productionPromotion": false
+  },
+  "hostEvidence": {
+    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_HOST_ACCEPTANCE_IMPORTED_RECEIPT.json",
+    "H04": "REPORTED_CHAT_PASS",
+    "originalPluginE2E": "PARTIAL",
+    "rawReportStored": false
   }
 }
