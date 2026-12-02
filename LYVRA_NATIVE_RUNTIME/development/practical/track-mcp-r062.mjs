@@ -8,6 +8,24 @@ export function preferredDraft(discovery){
  const model=models.find(m=>m?.name===CREATOR_PROFILE.modelName&&m.can_use===true&&typeof m.id==='string'&&m.id.trim());
  return {mode:'custom',modelId:model?.id??null,discoveryRevision:discovery?.revision??null,maxMode:true,variety:0,tasteMode:'OFF',duration:355,durationStrict:false,providerExecution:false};
 }
+// Consume a track-specific time plan from native musical intelligence, never infer lyrics from character count.
+export function assessDurationBalance(plan,target,sourceRevision){
+ const issues=[];
+ if(!plan||plan.sourceRevision!==sourceRevision||plan.targetSeconds!==target||!Number.isFinite(plan.bpm)||plan.bpm<=0||!Array.isArray(plan.sections)||!plan.sections.length)return {status:'HOLD',issues:['DURATION_PLAN_REQUIRED'],estimatedSeconds:null};
+ let bars=0,lastVoiceEnd=0,totalVoice=0;
+ for(const section of plan.sections){
+  if(!section||!Number.isFinite(section.bars)||section.bars<=0||!Number.isFinite(section.vocalSeconds)||section.vocalSeconds<0||typeof section.purpose!=='string'||!section.purpose.trim()){issues.push('SECTION_EVIDENCE');continue;}
+  const seconds=section.bars*240/plan.bpm;
+  if(section.vocalSeconds>seconds)issues.push('VOCAL_OVERFLOW');
+  if(section.vocalSeconds>0)lastVoiceEnd=(bars+section.bars)*240/plan.bpm;
+  totalVoice+=section.vocalSeconds;bars+=section.bars;
+ }
+ const estimatedSeconds=bars*240/plan.bpm;
+ if(Math.abs(estimatedSeconds-target)>240/plan.bpm*4)issues.push('TARGET_ALIGNMENT_REVIEW');
+ if(!Number.isFinite(plan.outroReserveSeconds)||plan.outroReserveSeconds<=0||estimatedSeconds-lastVoiceEnd+1e-8<plan.outroReserveSeconds)issues.push('ENDING_RESERVE');
+ for(const k of ['lyricDensity','delivery','repetition','instrumentalDevelopment','semanticCompleteness','underfillRisk','overfillRisk'])if(typeof plan[k]!=='string'||!plan[k].trim())issues.push('EVIDENCE_'+k);
+ return {status:issues.length?'HOLD':'PLAN_COHERENT',issues,estimatedSeconds,totalVoice,lastVoiceEnd,providerExecution:false};
+}
 const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
 export function inspect(d,discovery){
@@ -32,6 +50,8 @@ export function inspect(d,discovery){
  const e=d.audit?.[k];if(e?.status!=='PASS'||typeof e.evidence!=='string'||!e.evidence.trim())errors.push('AUDIT_'+k);
  }
  if(d.audit?.sourceRevision!==d.sourceRevision||!d.sourceRevision)errors.push('AUDIT_SOURCE');
+ const balance=assessDurationBalance(d.durationPlan,d.duration,d.sourceRevision);
+ if(balance.status!=='PLAN_COHERENT')errors.push(...balance.issues);
  // Creator-Evidenz: Extended wird in Stile ausschliessen eingegeben.
  // negative_style hat providerseitig Ausschlusssemantik; Audio-Wirkung bleibt ungetestet.
  if(d.duration<CREATOR_PROFILE.durationMin||d.duration>CREATOR_PROFILE.durationMax)warnings.push('DURATION_OUTSIDE_CREATOR_PREFERENCE');
@@ -39,7 +59,7 @@ export function inspect(d,discovery){
  const payload=errors.length?null:{title:d.title,style:d.style,lyrics:d.lyrics,negative_style:d.extended,custom_model_id:d.modelId,controls:{weirdness:d.weirdness/100,style_influence:d.styleInfluence/100,variety:d.variety},duration:d.duration,duration_strict:false,duration_guidance:true,max_mode:d.maxMode};
  // Freigabe bindet den gesamten Entwurf inklusive Audit, Discovery und kompiliertem Inhalt.
  const revision=payload?digest(canonical({draft:d,discovery,payload})):null;
- return {status:errors.length?'HOLD':'REVIEW_REQUIRED',errors,warnings,counts,revision,payload,providerExecution:false};
+ return {status:errors.length?'HOLD':'REVIEW_REQUIRED',errors,warnings,counts,revision,payload,balance,providerExecution:false};
 }
 export function release(d,discovery,approval){
  const result=inspect(d,discovery);
