@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "fc0432a0e120e6359282d5cbcdc683bc70935ef0",
+  "sourceCommit": "859a6660328a6e827c0fcad062e2ad76b8adbc9d",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b0f8c4df99c819196e1b84ccd6c16ab",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -119,12 +119,22 @@
       "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-execution-supervision/SKILL.md",
       "gitBlobSha1": "7755f884281180f5bc7717ef412c7ecd5e427e4f",
       "utf8Length": 1484
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-skill-integration/SKILL.md",
+      "gitBlobSha1": "9224797ca86937432370f45ae7078a4bef79db18",
+      "utf8Length": 5921
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/CONTINUOUS_GUIDANCE_OBSERVED_NODE_RECEIPT.json",
+      "gitBlobSha1": "d38c7ac7ad80fe19f4a9141a8965dead5724c009",
+      "utf8Length": 856
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
   "gates": {
     "releaseReadback": "PASS",
-    "testIndependentEvidence": "READBACK_PENDING_RAW_EXECUTION_LOG",
+    "testIndependentEvidence": "TAP_RECEIPT_REGISTERED_RAW_OUTPUT_REQUIRES_INDEPENDENT_INSPECTION",
     "nativeHost": "PENDING",
     "wholeRehydration": "PENDING",
     "productionPromotion": false
@@ -145,5 +155,14 @@
     "additionalCandidateSkills": 7,
     "hostAcceptance": "PENDING",
     "productionPromotion": false
+  },
+  "consumerIntegration": {
+    "skill": "lyvra-suno-skill-integration",
+    "references": 18,
+    "originalRecoveryCommit": "17d91351cfca957c361c7f2db8f587b935fc1e7a",
+    "status": "SOURCE_BOUND",
+    "packageReferenceAcceptance": "PENDING",
+    "hostAcceptance": "PENDING",
+    "nativeRuntimeDependencies": []
   }
 }
