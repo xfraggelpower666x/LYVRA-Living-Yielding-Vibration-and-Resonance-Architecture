@@ -13,3 +13,27 @@ export function trackView(draft,discovery){
  companion:{phase:'Track Review',status,project_key:'LYVRA:TRACK_DESIGN',source_revision:String(d.sourceRevision||'UNRESOLVED').slice(0,200),next_step:a.status==='HOLD'?'Entwurf reparieren und erneut prüfen':'Creator-Review durchführen'},
  actions:[{id:'review',kind:'verify',label:'Entwurf erneut prüfen',source:'R06.2 inspect',reason:'Änderungen erfordern neue Prüfung',effect:'Neue lokale Befunde und Revision',countercheck:'Keine Provider-Ausführung',status:'VORGESCHLAGEN'}]};
 }
+
+// Kontextadaptive Erweiterung der vorhandenen View-Datenbrücke, keine Provider-Aktion.
+const NAV=Object.freeze(['Übersicht','Track Design','Geräte','Copy Center','Evidenz','LiveCircle','Status']);
+const FACETS=Object.freeze(['Track Design','Music Memory','Audio Analytics','Studio 2','Speech Design','MCP Control']);
+export function interactiveView(draft,discovery,context={}){
+ const base=trackView(draft,discovery), a=inspect(draft,discovery);
+ const revision=draft?.sourceRevision;
+ const bound=typeof revision==='string'&&revision.length>0&&context.sourceRevision===revision&&context.projectKey==='LYVRA:TRACK_DESIGN';
+ const active=bound&&NAV.includes(context.currentView)?context.currentView:'Übersicht';
+ const facets=FACETS.map(label=>({label,status:bound&&Array.isArray(context.verifiedFacets)&&context.verifiedFacets.includes(label)?'VERIFIZIERT':'READBACK_PENDING'}));
+ const suggestions=[];
+ const add=(id,label,reason,effect,countercheck)=>suggestions.push({id,kind:'verify',label,reason,effect,countercheck,source:'R06.2 inspect',status:'VORGESCHLAGEN',providerExecution:false});
+ const errors=a.errors??[];
+ if(errors.some(x=>x==='VOCAL_OVERFLOW'||x==='ENDING_RESERVE'||x==='TARGET_ALIGNMENT_REVIEW'||x==='DURATION_PLAN_REQUIRED'||x.startsWith('EVIDENCE_'))){
+ add('phrase','Vocal-Phrasen optimieren','Zeitplan oder Evidenz lückenhaft','Artikulation und Gesangsdichte neu prüfen','Story und funktionale Emojis erhalten');
+ add('timeline','Zeitarchitektur ausbalancieren','Zeitplan muss zur Dauer passen','Instrumental- und Vocal-Raum neu prüfen','Geschütztes Ending prüfen');
+ add('causal','Kausale Beziehungen untersuchen','Musikalischer Zeitbefund benötigt Prüfung','BPM, Phrasen, Motor und Ending untersuchen','Kein Audioergebnis behaupten');
+ }
+ if(errors.includes('VARIETY_TASTE_CONFLICT'))add('taste','Variety und Taste prüfen','Taste nur bei Variety 1','Manuelle Route oder Taste OFF prüfen','Keine automatische Provider-Änderung');
+ if(errors.includes('MODEL_NOT_VERIFIED'))add('model','Modellverfügbarkeit prüfen','Keine belegte Modellauswahl','Aktuelle Discovery lesen','Keine Generierung');
+ if(errors.includes('TITLE_CHARACTERS'))add('title','Titel korrigieren','Unzulässige Titelzeichen','Nur Titel prüfen','Emojis in übrigen Feldern erhalten');
+ if(!bound)add('continuity','Quellbindung prüfen','UI-Kontext nicht revisionsgebunden','Native Kontinuität lesen','Keine fremde Aktivierung');
+ return {...base,navigation:{active,items:NAV.map(label=>({label,selected:label===active,kind:'view'})),facets},actions:[...base.actions,...suggestions],providerExecution:false,contextStatus:bound?'VERIFIZIERT':'READBACK_PENDING'};
+}

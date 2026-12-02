@@ -26,3 +26,6 @@ Mit `--fragment` erzeugt der Skill ein HTML-Fragment. Mit `--checkpoint ui-hando
 - **Wiederaufnahme:** Der UI-Handoff speichert Ansichts-ID, Projektkennung und Commit. Der native Checkpoint bleibt für Fachzustand und Arbeitsfortsetzung zuständig.
 
 Verwende die mitgelieferte `START.html` zur Erkundung der generischen Vorlage. Der produktive Whole-Start bezieht seine Ansicht über den Python-Einstieg und den exakt bezeichneten Git-Commit. Die Anzeige eines passenden Blob-Fingerprints belegt Git-Dateiparität und trifft keine Aussage über einen Plugin-Start oder eine externe Ausführung.
+
+## R06.2 Candidate — interaktive SUNO-MCP-Erweiterung
+Der bestehende Track-Adapter bietet interactiveView als additive Datenbrücke; unveränderte trackView-Ausgabe bleibt kompatibel. Sieben bestehende Navigationseinträge erhalten. Weitere Facetten nur bei revisionsgebundenem Fähigkeitsnachweis als verifiziert markieren. Kontextabhängige Vorschläge aus tatsächlichen lokalen Fehlercodes ableiten; Quelle, Grund, Wirkung und Gegenprobe angeben. View-Wechsel verändert keine Fachentscheidung. Host-native Klicks dürfen ausschließlich konkrete lokale Prüfaufträge auslösen; keine Generierung, Downloads oder Credit-Nutzung. Bei fehlendem Host-Aktionsnachweis lesbare Befehle verwenden. Candidate ist nicht produktiver Current; Renderer- und Plugin-Host-Abnahme separat.
