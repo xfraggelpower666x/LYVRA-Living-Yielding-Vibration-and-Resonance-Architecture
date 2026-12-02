@@ -158,7 +158,13 @@
       "LYVRA_NATIVE_RUNTIME/facets/studio2/CREATOR_UI_EVIDENCE.md",
       "LYVRA_NATIVE_RUNTIME/facets/speech_design/SUB_REHYDRATION.md",
       "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_LYRIC_INTELLIGENCE.md",
-      "LYVRA_NATIVE_RUNTIME/current/music/LYRIC_SOURCE_INTELLIGENCE_EVOLUTION_REV96_2026-10-07.md"
+      "LYVRA_NATIVE_RUNTIME/current/music/LYRIC_SOURCE_INTELLIGENCE_EVOLUTION_REV96_2026-10-07.md",
+      "LYVRA_NATIVE_RUNTIME/current/music/SUNO_RESOURCE_INTEGRATION.mjs",
+      "LYVRA_NATIVE_RUNTIME/current/music/SUNO_RESOURCE_INTEGRATION.test.mjs",
+      "LYVRA_NATIVE_RUNTIME/current/music/PRIVATE_RESEARCH_CONSUMERS.mjs",
+      "LYVRA_NATIVE_RUNTIME/current/music/PRIVATE_RESEARCH_CONSUMERS.test.mjs",
+      "LYVRA_NATIVE_RUNTIME/current/music/SUNO_RESOURCE_INTEGRATION_RECEIPT_20261201.json",
+      "LYVRA_NATIVE_RUNTIME/current/music/PRIVATE_RESEARCH_CONSUMERS_RECEIPT_20261202.json"
     ],
     "NATIVE_SKILLS_AND_ADAPTERS": [
       "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/SKILL.md",
@@ -207,7 +213,9 @@
       "LYVRA_NATIVE_RUNTIME/continuity/WORKSPACE_HANDOFF_CONTRACT.md"
     ],
     "FACET_LIFECIRCLE_REHYDRATION": [
-      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md"
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md",
+      "WEBLyvra/README.md",
+      "WEBLyvra/artist-discovery/README.md"
     ],
     "FACET_FOREGROUND_NAVIGATION": [
       "LYVRA_NATIVE_RUNTIME/current/governance/FACET_FOREGROUND_NAVIGATION.md"
@@ -2747,5 +2755,14 @@
     "foreign_writes": false,
     "no_new_router": true,
     "no_new_controller": true
+  },
+  "resource_integration_r01_20261202": {
+    "status": "CANDIDATE_SOURCE_BINDING_HOST_PENDING",
+    "private_registry_resolution": "EXISTING_AUTHORIZED_OWNER_VAULT_ONLY",
+    "public_private_payload": false,
+    "host_acceptance": "NOT_VERIFIED",
+    "plugin_adoption": "PENDING",
+    "test_receipts": "RECORDED_NOT_INDEPENDENTLY_REEXECUTED_IN_THIS_ROUND",
+    "no_foreign_autoload": true
   }
 }
