@@ -1,0 +1,41 @@
+{
+  "status": "PARTIAL",
+  "provenance": {
+    "type": "CREATOR_SUPPLIED_HISTORICAL_CHAT_EXPORT",
+    "title": "Host Abnahmebericht erstellen",
+    "exportedAt": "2026-12-02T16:55:47.561Z",
+    "tool": "ChatSnapAI 2.17.54",
+    "messageCount": 4,
+    "scope": "Development/Simulation",
+    "sourceFile": "Eingefügter Text(5).txt",
+    "rawReportStored": false
+  },
+  "releaseId": "pluginrel_6b104ace06248191b45dae9a2af3b259",
+  "productionHead": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
+  "developmentBase": "0885e9915654b86543ae26ef255936ad949c0f50",
+  "gates": {
+    "H01": "PARTIAL",
+    "H02": "PARTIAL",
+    "H03": "CALLBACK_READBACK_PENDING",
+    "H04": "REPORTED_CHAT_ROUNDTRIP_PASS_NOT_PLUGIN_E2E",
+    "H05": "SIMULATION",
+    "H06": "OPEN",
+    "H07": "OPEN",
+    "H08": "OPEN"
+  },
+  "limitations": [
+    "Export contains matching follow-up user command and assistant response; independent click telemetry absent",
+    "Reported earlier tool reads are historical claims, not fresh execution evidence",
+    "No independent automatic skill dispatch or daemon callback receipt",
+    "No full pointer and adapter rehydration"
+  ],
+  "reportedSafety": {
+    "python": 0,
+    "providerCalls": 0,
+    "writes": 0,
+    "creditActions": 0,
+    "windows": "HOLD"
+  },
+  "productionPromotion": false,
+  "backupRef": "backup/lyvra-pre-host-evidence-20261202-0885e99"
+}
