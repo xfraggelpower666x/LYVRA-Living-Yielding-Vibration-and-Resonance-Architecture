@@ -1,6 +1,6 @@
 {
   "schema": "LYVKAI_RELEASE_CANDIDATE_V1",
-  "status": "SOURCE_OVERLAY_READY_NOT_PUBLISHED",
+  "status": "ASSEMBLED_OVERLAY_VERIFIED_NOT_PUBLISHED",
   "version": "1.0.5",
   "sourceCommit": "c1abf2fb08a012c29368ff72eab3e53bf1b75bb6",
   "baseRelease": "1.0.4",
@@ -52,13 +52,43 @@
   ],
   "preserveAllOtherFiles": true,
   "changedSkillsAppendOnlyVerified": true,
-  "unchangedFileByteParity": "NOT_FULLY_READ",
+  "unchangedFileByteParity": "NOT_PROVEN_REMOTE_DELTA_PRESERVATION_REQUIRED",
   "privacy": "SCOPED_CHANGED_SKILL_PATTERN_AND_LOCATOR_SCREEN_PASS_NOT_FULL_SECURITY_AUDIT",
-  "packageAssembly": "NOT_PERFORMED",
+  "packageAssembly": "SIX_FILE_UTF8_OVERLAY_STORED_AND_EXACT_READBACK",
   "hostAcceptance": "PARTIAL",
   "releaseAuthorization": false,
   "productionPromotion": false,
   "pythonExecuted": false,
   "windows": "HOLD",
-  "backupRef": "backup/lyvra-pre-105-rc-20261202-c1abf2f"
+  "backupRef": "backup/lyvra-pre-105-rc-20261202-c1abf2f",
+  "assembledOverlay": {
+    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_OVERLAY.json",
+    "commit": "00fb49953e8baa5685bbd617d4e170fd7da9d3cd",
+    "gitBlobSha1": "8e5cbc158ec172f698c3c17fbdd6a59a6fcb3720",
+    "files": [
+      "skills/lyvra-suno-provider-intelligence/SKILL.md",
+      "skills/lyvkai-relational-music/SKILL.md",
+      "skills/lyvkai-continuous-guidance/SKILL.md",
+      "skills/lyvra-suno-skill-integration/SKILL.md",
+      "plugin.json",
+      ".codex-plugin/plugin.json"
+    ],
+    "versions": "1.0.5_BOTH_VERSION_ONLY",
+    "appBinding": "ORIGINAL_CONFIRMED_NOT_IN_OVERLAY"
+  },
+  "originalInventoryReadback": {
+    "filesRead": 76,
+    "sizeMatched": 75,
+    "catalogue": {
+      "path": "skills/lyvra-suno-provider-intelligence/references/SUNO_ORIGINAL_TOOL_CATALOG.txt",
+      "listedBytes": 49330,
+      "readBytes": 48416,
+      "lfCount": 914,
+      "delta": 914,
+      "interpretation": "CONSISTENT_WITH_CRLF_NORMALIZATION_NOT_HASH_VERIFIED",
+      "excludedFromOverlay": true
+    },
+    "evidence": "PRIOR_DIRECT_RELEASE_1.0.4_READBACK"
+  },
+  "assemblyBackupRef": "backup/lyvra-pre-105-assembly-20261202-0689c15"
 }
