@@ -1,0 +1,34 @@
+{
+  "schema": "LYVKAI_RELEASE_EVIDENCE_V1",
+  "status": "PUBLISHED_PRIVATE_RELEASE_READBACK_VERIFIED",
+  "version": "1.0.5",
+  "releaseId": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
+  "previousReleaseId": "pluginrel_6b104ace06248191b45dae9a2af3b259",
+  "pluginId": "plugin_asdk_app_6b08c6cae0348191a9d796cecb409a45",
+  "sourceCommit": "dc498034de697cd8bf4f16b76caa2efdcc98f4f7",
+  "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
+  "overlay": {
+    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_OVERLAY.json",
+    "blob": "8e5cbc158ec172f698c3c17fbdd6a59a6fcb3720",
+    "files": 6,
+    "exactReadback": 6
+  },
+  "inventory": {
+    "files": 76,
+    "skills": 18,
+    "deletedPathsRequested": 0,
+    "catalogueListedBytes": 49330
+  },
+  "appBinding": "ORIGINAL_VERIFIED",
+  "visibility": "PRIVATE",
+  "evidenceMethod": "DIRECT_PLUGIN_CREATOR_UPDATE_AND_READBACK_IN_PREVIOUS_TURN; FRESH_RELEASE_METADATA_AND_INVENTORY_CONFIRMED_THIS_TURN",
+  "unchangedFileByteParity": "NOT_FULLY_VERIFIED",
+  "nativeHost": "PARTIAL",
+  "wholeRehydration": "PENDING",
+  "productionPromotion": false,
+  "pythonExecuted": false,
+  "nodeTestExecuted": false,
+  "windows": "HOLD",
+  "foreignWrites": false,
+  "backupRef": "backup/lyvra-pre-105-release-closure-20261202-dc49803"
+}
