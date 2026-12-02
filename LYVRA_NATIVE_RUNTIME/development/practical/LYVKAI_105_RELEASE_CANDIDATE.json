@@ -1,0 +1,64 @@
+{
+  "schema": "LYVKAI_RELEASE_CANDIDATE_V1",
+  "status": "SOURCE_OVERLAY_READY_NOT_PUBLISHED",
+  "version": "1.0.5",
+  "sourceCommit": "c1abf2fb08a012c29368ff72eab3e53bf1b75bb6",
+  "baseRelease": "1.0.4",
+  "baseReleaseId": "pluginrel_6b104ace06248191b45dae9a2af3b259",
+  "pluginId": "plugin_asdk_app_6b08c6cae0348191a9d796cecb409a45",
+  "appBindingPreserve": true,
+  "inventory": {
+    "files": 76,
+    "skills": 18,
+    "changedSkills": 4,
+    "relativeLinksChecked": 20,
+    "missingRelativeLinks": 0
+  },
+  "overlay": [
+    {
+      "skill": "lyvra-suno-provider-intelligence",
+      "path": "skills/lyvra-suno-provider-intelligence/SKILL.md",
+      "blob": "6837d04f8dd058443b3509dfdd6bb5e6aaa49cc6"
+    },
+    {
+      "skill": "lyvkai-relational-music",
+      "path": "skills/lyvkai-relational-music/SKILL.md",
+      "blob": "03abd2ede4a20e4a25451e5a29528da28b22694a"
+    },
+    {
+      "skill": "lyvkai-continuous-guidance",
+      "path": "skills/lyvkai-continuous-guidance/SKILL.md",
+      "blob": "e65f4adea88dbe56f637544af5e74accbd2415e4"
+    },
+    {
+      "skill": "lyvra-suno-skill-integration",
+      "path": "skills/lyvra-suno-skill-integration/SKILL.md",
+      "blob": "e2b903829250a55dfccd8cc2e77b7dd7e4e4cfa7"
+    }
+  ],
+  "metadataUpdates": [
+    {
+      "path": "plugin.json",
+      "change": "version only",
+      "from": "1.0.4",
+      "to": "1.0.5"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "change": "version only",
+      "from": "1.0.4",
+      "to": "1.0.5"
+    }
+  ],
+  "preserveAllOtherFiles": true,
+  "changedSkillsAppendOnlyVerified": true,
+  "unchangedFileByteParity": "NOT_FULLY_READ",
+  "privacy": "SCOPED_CHANGED_SKILL_PATTERN_AND_LOCATOR_SCREEN_PASS_NOT_FULL_SECURITY_AUDIT",
+  "packageAssembly": "NOT_PERFORMED",
+  "hostAcceptance": "PARTIAL",
+  "releaseAuthorization": false,
+  "productionPromotion": false,
+  "pythonExecuted": false,
+  "windows": "HOLD",
+  "backupRef": "backup/lyvra-pre-105-rc-20261202-c1abf2f"
+}
