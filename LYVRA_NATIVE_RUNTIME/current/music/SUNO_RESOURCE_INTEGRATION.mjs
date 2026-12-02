@@ -2,7 +2,7 @@
 const WEB = new Set(["WEBLYVRA_MAIN_WEBSITE","WEBLYVRA_ARTIST_DISCOVERY"]);
 const READ = new Set(["library_list","workspaces_list"]);
 const PURPOSES = new Set(["LEARNING","DISCOVERY","VERIFICATION"]);
-export function authorizeResearch({workspace,tool,purpose,authenticatedPrivateContext=false,publicRequest=false}={}) {
+export function authorizeResearch({workspace,tool,purpose,authenticatedPrivateContext=false,publicRequest}={}) {
   if (!WEB.has(workspace) || authenticatedPrivateContext !== true || publicRequest !== false || !READ.has(tool) || !PURPOSES.has(purpose)) return false;
   return true;
 }
