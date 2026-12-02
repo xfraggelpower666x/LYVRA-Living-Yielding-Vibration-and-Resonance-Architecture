@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "c31e95de6c9f462f283fe46a156349d06d413b41",
+  "sourceCommit": "47cd2460de401276807041a383f040fd9734b470",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b104ace06248191b45dae9a2af3b259",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -37,8 +37,8 @@
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
-      "gitBlobSha1": "0f121a0c79902c6c46b1a9369e7fc7654d5520be",
-      "utf8Length": 10630
+      "gitBlobSha1": "8c454c11f27721c71ee1fb1375bc76d4188667ff",
+      "utf8Length": 11610
     },
     {
       "path": ".github/workflows/lyvra-r062-candidate.yml",
@@ -122,8 +122,8 @@
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-skill-integration/SKILL.md",
-      "gitBlobSha1": "f9e6e20b7233ab495cb2dafa173e80fbb50ad85a",
-      "utf8Length": 8484
+      "gitBlobSha1": "e2b903829250a55dfccd8cc2e77b7dd7e4e4cfa7",
+      "utf8Length": 9671
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/CONTINUOUS_GUIDANCE_OBSERVED_NODE_RECEIPT.json",
@@ -198,19 +198,27 @@
   "dualNativeBinding": {
     "status": "CANDIDATE_SOURCE_BOUND_PARTIAL",
     "lyvraAuthority": "PRODUCTIVE_GITHUB_BRANCH_LYVRA",
-    "kaironAuthority": "UNRESOLVED_STAGED_MIGRATION",
-    "kaironPublicWitness": "f659cc7dba3e8272bfb49e67dda08e3d0e351eee",
+    "kaironAuthority": "INDEPENDENT_NATIVE_STAGED_CANDIDATE",
+    "kaironPublicWitness": "566bf518e2879741512dee08cfa54698e5a2f2c4",
     "privateContentCopied": false,
     "hostAcceptance": "PARTIAL",
     "releaseSourceParity": "CHANGED_CONSUMER_DEVELOPMENT_ONLY",
     "productionPromotion": false,
     "lifecycleStatus": "SOURCE_BOUND",
     "kaironGuidanceWitness": {
-      "commit": "f659cc7dba3e8272bfb49e67dda08e3d0e351eee",
+      "commit": "566bf518e2879741512dee08cfa54698e5a2f2c4",
       "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
       "blob": "cbb27e33f6e11a09d61bdb3dbc221e3a6321c5f8"
     },
-    "kaironProductionAuthority": "UNRESOLVED_STAGED_MIGRATION"
+    "kaironProductionAuthority": "NOT_PROMOTED",
+    "kaironMigrationStatus": "STRUCTURAL_MIGRATION_VERIFIED_BY_NATIVE_RECEIPTS",
+    "kaironCandidateContinuity": "BOUND",
+    "kaironCreativeWork": "ALLOWED_WITH_SCOPED_VERIFIED_NATIVE_CONTRACTS",
+    "kaironPublicRegistryBlob": "fed608a329e8ff3dda72b5f69d15ce6e3779c682",
+    "kaironExecutionWitness": "b03a5b89f686a6d5deec9003e34719a8760160d9",
+    "kaironRootLockWitness": "5635543de1fccdf28ab6ad821c3b86ef7d94e6aa",
+    "kaironPendingRegistryBindings": 0,
+    "kaironPrivacyAcceptance": "PARTIAL"
   },
   "hostEvidence": {
     "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_HOST_ACCEPTANCE_IMPORTED_RECEIPT.json",
