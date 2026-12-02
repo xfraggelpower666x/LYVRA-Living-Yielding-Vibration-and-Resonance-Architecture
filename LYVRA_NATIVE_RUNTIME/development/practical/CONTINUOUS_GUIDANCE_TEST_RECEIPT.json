@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "sourceCommit": "850336c5d04ea98576c366b7c08011d515081746",
+  "execution": "Actual isolated container Node runtime; source reconstructed from full GitHub readback and verified using git hash-object",
+  "runtime": "v22.16.0",
+  "command": "node --test continuous-guidance.test.mjs",
+  "blobs": {
+    "continuous-guidance.mjs": "9195e279f77072db376ef6de14bf02f751f7c883",
+    "continuous-guidance.test.mjs": "7e26e6676df6ca7b1e599ebb634c5c7a463639f3"
+  },
+  "tests": 16,
+  "pass": 16,
+  "fail": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "todo": 0,
+  "duration_ms": 97.274552,
+  "exit_code": 0,
+  "hostAcceptance": "PENDING",
+  "ciAcceptance": "PENDING",
+  "productionPromotion": false
+}
