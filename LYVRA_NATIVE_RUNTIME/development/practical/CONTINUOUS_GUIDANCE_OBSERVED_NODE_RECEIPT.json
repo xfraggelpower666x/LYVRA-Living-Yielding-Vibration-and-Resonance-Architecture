@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "sourceCommit": "7b73761b13b789de22256080ac36805afde502d3",
+  "execution": "Observed container.exec Node runtime, reconstructed files matched git hash-object before invocation",
+  "node": "v22.16.0",
+  "git": "2.47.3",
+  "command": "node --test continuous-guidance.test.mjs",
+  "blobs": {
+    "continuous-guidance.mjs": "9195e279f77072db376ef6de14bf02f751f7c883",
+    "continuous-guidance.test.mjs": "7e26e6676df6ca7b1e599ebb634c5c7a463639f3"
+  },
+  "tapSummary": "1..16\n# tests 16\n# suites 0\n# pass 16\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 117.723731",
+  "exitCode": 0,
+  "tests": 16,
+  "pass": 16,
+  "fail": 0,
+  "backupRef": "backup/lyvra-pre-acceptance-20261202-7b73761",
+  "backupReadback": "7b73761b13b789de22256080ac36805afde502d3",
+  "hostAcceptance": "PENDING",
+  "productionPromotion": false
+}
