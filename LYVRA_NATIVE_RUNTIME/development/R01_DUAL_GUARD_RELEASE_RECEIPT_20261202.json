@@ -1,0 +1,89 @@
+{
+  "schema": "LYVRA_DUAL_GUARD_RELEASE_RECEIPT_V1",
+  "date": "2026-12-02",
+  "production_head": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
+  "candidate_parent": "1d01ae44da2b47fee50b6a87a6aac7330f20c4f2",
+  "status": "RELEASE_SOURCE_READBACK_VERIFIED_HOST_PENDING",
+  "releases": [
+    {
+      "surface": "Native Runtime",
+      "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+      "previous_version": "0.1.95",
+      "version": "0.1.96",
+      "release_id": "pluginrel_6b106142102c8191aaea0fb400a7775c",
+      "guard_paths": [
+        "skills/lyvra-skill-runtime/SKILL.md",
+        "skills/lyvra-systemstart/SKILL.md",
+        "skills/lyvra-update-governance/SKILL.md"
+      ],
+      "manifest_versions": [
+        "0.1.96",
+        "0.1.96"
+      ],
+      "skill_count": 30,
+      "asset_entry_count": 6
+    },
+    {
+      "surface": "ALIVE",
+      "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+      "previous_version": "0.13.91",
+      "version": "0.13.92",
+      "release_id": "pluginrel_6b10615fe1288191bb4b56f79cde767f",
+      "guard_paths": [
+        "skills/instructions/SKILL.md",
+        "skills/rehydration-continuity/SKILL.md"
+      ],
+      "manifest_versions": [
+        "0.13.92",
+        "0.13.92"
+      ],
+      "skill_count": 28,
+      "asset_entry_count": 6
+    },
+    {
+      "surface": "Lyv.Kai MCP",
+      "version": "1.0.4",
+      "release_id": "pluginrel_6b104ace06248191b45dae9a2af3b259",
+      "unchanged": true,
+      "guard_paths": [
+        "skills/lyvkai-execution-supervision/SKILL.md",
+        "skills/lyvkai-continuous-guidance/SKILL.md"
+      ]
+    }
+  ],
+  "evidence": {
+    "origin": "Observed Plugin Creator update responses and subsequent direct get_plugin_files readbacks in preceding conversation turns on 2026-12-02",
+    "updated_plugins": 2,
+    "updated_guard_bindings": 5,
+    "updated_manifest_versions": 4,
+    "unchanged_guard_bindings": 2,
+    "limitations": "Guard text presence and manifest versions verified; asset counts are inventory evidence, not binary hash parity. Independent fresh host enforcement not tested."
+  },
+  "transport": {
+    "method": "Direct Plugin Creator update_plugin with existing plugin_id and fresh expected_release_id; host transfers local path of internally generated minimal ZIP overlay containing changed skills and both manifests.",
+    "observed_success": true,
+    "full_archive_reinstall": false,
+    "delete_paths_used": false,
+    "manual_user_archive_update_required": false,
+    "plain_text_update_endpoint_verified": false,
+    "policy": "No full archive replacement or manual archive workflow. Use direct Creator operation with minimal internal transport only when authorized; never invent alternate source write endpoint."
+  },
+  "constraints": {
+    "python_execution": false,
+    "windows_development": "HOLD",
+    "credits_consumed": 0,
+    "production_pointer_mutated": false,
+    "private_source_payload_published": false
+  },
+  "remaining": [
+    "Independent GPT-native host acceptance",
+    "Whole fingerprint closure",
+    "Production promotion only after all required gates"
+  ],
+  "fingerprint_progress": {
+    "last_persisted_count": 52,
+    "last_observed_sequential_count": 56,
+    "registered": 308
+  },
+  "recovery_anchor": "lyvra-recovery-pre-dual-guard-20261202"
+}
