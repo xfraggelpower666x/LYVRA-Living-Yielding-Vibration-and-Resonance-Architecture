@@ -1,0 +1,94 @@
+{
+  "status": "DEVELOPMENT_CANDIDATE",
+  "authority": "LYVRA",
+  "sourceCommit": "5eecf72cc5a1d717a4d54bd9ae9482b5ac766c9a",
+  "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
+  "release": "pluginrel_6b0f8c4df99c819196e1b84ccd6c16ab",
+  "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
+  "rehydrationOrder": [
+    "Whole LYVRA verified current",
+    "existing shared daemon",
+    "scoped context and adapter",
+    "candidate guidance source and release evidence",
+    "post-step evaluation",
+    "host consumer",
+    "return control to LYVRA"
+  ],
+  "carriers": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/continuous-guidance.mjs",
+      "gitBlobSha1": "9195e279f77072db376ef6de14bf02f751f7c883",
+      "utf8Length": 2775
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/continuous-guidance.test.mjs",
+      "gitBlobSha1": "7e26e6676df6ca7b1e599ebb634c5c7a463639f3",
+      "utf8Length": 2786
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/CONTINUOUS_GUIDANCE_TEST_RECEIPT.json",
+      "gitBlobSha1": "e23240e4e13603a9d132c3e6cd54628a902a10fc",
+      "utf8Length": 706
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_103_RELEASE_EVIDENCE.json",
+      "gitBlobSha1": "adce630820933173a2e22654bcca14a0d5f43ad6",
+      "utf8Length": 3373
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
+      "gitBlobSha1": "cb6ca3c7cb0d1d5ca87bdcfebeee412dc01fbe98",
+      "utf8Length": 6446
+    },
+    {
+      "path": ".github/workflows/lyvra-r062-candidate.yml",
+      "gitBlobSha1": "24cc8f0362c3d11f479aa8241adf48db4064cd06",
+      "utf8Length": 1762
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-music-memory/SKILL.md",
+      "gitBlobSha1": "e4bb43d93919d8d450874ca78be1883f707a12c3",
+      "utf8Length": 1591
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-speech-design/SKILL.md",
+      "gitBlobSha1": "eb7b784197ce3870f0e1b3cc2196c4bcbb6abe52",
+      "utf8Length": 1560
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-studio2/SKILL.md",
+      "gitBlobSha1": "57529cd5de1731b66d0a080916b32a4d1ecd6984",
+      "utf8Length": 1454
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-audio-analytics/SKILL.md",
+      "gitBlobSha1": "704bb07f481a89397f086e3a0e49dbb2c075b103",
+      "utf8Length": 1625
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-continuous-guidance/SKILL.md",
+      "gitBlobSha1": "0b52adb07baca5977da8656f36e10aa82a369255",
+      "utf8Length": 1967
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-provider-intelligence/SKILL.md",
+      "gitBlobSha1": "923b79a70d3358b5f74f8add9b457e2e42e14348",
+      "utf8Length": 4843
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-visual-guide/SKILL.md",
+      "gitBlobSha1": "ef7442323bb37233d4885dd208b1e36e81743b3a",
+      "utf8Length": 8755
+    }
+  ],
+  "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
+  "gates": {
+    "releaseReadback": "PASS",
+    "testIndependentEvidence": "PENDING_RECONCILIATION",
+    "nativeHost": "PENDING",
+    "wholeRehydration": "PENDING",
+    "productionPromotion": false
+  },
+  "noForeignActivation": true,
+  "authoritativeCurrent": false
+}
