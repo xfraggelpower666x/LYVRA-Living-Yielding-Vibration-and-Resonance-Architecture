@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "dc53583075023d1e0c8ea8b9b89670bb64e7e14c",
+  "sourceCommit": "c31e95de6c9f462f283fe46a156349d06d413b41",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b104ace06248191b45dae9a2af3b259",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -216,6 +216,18 @@
     "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_HOST_ACCEPTANCE_IMPORTED_RECEIPT.json",
     "H04": "REPORTED_CHAT_PASS",
     "originalPluginE2E": "PARTIAL",
-    "rawReportStored": false
+    "rawReportStored": true,
+    "rawReportStorage": "AUTHORIZED_PRIVATE_LYVRA_VAULT",
+    "rawReportProvenance": {
+      "type": "CREATOR_SUPPLIED_HISTORICAL_CHAT_EXPORT",
+      "exportedAt": "2026-12-02T16:55:47.561Z",
+      "sourceBytes": 39189,
+      "gitBlobSha1": "8ff1bd6bbd19f66e0cc531b0da909be62ef74ff2",
+      "sourceSha256": "58d09f7c55fc0c58051e268b9290f0218956103b8f52f9dd08cc220e50e5265f",
+      "readback": "EXACT_ORIGINAL_BYTES_VERIFIED",
+      "privatePayloadMirrored": false,
+      "privateLocator": "AUTHORIZED_PRIVATE_REPOSITORY_ONLY",
+      "historicalEvidenceNotNativeHostPass": true
+    }
   }
 }
