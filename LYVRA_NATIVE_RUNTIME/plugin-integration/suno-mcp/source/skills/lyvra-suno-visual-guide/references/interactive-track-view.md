@@ -1,20 +1,14 @@
-# Interaktive Ansicht für Track Design
+# GPT-native interaktive Track-Ansicht
 
-Die Browseransicht projiziert den vorhandenen SUNO-MCP-Checkpoint auf Übersicht, Track Design, Geräte, Copy Center, Evidenz, LiveCircle und Status. Sie zeigt die aktive Route. Für eine andere Route rendere denselben Track-Checkpoint mit der gewählten Route erneut.
+Die sieben ursprünglichen Ansichten bleiben erhalten: Übersicht, Track Design, Geräte, Copy Center, Evidenz, LiveCircle, Status. Rendere direkt im Chat aus demselben geprüften Track-Checkpoint. Keine Python-, HTML-, Desktop- oder lokale Server-Abhängigkeit. Gerätewechsel verwendet dieselbe Track-Revision; keine stillen Feldänderungen. Der aktuelle Arbeitskontext hat Vorrang: DEVELOPMENT, SIMULATION, PRODUCTION oder gesondert autorisiertes EXECUTION. Ein View-Wechsel ist keine Facettenaktivierung.
 
-```bash
-python3 -B skills/lyvra-suno-visual-guide/scripts/render_track.py CHECKPOINT.json track-view.html --project PROJEKT --track TRACK --route PC_BROWSER
-```
+## Native Visual Intelligence
+Zeige Quelle, Status, Grund, erwartete Wirkung, Gegenprobe und Unsicherheit. Messdaten nur aus tatsächlichen Belegen; qualitative Diagramme ausdrücklich ABGELEITET. Chart-Absicht, Einheiten, Vergleichsbasis und Quelle bestimmen die Darstellung. Offene Evidenz bleibt sichtbar. Keine erdachten Daten.
 
-Führe den Befehl ab Paketwurzel aus und öffne die Ausgabe im Browser. Verwende `--fragment` für einen Host, der die interaktive Ausgabe tatsächlich unterstützt. `--expected-source-ref` nimmt den unabhängig gelesenen produktiven Git-Commit entgegen. `--current` nimmt eine vorhandene lokale Track-Fassung für die bestehende Konfliktprüfung entgegen. Verwende Projekt und Track aus dem bestätigten Arbeitskontext.
+## Dynamic Menu und Suggestion Click
+Erzeuge verfügbare Vorschläge aus dem aktuellen Projekt, Quellrevision, Ansicht und Evidenz. Prüfe Voraussetzungen und priorisiere Readback, Klärung, Prüfung, Navigation. Sperre stale/fremde oder nicht freigegebene Aktionen. Direkter sicherer lokaler Auftrag nur bei tatsächlich verfügbarer nativer Host-Aktion; andernfalls lesbarer Befehl, kein behaupteter Versand. Kein automatischer Produktionswechsel und keine Provider-Ausführung. Präferenzen sind keine Authority.
 
-Beim Kopieren erhältst du den vollständigen Text der geprüften aktiven Gerätefassung. Die Zähler verwenden exakt diese Texte. Stale, ausstehende und überlange Extended-Fassungen bleiben im Track-Checkpoint und erscheinen ohne Feldkopieraktion. Dieser lokale Renderer zeigt die vorhandenen Payloads. Beobachtete Suno-Bedienelemente, Drift Forecast, Bilder und die vom Chat angebotenen Aktionen bleiben Teil des nativen Copy Centers.
+## Copy und Kontinuität
+Nur vollständige exakt geprüfte Gerätefelder kopieren. Fehlende, alte und überlange Fassungen erhalten, aber nicht aktiv kopieren. Exakte UTF-16-Zähler nur nach Berechnung. Handoff bindet Projekt, Track, Quelle, Revision, Ansicht und Modus; bei fremder oder veralteter Bindung Ausgangsansicht aus gültigem Checkpoint verwenden. Präferenzen separat vom musikalischen Stand. Keine Speicherung ohne belegten Speicherweg.
 
-Der Visual Daemon zeigt Quellenlücken und nächste Gegenproben. Beobachtung, erwartete Wirkung und Alternativerklärung bleiben lesbar getrennt. Die Chart-Werkbank übernimmt in der lokalen Ansicht manuell bereitgestellte Werte. Track-Entwürfe erzeugen keine Messdaten.
-
-**UI-Handoff kopieren** übernimmt nur die Ansicht. Übergebe ihn bei erneuter Ausgabe mit `--ui-handoff ANSICHT.json` zusammen mit dem bestehenden Track-Checkpoint. Die Projektbindung umfasst Projekt und Track. Die Revisionsbindung umfasst Quellreferenz und Track-Revision. Bei einem veralteten oder fremden UI-Handoff verwendet der Renderer den Startstand aus dem gültigen Track-Checkpoint. Die separat gewählte lokale Darstellungspräferenz verändert keinen musikalischen Stand.
-
-Vorlage: LYVRA Intelligent UI Coding Template v0.85.1. Der 666CLIC-Entwurf dient als Referenz für Belegtrennung und Gegenprüfungen.
-
-## R06.2 Candidate: Arbeitskontext
---work-context DEVELOPMENT, SIMULATION (Standard) oder PRODUCTION (explizit). Revisionsgebundene Vorschläge können als strukturierter lokaler Prüfauftrag kopiert werden. Keine automatische Facettenaktivierung oder Provider-Ausführung. Der HTML-Renderer besitzt keinen belegten ChatGPT-Turn-Adapter; der Kopierweg bleibt ausdrücklich als solcher gekennzeichnet. Die native Chat-Aktionsfläche benötigt eine getrennte Host-Abnahme.
+Legacy-Renderer und Originaldokumentation bleiben als Recovery unter MAIN BRAIN PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2 erhalten. Historische Vorlage: LYVRA Intelligent UI Coding Template v0.85.1; 666CLIC nur Referenz. Keine Fremdaktivierung. Native Host-Abnahme getrennt nachweisen.
