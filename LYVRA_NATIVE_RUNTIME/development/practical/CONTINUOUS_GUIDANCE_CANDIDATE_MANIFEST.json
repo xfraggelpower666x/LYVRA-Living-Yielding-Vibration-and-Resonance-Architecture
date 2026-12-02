@@ -1,9 +1,9 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "269d56985488e4c1c4859755bb123af55246aec2",
+  "sourceCommit": "9d3c4d223c48c94415089e04e98ac5797eabab9a",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
-  "release": "pluginrel_6b0f8c4df99c819196e1b84ccd6c16ab",
+  "release": "pluginrel_6b104ace06248191b45dae9a2af3b259",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
   "rehydrationOrder": [
     "Whole LYVRA verified current",
@@ -37,8 +37,8 @@
     },
     {
       "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
-      "gitBlobSha1": "e893b955b9bff50250815086f4bf1229710272eb",
-      "utf8Length": 8480
+      "gitBlobSha1": "b92e574d5c126604464a2ec9826eb9464d46742e",
+      "utf8Length": 9278
     },
     {
       "path": ".github/workflows/lyvra-r062-candidate.yml",
@@ -134,6 +134,11 @@
       "path": "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md",
       "gitBlobSha1": "30c8dd9a5942f0e52f05560a9a05966dc47a999e",
       "utf8Length": 18467
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_RELEASE_EVIDENCE.json",
+      "gitBlobSha1": "282a12e953de02729b6e4c5e1c96f0c50a2556d9",
+      "utf8Length": 1594
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
@@ -155,9 +160,9 @@
     "backupReadback": "e917ae1374b9e9074f0399504067478b83e29528"
   },
   "candidateSkillEvolution": {
-    "installedRelease": "1.0.3",
-    "installedSkills": 11,
-    "additionalCandidateSkills": 7,
+    "installedRelease": "1.0.4",
+    "installedSkills": 18,
+    "additionalCandidateSkills": 0,
     "hostAcceptance": "PENDING",
     "productionPromotion": false
   },
@@ -177,5 +182,12 @@
     "windowsDevelopment": "HOLD",
     "historicalSourcesPreserved": true,
     "hostAcceptance": "PENDING"
+  },
+  "releaseEvidence": {
+    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_RELEASE_EVIDENCE.json",
+    "packageFiles": 76,
+    "deltaExactReadback": 9,
+    "status": "VERIFIED",
+    "unchangedFileByteParity": "NOT_FULLY_TESTED"
   }
 }
