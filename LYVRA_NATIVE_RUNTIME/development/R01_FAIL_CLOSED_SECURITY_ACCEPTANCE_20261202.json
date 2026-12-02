@@ -1,0 +1,26 @@
+{
+  "schema": "LYVRA_SCOPED_REGRESSION_RECEIPT_V1",
+  "source_commit": "5c1866d8006dcafe543cf1d4621e53b67fa5b0e0",
+  "runner": "Node.js v22.16.0",
+  "command": "node --test SUNO_RESOURCE_INTEGRATION.test.mjs",
+  "execution": "LOCAL_EXACT_GIT_BLOB_RECONSTRUCTION",
+  "blobs": {
+    "SUNO_RESOURCE_INTEGRATION.mjs": "bb350dad1adacc1fb4e6ec6cc17efb137e88ba8c",
+    "SUNO_RESOURCE_INTEGRATION.test.mjs": "f7b2e60d2a3533d35e1c78c37717d48f8d9d3b3b"
+  },
+  "observed_tap": {
+    "tests": 30,
+    "pass": 30,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "duration_ms": 167.543175
+  },
+  "provider": "MOCK_ONLY",
+  "host_acceptance": "NOT_VERIFIED",
+  "production_promotion": false,
+  "credits": 0,
+  "downloads": 0,
+  "python_executed": false
+}
