@@ -248,3 +248,7 @@ MONITOR_MANDATORY = TRUE
 OPERATIONS_CENTER_NE_CONTROLLER = TRUE
 NO_FAKE_COMPLETENESS = TRUE
 NO_FORCED_ALL_PROJECTS_ACTIVE = TRUE
+
+## Guardians work companion — R01 development candidate
+
+Present the existing Shared Guidance Daemon evolution as LYVRA Guardians Daemon after native adoption, preserving all prior names and boundaries. Use the shared LifeCircle contract LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md for evidence-grounded next actions, local continuation anchors and adaptive visibility. Show concrete blocker, last verified step and next executable step when material; do not loop identical confirmation or UPDATE commands. Distinguish safe creative readiness from protected write readiness and independent plugin/host acceptance. Preserve five choices and both dynamic/persistent development views. This surface is presentation only, not a decision, router or mutation authority.
