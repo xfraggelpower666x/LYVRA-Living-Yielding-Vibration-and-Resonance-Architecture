@@ -37,7 +37,7 @@ export function createProductionCounter(policy) {
       for(const item of page.items) {
         if(item?.status!=='complete' || typeof item.id!=='string' || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(item.id)) continue;
         ids.add(item.id.toLowerCase());
-        if(typeof item.created_at==='string' && /^\\d{4}-\\d{2}-\\d{2}T/.test(item.created_at) && (!earliest || item.created_at<earliest)) earliest=item.created_at;
+        if(typeof item.created_at==='string' && /^[0-9]{4}-[0-9]{2}-[0-9]{2}T/.test(item.created_at) && (!earliest || item.created_at<earliest)) earliest=item.created_at;
       }
       pages++; if(next)cursors.add(next); expectedCursor=next; exhausted=!next;
       return {pages,observedCount:ids.size,complete:exhausted};
