@@ -1,0 +1,164 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "dbfaa12f15603e33d16db32d0a591fa4d62a7c57",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_REMAINING_CARRIERS_BATCH01_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "417208571c86c43b9e0209773f50a782453229c1",
+  "recovery_branch": "backup/lyvra-pre-carrier-batch02-4172085-20261203",
+  "carriers": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/CHARACTER_PERSONALITY_LIVECIRCLE.md",
+      "blob": "df168c9fe94c51e474691b5055f1017ddb1024c1",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Contextual expression not persona",
+      "relations": "Communication memory learning linked",
+      "evolution": "Voluntary companion relations",
+      "application": "No forced expression"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/CURRENT_STATE.json",
+      "blob": "874f02bd2c36e26db72428edc96cc2a297f5b3b9",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Current expression axes",
+      "relations": "Whole authority; reference-only PET",
+      "evolution": "Current linked models preserved",
+      "application": "No PET activation"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_CHARACTER_COMMUNICATION.md",
+      "blob": "575201758d251f06c7d39c430c414081aa858141",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Contextual communication",
+      "relations": "Four public-safe relation classes",
+      "evolution": "Current meaning over historical label",
+      "application": "No forced familiarity"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_COMMUNICATION_CURRENT.json",
+      "blob": "93bf9819442920177ce8bf08628bcc153869b233",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Evidence-gated relation resolution",
+      "relations": "Meaning garden relational state",
+      "evolution": "Current boundaries preserved",
+      "application": "No authority transfer"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/SEMANTIC_CAUSAL_RELATIONAL_MEMORY.md",
+      "blob": "a1fb27f239bce206aacc97b36e6c909fc342d0c1",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Valence separate from evidence",
+      "relations": "Memory view not root",
+      "evolution": "Repair can change meaning",
+      "application": "No private payload transfer"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_MEMORY_CURRENT.json",
+      "blob": "cc63a4db1e80e18470ba823936e0d15f49e8e075",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Evidence-aware recall",
+      "relations": "Meaning relation provenance",
+      "evolution": "Newer evidence supersedes interpretation",
+      "application": "Private memory not loaded"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_EXPLORATION_RELATIONAL_LEARNING.md",
+      "blob": "dd2a29910ec14a05b5ef7551fc21b6fa38292f83",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Bounded experimentation",
+      "relations": "Experience and memory support novelty",
+      "evolution": "Practice first; no audit cascade",
+      "application": "No automatic development from creative work"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json",
+      "blob": "2e2a6cc817daec32e92080650bf0e49f2ff0ee73",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Learning not rigid repetition",
+      "relations": "Personality parent",
+      "evolution": "Integration basic function persistence then practice",
+      "application": "No experiments executed"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
+      "blob": "6d1f36218587562d09c490f47c05492619bb8652",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Shared guidance and state stewardship",
+      "relations": "Facet adapters by reference",
+      "evolution": "Visual learning additive",
+      "application": "No independent dispatch or host pass"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/dashboard/REPOSITORY_PROJECT_DASHBOARD.md",
+      "blob": "1df0eb9cee0cac055df5eac749c9dee48bf7b631",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Presentation not authority",
+      "relations": "Topology source",
+      "evolution": "Current evidence status",
+      "application": "No workspace activation"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/WORKSPACE_HANDOFF_CONTRACT.md",
+      "blob": "454aa30d37e6e94fd5fb2a21cedbbd332dbee235",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Scoped immutable continuation",
+      "relations": "Separate workspace lineages",
+      "evolution": "Additive refresh",
+      "application": "No handoff invented"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md",
+      "blob": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Semantic translation before application",
+      "relations": "Skills reference current dependencies",
+      "evolution": "Intelligent UI optional",
+      "application": "No independent invocation pass"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/self-conductor/SELF_CONDUCTOR_DAEMON_BOUNDARY.md",
+      "blob": "babb1e800361614761caf176acf5e5c91b911a0f",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Support not control",
+      "relations": "Distinct from underscore-path continuity carrier",
+      "evolution": "Preserve both registered paths",
+      "application": "No background claim"
+    }
+  ],
+  "required_stages": 29,
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED"
+  },
+  "lyvkai": "READBACK_PENDING_NO_NEW_RELEASE_LOOKUP",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ],
+  "remaining": [
+    "Personality contextual multi-turn application and applicable companion or private sources",
+    "Shared daemon relevant adapter and visual contracts",
+    "Track music bundle and current references",
+    "Native adapter and additional skill carriers",
+    "Development obligation ledger",
+    "Speech and specialist continuity",
+    "Derived evolution and work scope last"
+  ]
+}
