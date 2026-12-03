@@ -19,7 +19,7 @@
     "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/view.example.json": "3e002118fab7ee90bd64d2685c4d7b2b598c2b79",
     "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd",
     "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061",
-    "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json": "7ac6b8e4ed50e81a5787072baac7be974fa6f631",
+    "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json": "2b813d2c44acabf41da3b64dbea0cce16254aae8",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_VISUAL_CONTINUITY_LEARNING_20261024.md": "e847e7e3aadf5b8ec7262349d47c37adece1646d",
     "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9",
     "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "16bc26bf0f27ce490445d830240c357a0f118700",
@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "5fe2c460de939db0e53ae2a76b2f2879828bdc8f",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "b6adf0935c2e7eb2341259db70ce49e16647b686",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -304,7 +304,13 @@
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/coding-profi-r03-r02-integration.test.mjs": "d64fe2520e7d96d2b4376c9fbab0ef31a748b758",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVRA_SUPERCODEFORGE_R03_PARITY_CI_20261123.json": "88be789fa1c0e46d9a8c1aaa39692695ab518535",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/coding-profi-host-bridge.mjs": "75d0d0deeda1d1e91390f71fcc50266b186df476",
-    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/coding-profi-host-bridge.test.mjs": "c136c47131c6c9445390bf4c14967cc60c8558c1"
+    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/coding-profi-host-bridge.test.mjs": "c136c47131c6c9445390bf4c14967cc60c8558c1",
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md": "cbcceb89e94914050acc86e76ef6b4822ebfadee",
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json": "96c2a1b187ce5c8c8f589777855da4715b69b4af",
+    "LYVRA_NATIVE_RUNTIME/current/identity/IDENTITY_PRESENCE.md": "9e4c718f1f410d8507725e57d2b975312441798a",
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Heart_Logo.jpeg": "06fb03a11aa05454fedb391fc9381c0d84cad7a6",
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Leitbild_Character_Card.jpeg": "74599dbb6ee3552072ab42169c975ff94988785d",
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Character_Showcase.jpeg": "7d117b84dd5e39b8c68bcfcf2ad8e9f3c07f418c"
   },
   "validation_rule": "DIRECT_READ_SHA_MUST_MATCH_REGISTRY_AND_POINTER_EPOCH",
   "stale_policy": "MISMATCH_NE_CURRENT",
@@ -2587,5 +2593,15 @@
     "native_host": "NOT_VERIFIED",
     "alive_host": "NOT_VERIFIED",
     "foreign_writes": 0
+  },
+  "native_visual_identity_20261203": {
+    "scope": "SCOPED_CHANGED_PATH_BINDING",
+    "body_commit": "8619ccb20e3a469815e99005c5be413a0c4dbada",
+    "manifest_sha": "b6adf0935c2e7eb2341259db70ce49e16647b686",
+    "registered_carrier_count": 305,
+    "prior_global_verification_count_is_historical": true,
+    "changed_path_readback": "VERIFIED_GIT_BLOB_IDENTITY",
+    "fresh_full_registry_verification": "NOT_PERFORMED",
+    "host": "PENDING"
   }
 }

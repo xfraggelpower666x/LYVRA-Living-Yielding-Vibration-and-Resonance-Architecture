@@ -85,7 +85,9 @@
       "LYVRA_NATIVE_RUNTIME/AUTHORITY_CONTRACT.md"
     ],
     "IDENTITY_PRESENCE": [
-      "LYVRA_NATIVE_RUNTIME/current/identity/IDENTITY_PRESENCE.md"
+      "LYVRA_NATIVE_RUNTIME/current/identity/IDENTITY_PRESENCE.md",
+      "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+      "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json"
     ],
     "LEITBILD_RESPONSIBILITY": [
       "LYVRA_NATIVE_RUNTIME/current/responsibility/RESPONSIBILITY_CORE.md"
@@ -226,7 +228,9 @@
     "CHARACTER_PERSONALITY_SUBCONTINUITY": [
       "LYVRA_NATIVE_RUNTIME/current/personality/CHARACTER_PERSONALITY_LIVECIRCLE.md",
       "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json",
-      "LYVRA_NATIVE_RUNTIME/current/personality/CURRENT_STATE.json"
+      "LYVRA_NATIVE_RUNTIME/current/personality/CURRENT_STATE.json",
+      "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+      "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json"
     ],
     "SEMANTIC_EVIDENCE_TRANSLATION": [
       "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md",
@@ -2747,5 +2751,14 @@
     "foreign_writes": false,
     "no_new_router": true,
     "no_new_controller": true
+  },
+  "native_visual_identity_20261203": {
+    "contract": "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+    "asset_manifest": "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json",
+    "source_decision": "LYVRA_NATIVE_RUNTIME/current/visual/WHOLE_LYVRA_UNIFIED_VISUAL_IDENTITY_ADDITIVE_DECISION_20261028.md",
+    "scope": "ADDITIVE_IDENTITY_AND_CHARACTER_CONTINUITY",
+    "required_stage_count_preserved": 29,
+    "plugin_host": "PENDING",
+    "no_music_dna_change": true
   }
 }
