@@ -1,0 +1,160 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "29fe89057b9126f39a99a67ebf458501cdfa8981",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_CARRIER_COVERAGE_3150_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "a7785d759ec815e0c10e09f9441a3f7b302eda9c",
+  "recovery_branch": "backup/lyvra-pre-carrier-eof-a7785d7-20261203",
+  "coverage": {
+    "pointer": {
+      "blob": "3cf260d2ee22f7971da370967799fa138dbeb59c",
+      "additional_fetched_windows": [
+        [
+          3151,
+          3350
+        ],
+        [
+          3351,
+          3550
+        ],
+        [
+          3551,
+          3750
+        ],
+        [
+          3751,
+          3950
+        ],
+        [
+          3951,
+          4150
+        ],
+        [
+          4151,
+          4350
+        ],
+        [
+          4351,
+          4550
+        ],
+        [
+          4551,
+          4750
+        ],
+        [
+          4751,
+          4950
+        ],
+        [
+          4951,
+          5150
+        ],
+        [
+          5151,
+          5350
+        ],
+        [
+          5351,
+          5550
+        ],
+        [
+          5551,
+          5750
+        ],
+        [
+          5751,
+          5950
+        ],
+        [
+          5951,
+          6150
+        ],
+        [
+          6151,
+          6350
+        ],
+        [
+          6351,
+          6550
+        ],
+        [
+          6551,
+          6750
+        ],
+        [
+          6751,
+          6950
+        ],
+        [
+          6951,
+          7150
+        ],
+        [
+          7151,
+          7350
+        ],
+        [
+          7351,
+          7550
+        ],
+        [
+          7551,
+          7750
+        ],
+        [
+          7751,
+          7950
+        ],
+        [
+          7951,
+          8150
+        ],
+        [
+          8151,
+          8350
+        ],
+        [
+          8351,
+          8524
+        ]
+      ],
+      "eof_line": 8524,
+      "full_transport": "FETCHED",
+      "semantic_status": "PARTIAL",
+      "qualification": "Combined output for 3351-4550 truncated; 4551-8524 inspected through section and targeted line extraction, not full semantic consumption"
+    },
+    "manifest": {
+      "blob": "5fe2c460de939db0e53ae2a76b2f2879828bdc8f",
+      "additional_windows": [
+        [
+          2581,
+          2751
+        ]
+      ],
+      "eof_line": 2751,
+      "status": "FULL_TEXT_FETCHED",
+      "semantic_status": "PARTIAL_REQUIRED_CARRIERS_OPEN"
+    }
+  },
+  "family_mail": {
+    "native_public_receipt": "LYVRA_NATIVE_RUNTIME/development/observations/FAMILY_MAIL_PLUGIN_RELEASE_READBACK_2026-10-27.json",
+    "native_public_receipt_blob": "87db4a073695239a14d551624ca03556d6660672",
+    "public_snapshot_version": "0.9.28",
+    "newer_live_release_observed": "0.9.29",
+    "live_metadata": "DIRECT_VERIFIED",
+    "listed_skill_count": 24,
+    "qualification": "File listing not full skill source or functional regression; private backend identifiers omitted"
+  },
+  "lyvkai": {
+    "status": "READBACK_PENDING",
+    "qualification": "Exact native release carrier not resolved; repository name search did not identify a confirmed LyvKai repository"
+  },
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
