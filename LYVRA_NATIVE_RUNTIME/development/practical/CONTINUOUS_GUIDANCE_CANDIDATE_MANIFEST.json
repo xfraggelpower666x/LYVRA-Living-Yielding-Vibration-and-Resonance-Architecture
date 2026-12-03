@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "303e752ff47ad94ccf76d9844b256848f7d64370",
+  "sourceCommit": "bc07c42f35b611bf5fc6fa3478e13d337776b32a",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -159,6 +159,11 @@
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_105_RELEASE_EVIDENCE.json",
       "gitBlobSha1": "ef2fd834d3fa05daab1cc4cf63a93c23a1706a89",
       "utf8Length": 1298
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_LEARNING_BY_DOING_CONTINUITY_20261203.json",
+      "gitBlobSha1": "343c8e3b7e41c88ffcb0df2b886736936c508618",
+      "utf8Length": 2758
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
@@ -180,7 +185,7 @@
     "backupReadback": "e917ae1374b9e9074f0399504067478b83e29528"
   },
   "candidateSkillEvolution": {
-    "installedRelease": "1.0.4",
+    "installedRelease": "1.0.5",
     "installedSkills": 18,
     "additionalCandidateSkills": 0,
     "hostAcceptance": "PENDING",
@@ -230,7 +235,7 @@
     "status": "CANDIDATE_SOURCE_BOUND_PARTIAL",
     "lyvraAuthority": "PRODUCTIVE_GITHUB_BRANCH_LYVRA",
     "kaironAuthority": "INDEPENDENT_NATIVE_STAGED_CANDIDATE",
-    "kaironPublicWitness": "566bf518e2879741512dee08cfa54698e5a2f2c4",
+    "kaironPublicWitness": "e8224d1ed9d6bef42ee954cf026514c55e4d2220",
     "privateContentCopied": false,
     "hostAcceptance": "PARTIAL",
     "releaseSourceParity": "FOUR_SKILL_DELTA_PUBLISHED_EXACT_READBACK",
@@ -245,11 +250,24 @@
     "kaironMigrationStatus": "STRUCTURAL_MIGRATION_VERIFIED_BY_NATIVE_RECEIPTS",
     "kaironCandidateContinuity": "BOUND",
     "kaironCreativeWork": "ALLOWED_WITH_SCOPED_VERIFIED_NATIVE_CONTRACTS",
-    "kaironPublicRegistryBlob": "fed608a329e8ff3dda72b5f69d15ce6e3779c682",
+    "kaironPublicRegistryBlob": "5d25e2435a73dd92415b7c1ea8bdc227e58f24ca",
     "kaironExecutionWitness": "b03a5b89f686a6d5deec9003e34719a8760160d9",
     "kaironRootLockWitness": "5635543de1fccdf28ab6ad821c3b86ef7d94e6aa",
     "kaironPendingRegistryBindings": 0,
-    "kaironPrivacyAcceptance": "PARTIAL"
+    "kaironPrivacyAcceptance": "PARTIAL",
+    "learningContinuity": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_LEARNING_BY_DOING_CONTINUITY_20261203.json",
+      "blob": "343c8e3b7e41c88ffcb0df2b886736936c508618",
+      "mode": "LEARNING_BY_DOING",
+      "status": "SOURCE_ALIGNMENT_VERIFIED_PRACTICAL_ACCEPTANCE_OPEN",
+      "publicWitness": "e8224d1ed9d6bef42ee954cf026514c55e4d2220",
+      "registryBlob": "5d25e2435a73dd92415b7c1ea8bdc227e58f24ca",
+      "previousPublicWitness": "566bf518e2879741512dee08cfa54698e5a2f2c4",
+      "previousRegistryBlob": "fed608a329e8ff3dda72b5f69d15ce6e3779c682",
+      "privatePayloadCopied": false,
+      "practicalAcceptance": "OPEN",
+      "development": "HOLD"
+    }
   },
   "hostEvidence": {
     "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_104_HOST_ACCEPTANCE_IMPORTED_RECEIPT.json",
