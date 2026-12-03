@@ -160,5 +160,5 @@ assert.deepEqual(historical.result(),{total:1,earliestMonth:'2025-11',pages:2,co
 assert.equal(reconcileConfirmedVisibility(projected,[],policy).removedCount,0);
 assert.equal(reconcileConfirmedVisibility(projected,[{...song,visibility:'private'}],policy).removedCount,1);
 assert.equal(reconcileConfirmedVisibility(projected,[{...song,visibility:'private',handle:'different'}],policy).removedCount,0);
-for(const token of ['data-discovery-provider','disco-overview','button.dataset.discoveryProvider','noch nicht vollständig verifiziert','not yet fully verified'])assert.ok(html.includes(token),token);
+for(const token of ['data-discovery-provider','disco-overview','button.dataset.discoveryProvider','5.839 erfasste fertiggestellte Suno-Produktionen','5,839 observed completed Suno productions','21.11.2025','global deduplication not yet fully verified','Only public releases are linked.'])assert.ok(html.includes(token),token);
 console.log('PASS: historical aggregate, confirmed visibility and quick navigation contracts');
