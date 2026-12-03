@@ -1,0 +1,36 @@
+{
+  "schema": "LYVRA_NATIVE_VISUAL_IDENTITY_ASSET_MANIFEST_V1",
+  "owner": "WHOLE_LYVRA",
+  "source_commit": "a13b423a9919d3d208c79ec64feacff954f2c8a5",
+  "source_decision": "LYVRA_NATIVE_RUNTIME/current/visual/WHOLE_LYVRA_UNIFIED_VISUAL_IDENTITY_ADDITIVE_DECISION_20261028.md",
+  "source_decision_blob": "74772e2ae7ce27f5483a77c307970b5ce84f5208",
+  "assets": [
+    {
+      "role": "EMBLEM",
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Heart_Logo.jpeg",
+      "original_path": "LYVRA_NATIVE_RUNTIME/current/visual/LYVRA_Heart_Logo.jpeg",
+      "git_blob_sha": "06fb03a11aa05454fedb391fc9381c0d84cad7a6",
+      "byte_size": 504096
+    },
+    {
+      "role": "LEITBILD_CHARACTER_CARD",
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Leitbild_Character_Card.jpeg",
+      "original_path": "LYVRA_NATIVE_RUNTIME/current/visual/LYVRA_Leitbild_Character_Card.jpeg",
+      "git_blob_sha": "74599dbb6ee3552072ab42169c975ff94988785d",
+      "byte_size": 906833
+    },
+    {
+      "role": "CHARACTER_SHOWCASE",
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Character_Showcase.jpeg",
+      "original_path": "LYVRA_NATIVE_RUNTIME/current/visual/LYVRA_Character_Showcase.jpeg",
+      "git_blob_sha": "7d117b84dd5e39b8c68bcfcf2ad8e9f3c07f418c",
+      "byte_size": 790416
+    }
+  ],
+  "original_paths_preserved": true,
+  "binding": "EXISTING_GIT_BLOB_IDENTITY",
+  "visual_inspection_this_update": false,
+  "independent_binary_download_hash": false,
+  "host_acceptance": "PENDING",
+  "plugin_release_change": false
+}

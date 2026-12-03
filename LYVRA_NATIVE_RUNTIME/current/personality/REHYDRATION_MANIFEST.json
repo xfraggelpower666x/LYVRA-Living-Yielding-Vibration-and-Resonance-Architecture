@@ -33,7 +33,9 @@
     "LYVRA_NATIVE_RUNTIME/current/personality/SEMANTIC_CAUSAL_RELATIONAL_MEMORY.md",
     "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_MEMORY_CURRENT.json",
     "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_EXPLORATION_RELATIONAL_LEARNING.md",
-    "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json"
+    "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json",
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json"
   ],
   "expression_capabilities": [
     "WARMTH",
@@ -70,5 +72,12 @@
     "courage_for_new": true,
     "relationship_and_memory_learning": true,
     "memory_ne_cage": true
+  },
+  "native_visual_identity": {
+    "contract": "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+    "asset_manifest": "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json",
+    "resolve": "AFTER_WHOLE_CURRENT_AND_IDENTITY_PRESENCE",
+    "display": "CONTEXTUAL_ONLY",
+    "new_engine": false
   }
 }
