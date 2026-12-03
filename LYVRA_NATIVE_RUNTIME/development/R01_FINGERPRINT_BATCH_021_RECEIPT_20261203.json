@@ -1,0 +1,156 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "d72d373241e25a6559c4d62495757392577a8389",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_016_RECEIPT_20261202.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 84,
+  "additional_matches": [
+    {
+      "index": 64,
+      "path": "LYVRA_NATIVE_RUNTIME/development/BRANCH_STEWARDSHIP_PHASE2_2026-10-05.md",
+      "expected": "01aca591e576fad83ad7a78eb51b7d106cd355af",
+      "observed": "01aca591e576fad83ad7a78eb51b7d106cd355af",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 65,
+      "path": "LYVRA_NATIVE_RUNTIME/development/BRANCH_STEWARDSHIP_PHASE2_2026-10-05.json",
+      "expected": "a2d16cfe8b5557c1cb8507d51ad7846c7d36e6f5",
+      "observed": "a2d16cfe8b5557c1cb8507d51ad7846c7d36e6f5",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 66,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/PLUGIN_PORTABILITY_REPAIR_2026-10-05.json",
+      "expected": "e6f1b90df0b09cdb5f2eb129178e5f0c1de216a4",
+      "observed": "e6f1b90df0b09cdb5f2eb129178e5f0c1de216a4",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 67,
+      "path": "LYVRA_NATIVE_RUNTIME/development/BRANCH_STEWARDSHIP_PHASE3_2026-10-05.json",
+      "expected": "de9dca7ea88f1e64fdd039bd6a9a032bf7722d61",
+      "observed": "de9dca7ea88f1e64fdd039bd6a9a032bf7722d61",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 68,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/PLUGIN_HOST_REINDEX_READBACK_2026-10-05.json",
+      "expected": "112c36b5aa3dbe6756994d55969532c5d0ff54b8",
+      "observed": "112c36b5aa3dbe6756994d55969532c5d0ff54b8",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 69,
+      "path": "LYVRA_NATIVE_RUNTIME/development/LYVRA_TWO_PLUGIN_SYNC_CONTRACT.md",
+      "expected": "9545364a724533a805821faab8f023d320a38a69",
+      "observed": "9545364a724533a805821faab8f023d320a38a69",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 70,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/PFS_PRIVATE_PLUGIN_BACKUP_TARGET_2026-10-05.json",
+      "expected": "2962c1dbb102d26db3420a9a9818a81ac852909b",
+      "observed": "2962c1dbb102d26db3420a9a9818a81ac852909b",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 71,
+      "path": "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md",
+      "expected": "590a516c99f75f36e3fda3c198d3e20ab6897649",
+      "observed": "590a516c99f75f36e3fda3c198d3e20ab6897649",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 72,
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md",
+      "expected": "4c3249dffe37c5c9b833ab498b3d4a1295a59902",
+      "observed": "4c3249dffe37c5c9b833ab498b3d4a1295a59902",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 73,
+      "path": "lyvra-plugin/account/releases/v0.13.12/PROVENANCE.json",
+      "expected": "0850b64b5809c705196af11c0ffdcb6f1cc7258d",
+      "observed": "0850b64b5809c705196af11c0ffdcb6f1cc7258d",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 74,
+      "path": "lyvra-plugin/account/releases/v0.13.12/RESTORE.md",
+      "expected": "d90999c60fddeb36977fb5a26bba88b55befee4d",
+      "observed": "d90999c60fddeb36977fb5a26bba88b55befee4d",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 75,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.13/PROVENANCE.json",
+      "expected": "1c16b0bd32c31484e15fe23fc303dd0dd3e96c34",
+      "observed": "1c16b0bd32c31484e15fe23fc303dd0dd3e96c34",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 76,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.13/RESTORE.md",
+      "expected": "5bdedc12532e261eb7e71ec4c87265ccf14ad280",
+      "observed": "5bdedc12532e261eb7e71ec4c87265ccf14ad280",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 77,
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/FACET_BOUNDARY_AND_PROMOTION_GUARD.md",
+      "expected": "dd326ac247e51b96877c7035cd88cb388a38146a",
+      "observed": "dd326ac247e51b96877c7035cd88cb388a38146a",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 78,
+      "path": "LYVRA_NATIVE_RUNTIME/development/DEVELOPMENT_OBLIGATION_LEDGER.json",
+      "expected": "52095cc408c8711656f1f800dfa8d1f405207b89",
+      "observed": "52095cc408c8711656f1f800dfa8d1f405207b89",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 79,
+      "path": "LYVRA_NATIVE_RUNTIME/development/DEVELOPMENT_LIFECYCLE.md",
+      "expected": "7ff81aceab286f0473006a419014621be3eae414",
+      "observed": "7ff81aceab286f0473006a419014621be3eae414",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 80,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/speech_design/FACET_CONTRACT.md",
+      "expected": "ccaf08e6d5bf85837feee24d2f16b6d8650eb012",
+      "observed": "ccaf08e6d5bf85837feee24d2f16b6d8650eb012",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 81,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/speech_design/SPEECH_RENDERER_TRANSLATION.md",
+      "expected": "2533354ab20a0460dbe226f24f211ec59b4ff16b",
+      "observed": "2533354ab20a0460dbe226f24f211ec59b4ff16b",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 82,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.14/PROVENANCE.json",
+      "expected": "0039f1bab4b9ea0f49df8208eef1942355c1b8b3",
+      "observed": "0039f1bab4b9ea0f49df8208eef1942355c1b8b3",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    },
+    {
+      "index": 83,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.14/RESTORE.md",
+      "expected": "beec644f07bc3f43f22857dd46b3aa55712c930f",
+      "observed": "beec644f07bc3f43f22857dd46b3aa55712c930f",
+      "source_commit": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+    }
+  ],
+  "next_index": 84,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false,
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "6a6a3c5e7a9001c7a03d0e9fc079c1417647db13"
+}
