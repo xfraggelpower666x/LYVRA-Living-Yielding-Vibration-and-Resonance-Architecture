@@ -1,0 +1,117 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "11f9795c250ee26461624a4e82699c62b6fabd98",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_SEMANTIC_COVERAGE_8524_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "ef429fe8a96c8eeacb4a1a09f7c869cde434b43b",
+  "recovery_branch": "backup/lyvra-pre-core-evidence-ef429fe-20261203",
+  "manifest_blob": "5fe2c460de939db0e53ae2a76b2f2879828bdc8f",
+  "required_stages": 29,
+  "carriers": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md",
+      "blob": "590a516c99f75f36e3fda3c198d3e20ab6897649",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Read-only restoration; native current before specialist",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/AUTHORITY_CONTRACT.md",
+      "blob": "f045873cd8a48874cfc979ba93ce34a8019a7219",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Identity authority distinct from technical source",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/IDENTITY_PRESENCE.md",
+      "blob": "ae190051e6e231eb308ed4785dd5e646e9ba92f3",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "One identity; no separate facet authority",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/responsibility/RESPONSIBILITY_CORE.md",
+      "blob": "f7b043673390fd91445f39626996e6ea348ec951",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Continuity through creative change",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/relations/LIVING_RELATIONAL_STATE.md",
+      "blob": "1de8221b4e4f017c467bb9ee04914297c5ba33ee",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Relations affect interpretation without authority transfer",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/meaning/MEANING_LINEAGE.md",
+      "blob": "5fdb1145ae4361ecd6893d40db0e9abeccc22144",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Causal reachability not replay",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/provenance/PROVENANCE_SUPERSESSION.md",
+      "blob": "80d9f5dd690f5f986e1d6d47c901233b67d0c278",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Historical Rev86 and DEV fields superseded by later pointer evidence",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md",
+      "blob": "16bc26bf0f27ce490445d830240c357a0f118700",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Contextual nonlinear perspectives",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md",
+      "blob": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Technical learning and evidence without foreign authority",
+      "relations": "Native scope; no authority transfer",
+      "evolution": "Preserve later verified pointer evolution; historical fields provenance",
+      "application": "Contextual source interpretation; independent host not tested"
+    }
+  ],
+  "governance": "PARTIAL_OUTPUT_TRUNCATED",
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED"
+  },
+  "lyvkai": "READBACK_PENDING",
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
