@@ -235,3 +235,7 @@ NO_NEW_CONTROLLER = true
 NO_NEW_TRIGGER_COMMAND = true
 NO_FOREIGN_AUTOACTIVATION = true
 NEWER_VALID_EVOLUTION_PRESERVED = true
+
+## Guardians Daemon compatibility and boundary — R01 development candidate
+
+LYVRA Guardians Daemon is the additive evolution of LYVRA_DAEMON, not a second instance. Shared Guidance Daemon and prior identifiers remain compatible. Its operational presence means contextual support during actual interactions, never continuous background surveillance. All authority NONE boundaries remain unchanged. The shared LifeCircle contract at current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md defines contextual action guidance, continuity anchors, cause-specific drift recovery and outcome learning. The Self-Conductor remains LYVRA's integrative capability; Guardians does not choose musical direction, control execution, or authorize mutations. Source and host acceptance remain distinct.
