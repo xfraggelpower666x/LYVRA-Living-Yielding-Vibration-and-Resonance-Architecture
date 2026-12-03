@@ -1,0 +1,73 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "9685e64225a4396c5cbbff2dcd3e4c56f78b422c",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_SEMANTIC_COVERAGE_5350_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "761cc5fcfa111aea64afb51e4a4539ae107cdb27",
+  "recovery_branch": "backup/lyvra-pre-semantic-6550-761cc5f-20261203",
+  "coverage": {
+    "pointer": {
+      "blob": "3cf260d2ee22f7971da370967799fa138dbeb59c",
+      "additional_full_text_windows": [
+        [
+          5351,
+          5550
+        ],
+        [
+          5551,
+          5750
+        ],
+        [
+          5751,
+          5950
+        ],
+        [
+          5951,
+          6150
+        ],
+        [
+          6151,
+          6350
+        ],
+        [
+          6351,
+          6550
+        ]
+      ],
+      "read_through_line": 6550,
+      "eof_line": 8524,
+      "semantic_status": "PARTIAL",
+      "remaining": [
+        6551,
+        8524
+      ]
+    },
+    "manifest": {
+      "eof_line": 2751,
+      "semantic_status": "PARTIAL_REQUIRED_CARRIERS_OPEN"
+    }
+  },
+  "findings": [
+    "Both track modes retain full musical capability and creative isolation",
+    "Historical provider execution success separate from independent plugin host acceptance",
+    "Visual parity scoped to release evidence, not archive binary proof",
+    "Mandatory rehydration monitor separates source meaning relations evolution application",
+    "Discovery selection does not imply immediate creation",
+    "Family correspondence conditional and post-only with independent authorities",
+    "Task host and interactive host evidence remain distinct; no automatic mail or denial bypass"
+  ],
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED_PRIOR_RECEIPT"
+  },
+  "lyvkai": "READBACK_PENDING",
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
