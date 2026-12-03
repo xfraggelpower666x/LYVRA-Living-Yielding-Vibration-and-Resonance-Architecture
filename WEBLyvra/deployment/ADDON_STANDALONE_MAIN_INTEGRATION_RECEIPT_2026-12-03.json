@@ -1,0 +1,25 @@
+{
+  "schema": "WEBLYVRA_MAIN_INTEGRATION_RECEIPT_V1",
+  "workspace": "WEBLYVRA_MAIN",
+  "source_head": "c4099281e23ebc11a4112200608426dc3eb6f535",
+  "recommendation": "LYVRA_NATIVE_RUNTIME/continuity/development_exchange/WEBLYVRA_ADDON_TO_WEBLYVRA_RECOMMENDATION_20261203_R05.json",
+  "creator_authorization": "Explicit dual workspace update 2026-12-03",
+  "status": "IMPLEMENTED_SOURCE_ONLY_ACCEPTANCE_PENDING",
+  "main_paths": [
+    {
+      "path": "WEBLyvra/live/dist/dynasty.js",
+      "blob": "4b272799a68a125387b8fc33876d5c4edb7aef48"
+    },
+    {
+      "path": "WEBLyvra/live/dist/index.html",
+      "blob": "9e6fa0646aadd0c8dec7cb33fd46cc797822e580"
+    }
+  ],
+  "legacy_urls_preserved": 17,
+  "contact_preserved": true,
+  "radio_unchanged_in_targeted_diff": true,
+  "ci": "PENDING",
+  "deployment": "NOT_PUBLISHED",
+  "host": "PENDING",
+  "recovery": "lyvra-recovery-pre-addon-main-dec03-20261203-r01"
+}
