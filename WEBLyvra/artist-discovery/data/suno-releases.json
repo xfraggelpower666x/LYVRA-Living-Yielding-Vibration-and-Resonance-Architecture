@@ -3,7 +3,7 @@
   "source_profile": "https://suno.com/@fraggelpower666",
   "reviewed_at": "2026-12-03",
   "public_profile_song_count_observed": 514,
-  "coverage": "759 catalogued public Suno URLs; 514 historical entries retained plus 245 newly observed public library URLs. Bounded metadata scan: 400 validated unique IDs; pagination not exhausted. Not a fresh public profile counter.",
+  "coverage": "761 catalogued public Suno URLs; public library pagination reached end on 2026-12-03 (16 pages, 400 + 361 validated public references; two additions). Historical catalog retained; no private metadata stored.",
   "playlists": [
     {
       "title": "Multiverse Dj Set 1, Psy-Dark Techno",
@@ -4628,6 +4628,18 @@
     {
       "title": "SOUND BECOMES FEELING",
       "url": "https://suno.com/song/b9a33b7b-9f65-43fb-b499-faef88b246de",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Room for Every Rhythm - REMIX",
+      "url": "https://suno.com/song/26a693d0-7296-4db3-91ab-168ee9693240",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Room for Every Rhythm - REMIX",
+      "url": "https://suno.com/song/5539939c-9e0f-4f68-b58d-08af87a30231",
       "status": "public_library_readback",
       "source": "Public library metadata readback 2026-12-03"
     }
