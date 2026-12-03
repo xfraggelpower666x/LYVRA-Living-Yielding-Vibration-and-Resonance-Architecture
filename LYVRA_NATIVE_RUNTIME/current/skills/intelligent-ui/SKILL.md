@@ -26,3 +26,7 @@ Mit `--fragment` erzeugt der Skill ein HTML-Fragment. Mit `--checkpoint ui-hando
 - **Wiederaufnahme:** Der UI-Handoff speichert Ansichts-ID, Projektkennung und Commit. Der native Checkpoint bleibt für Fachzustand und Arbeitsfortsetzung zuständig.
 
 Verwende die mitgelieferte `START.html` zur Erkundung der generischen Vorlage. Der produktive Whole-Start bezieht seine Ansicht über den Python-Einstieg und den exakt bezeichneten Git-Commit. Die Anzeige eines passenden Blob-Fingerprints belegt Git-Dateiparität und trifft keine Aussage über einen Plugin-Start oder eine externe Ausführung.
+
+## Guardians GPT-native Chat Guidance — R01 development candidate
+
+For normal GPT-native chat output, inherit the existing shared Daemon contract and Semantic Cyber Field by reference. Render a real contextual host action after completed LYVRA work responses unless creator opts out; if host controls are unavailable use exact copyable continuation text. Do not simulate clicks or claim host execution from source. Keep quiet responses compact, preserve five main choices and specialist copy payloads, and do not require the optional HTML/Python renderer for native chat guidance. Existing renderer files and invocation contracts stay unchanged. No execution authority is added.
