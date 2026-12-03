@@ -8555,5 +8555,29 @@
     "independent_host_acceptance": "OPEN",
     "whole_rehydration_acceptance": "NOT_RETESTED",
     "pointer_last": true
+  },
+  "character_design_registration_20261203": {
+    "status": "SCOPED_REPO_NATIVE_ASSET_REGISTRATION_VERIFIED",
+    "source_base_head": "79c8241e0d41522093df408b2eb2234273071798",
+    "body_commit": "5a38002ba64f5f40b85e56641518dcae2104a783",
+    "registry_manifest_commit": "6c6f981dfca505a76b9ecd804c6ded50471278a3",
+    "recovery_branch": "backup/lyvra-pre-character-registration-79c8241-20261203",
+    "contract": "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+    "asset_manifest": "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json",
+    "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
+    "fingerprints_sha": "93f5320377601f51978c844b42ad0ce30e3928e6",
+    "registered_carrier_count": 309,
+    "assets_total": 7,
+    "png_originals": 4,
+    "visual_roles": "OPEN",
+    "alpha_inspection": "NOT_PERFORMED",
+    "conversion": "NONE",
+    "prior_identity_binding_preserved": true,
+    "whole_revision_preserved": 242,
+    "track_revision_preserved": 96,
+    "plugin_release_change": false,
+    "independent_host_acceptance": "OPEN",
+    "whole_rehydration_acceptance": "NOT_RETESTED",
+    "pointer_last": true
   }
 }
