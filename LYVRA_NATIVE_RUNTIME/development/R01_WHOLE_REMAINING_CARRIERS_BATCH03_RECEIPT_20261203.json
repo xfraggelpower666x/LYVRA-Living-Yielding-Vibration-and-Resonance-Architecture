@@ -1,0 +1,112 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "d555e2ddcc025abd70531efc7103bed8976282df",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_REMAINING_CARRIERS_BATCH02_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "f40c029a14f8534553d0014adc8b0e35bb4d36c0",
+  "recovery_branch": "backup/lyvra-pre-carrier-batch03-f40c029-20261203",
+  "carriers": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_MUSIC_ANALYTICS.md",
+      "blob": "e6c51293d72b56ebc24b8a1e217804da285695de",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Causal analysis and evidence hierarchy",
+      "relations": "Central selective analytics not composition authority",
+      "evolution": "Rev91 and later boundary supersede historic placement",
+      "application": "No renderer tests"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/adapters/ADAPTER_INTERFACE_BOUNDARY.md",
+      "blob": "029b71f42bd14614f9d21010939433a4c9b1f707",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Translate intent without redefining it",
+      "relations": "Adapter not native authority",
+      "evolution": "Preserve current constraints",
+      "application": "No external mutation"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md",
+      "blob": "4ad0f7da305565b1353d405762717ef9ce80c8aa",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Functional field translation and output validation",
+      "relations": "Analytics supports renderer compilation",
+      "evolution": "Device-specific duration and UTF16 guard supersede legacy assumptions",
+      "application": "No rendered output tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_MUSIC_INTELLIGENCE.md",
+      "blob": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Psy motor and perceptual freedom",
+      "relations": "Low timebase, mid transformation, high psychoacoustics",
+      "evolution": "Rev93 additive and later pointer Rev96 preserved",
+      "application": "No track generated"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/SEMANTIC_VISUAL_FACET_LIFECIRCLE_STANDARD.md",
+      "blob": "8f2383d68ea500add207e33674be012d7dd172c1",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Outcome-based visual learning",
+      "relations": "Local facet evidence returns to Whole",
+      "evolution": "No automatic peer promotion",
+      "application": "Source interpretation only"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/music/TRACK_REFERENCE_REGISTRY.json",
+      "blob": "fef2368a8cf80425fcbd735542ea796c5e57dfcb",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "References teach causes not templates",
+      "relations": "Reference lineage and evidence classes",
+      "evolution": "Rev86 metadata historical; unrendered designs not audio evidence",
+      "application": "Raw reference audio not independently checked"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/visual/SEMANTIC_CYBER_FIELD_LOCAL_ADAPTIVE_VISUAL_CONTRACT.md",
+      "blob": "4d8d6a9f619f454e217de7e0ce24d5f45a7089ae",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Evidence-first presentation and adaptive learning",
+      "relations": "Source meaning relations evolution application distinct",
+      "evolution": "Five choices and later mandatory monitor supersede four-choice history",
+      "application": "Current chat monitor not independent plugin host proof"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/DEVELOPMENT_OBLIGATION_LEDGER.json",
+      "blob": "52095cc408c8711656f1f800dfa8d1f405207b89",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Preserve development obligations",
+      "relations": "Speech core promoted; validation separate",
+      "evolution": "Historical PRs not reopened",
+      "application": "Four Speech validation items remain open"
+    }
+  ],
+  "required_stages": 29,
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED"
+  },
+  "lyvkai": "READBACK_PENDING_NO_NEW_RELEASE_LOOKUP",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ],
+  "remaining": [
+    "Track Design Sub-Rehydration and additional manifest music bundle",
+    "Current reference raw-source reachability as applicable",
+    "Speech and specialist continuity",
+    "Additional visual and adapter dependencies",
+    "Derived evolution and work scope last"
+  ]
+}
