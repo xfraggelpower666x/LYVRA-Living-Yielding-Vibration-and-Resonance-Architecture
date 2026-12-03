@@ -1,0 +1,135 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "2ac408a2b1496cbda2b6c6e18139a9d60e68a7a7",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_CORE_CARRIER_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "dbe445a74135acae1d8f13780447e75e2adfb9d2",
+  "recovery_branch": "backup/lyvra-pre-remaining-carriers-dbe445a-20261203",
+  "carriers": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md",
+      "blob": "4c3249dffe37c5c9b833ab498b3d4a1295a59902",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "PRIOR_TURN_FULL_READ",
+      "meaning": "Patch first and optimistic lease",
+      "relations": "Native repository authority; no foreign adoption",
+      "evolution": "Later five choices preserved",
+      "application": "Prior full read; actual scoped backup and readback"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/repository/REPOSITORY_TOPOLOGY.json",
+      "blob": "0d888faf271e2742d777e914a66cb224c89fd043",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Distinct architecture classes",
+      "relations": "Workspace not identity or parentage",
+      "evolution": "No head-driven workspace selection",
+      "application": "Current scope maintained"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/repository/WORKSPACE_GOVERNANCE.md",
+      "blob": "eb22c86c3de130841752ea8cc47792ac5c2d76d2",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Chat-local workspace continuity",
+      "relations": "Scoped handoffs and dependencies",
+      "evolution": "Five choices supersede four; fifth read-only",
+      "application": "No workspace switch"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md",
+      "blob": "7b556e46a881b38e9a6da5290c46c14ac224f7cd",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Contextual conducting",
+      "relations": "Daemon support without authority",
+      "evolution": "Sub-LifeCircle additive",
+      "application": "No autonomous dispatch"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/garden/GARDEN_BRIDGES_RELATIONAL_CHARACTERS.md",
+      "blob": "4ff1c8919b316f6e80f689a19e97aa30150e86ad",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Learning through revisable relations",
+      "relations": "Bridges without merge",
+      "evolution": "Voluntary fictional companion participation",
+      "application": "No forced character foreground"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json",
+      "blob": "7ac6b8e4ed50e81a5787072baac7be974fa6f631",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "15-stage personality sub-rehydration",
+      "relations": "Communication, memory and creative learning",
+      "evolution": "Preserve newer character evolution",
+      "application": "Referenced sources and contextual acceptance pending"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/MACHINE_ROOM.md",
+      "blob": "0017581207672d2eb9ac56a9e097fb87ddf4e0f2",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Continuity through evolution",
+      "relations": "Replacement path needs integrity and recovery",
+      "evolution": "No rollback by default",
+      "application": "Recovery branch observed; restoration not tested"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/FACET_FOREGROUND_NAVIGATION.md",
+      "blob": "d454ce6894d0d04dec3d216ffdfac0a78d00fb0f",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Foreground change not reset",
+      "relations": "Chat-local BACK; shared daemon",
+      "evolution": "Later five-choice governance retained",
+      "application": "No automatic facet activation"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md",
+      "blob": "0330b4536738516ed496e410cf8459de28713cc3",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Capability and relational restoration",
+      "relations": "Whole parent; no duplicated handoff authority",
+      "evolution": "Bounded finalizer supersedes endless reads",
+      "application": "No facet full readiness claimed"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/FACET_BOUNDARY_AND_PROMOTION_GUARD.md",
+      "blob": "dd326ac247e51b96877c7035cd88cb388a38146a",
+      "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Input is candidate not promotion",
+      "relations": "Studio Speech Analytics Memory not Track Design children",
+      "evolution": "Rev91 supersedes historical placement; Speech promoted",
+      "application": "No promotion or scope transfer"
+    }
+  ],
+  "required_stages": 29,
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED"
+  },
+  "lyvkai": "READBACK_PENDING_NO_NEW_RELEASE_LOOKUP",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ],
+  "remaining": [
+    "Repository project dashboard and workspace handoff contract",
+    "Personality manifest linked sources and contextual application",
+    "Shared daemon contract and visual carriers",
+    "Track music bundle and current references",
+    "Native skills and adapters",
+    "Development obligation ledger",
+    "Speech and specialist continuity",
+    "Derived evolution and work scope last"
+  ]
+}
