@@ -1,0 +1,278 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "64ed50f10483df2602efdae55745920b3c00e4e1",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_058_RECEIPT_20261203.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 260,
+  "additional_matches": [
+    {
+      "index": 228,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/development_exchange/LYVRA_FIVE_CHOICE_DUAL_PLUGIN_PARITY_2026-10-14.json",
+      "expected": "713a2f97b370890d36c112af85fc6ae32f75dd55",
+      "observed": "713a2f97b370890d36c112af85fc6ae32f75dd55",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 229,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/irl/FACET_CONTRACT.md",
+      "expected": "74bf612eae3453b8fb28ede3318647a7df6f16d9",
+      "observed": "74bf612eae3453b8fb28ede3318647a7df6f16d9",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 230,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/irl/SUB_LIFECIRCLE.md",
+      "expected": "66b3058d3c61e9b4ed6fe104d7177b271e37f712",
+      "observed": "66b3058d3c61e9b4ed6fe104d7177b271e37f712",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 231,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/irl/SUB_REHYDRATION.md",
+      "expected": "8ac8e30f325cc1d9a7de48e29ca47bb8a1138e42",
+      "observed": "8ac8e30f325cc1d9a7de48e29ca47bb8a1138e42",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 232,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/irl/CURRENT_STATE.json",
+      "expected": "59309e54e599f0794340e1280cd5ddb8646dca5c",
+      "observed": "59309e54e599f0794340e1280cd5ddb8646dca5c",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 233,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/irl/LEARNING_LEDGER.json",
+      "expected": "d90590948845700a3327229be0ea7a13423cf370",
+      "observed": "d90590948845700a3327229be0ea7a13423cf370",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 234,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/DEVELOPMENT_HANDOFF.md",
+      "expected": "682f68fd600625ebdafcd306b51a2c127101698d",
+      "observed": "682f68fd600625ebdafcd306b51a2c127101698d",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 235,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/FACET_CONTRACT.md",
+      "expected": "f9995c662c6c892ec610e84aee42aea5099f7b22",
+      "observed": "f9995c662c6c892ec610e84aee42aea5099f7b22",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 236,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/CURRENT_STATE.json",
+      "expected": "2cdeb8a749d59472d1d22eb39c28b79cc2caecea",
+      "observed": "2cdeb8a749d59472d1d22eb39c28b79cc2caecea",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 237,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/CAPABILITY_REGISTRY_PROPOSAL.json",
+      "expected": "8ee5cb43b60cc4cde2a65b1b0140805c820bb098",
+      "observed": "8ee5cb43b60cc4cde2a65b1b0140805c820bb098",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 238,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/INTEGRATION_PLAN.md",
+      "expected": "95d6137e4f2e831e52ed6085e227aeefc244d64a",
+      "observed": "95d6137e4f2e831e52ed6085e227aeefc244d64a",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 239,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/SUB_REHYDRATION.md",
+      "expected": "1ac15c782f23c9be3acbd13c4fc02b6fbbdc38ab",
+      "observed": "1ac15c782f23c9be3acbd13c4fc02b6fbbdc38ab",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 240,
+      "path": "LYVRA_NATIVE_RUNTIME/development/DUAL_LAYER_PROJECT_VIEW_REGISTRY.json",
+      "expected": "522d08b709066d13600b9a3607f2ffca214523d8",
+      "observed": "522d08b709066d13600b9a3607f2ffca214523d8",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 241,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/CURRENT_STATE.json",
+      "expected": "eee3e0e0d201062b1a206f586827cf250f156949",
+      "observed": "eee3e0e0d201062b1a206f586827cf250f156949",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 242,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/continuity/POST_HOST_OUTCOMES_20261105_R01_DEV.json",
+      "expected": "21ec21af2374910ac30a8651b51c38de0b35a404",
+      "observed": "21ec21af2374910ac30a8651b51c38de0b35a404",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 243,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/continuity/POST_R05_INTEGRATION_GATES_20261106_DEV.json",
+      "expected": "1186693d254825d180df363309ede9b84f68e85f",
+      "observed": "1186693d254825d180df363309ede9b84f68e85f",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 244,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/continuity/POST_R10_NOV06_MAILBOX_OUTCOME_20261106.json",
+      "expected": "b007c201e04d866a431bd450fdde70e7c631ed32",
+      "observed": "b007c201e04d866a431bd450fdde70e7c631ed32",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 245,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/FACET_CONTRACT.md",
+      "expected": "c36b0cb242a1db9882cd75ba37d5e3f332678223",
+      "observed": "c36b0cb242a1db9882cd75ba37d5e3f332678223",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 246,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/SUB_LIFECIRCLE.md",
+      "expected": "a13376283683cd78ec498b11c17162ef19ba6d8f",
+      "observed": "a13376283683cd78ec498b11c17162ef19ba6d8f",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 247,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/SUB_REHYDRATION.md",
+      "expected": "47419b7063a31d3c6ffab498c185fa024d02c92c",
+      "observed": "47419b7063a31d3c6ffab498c185fa024d02c92c",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 248,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md",
+      "expected": "cc3504fd97f193d3581181bdc197fa0369ca75be",
+      "observed": "cc3504fd97f193d3581181bdc197fa0369ca75be",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 249,
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/DUAL_CODEFORGE_SEMANTIC_CAUSAL_RELATIONAL_LEARNING_20261024.md",
+      "expected": "9a66168358d3885e8ed7c7face7f213433f5f727",
+      "observed": "9a66168358d3885e8ed7c7face7f213433f5f727",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 250,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/relational-learning-core.mjs",
+      "expected": "1243de0429a7e63118533351385827c861273d2b",
+      "observed": "1243de0429a7e63118533351385827c861273d2b",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 251,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/relational-learning-core.test.mjs",
+      "expected": "741256ee2234d896bd0739ef6478434b86118887",
+      "observed": "741256ee2234d896bd0739ef6478434b86118887",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 252,
+      "path": "LYVRA_NATIVE_RUNTIME/development/DUAL_CODEFORGE_RELATIONAL_LEARNING_EXECUTION_EVIDENCE_20261024.json",
+      "expected": "d4412b93131467f1337e5b75d19e33686bb4520b",
+      "observed": "d4412b93131467f1337e5b75d19e33686bb4520b",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 253,
+      "path": "LYVRA_NATIVE_RUNTIME/development/DUAL_CODEFORGE_NODE_PLUGIN_PARITY_RECEIPT_20261024.json",
+      "expected": "a73ab0753604c333a5b011f8054d5e3de694a6f9",
+      "observed": "a73ab0753604c333a5b011f8054d5e3de694a6f9",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 254,
+      "path": "LYVRA_NATIVE_RUNTIME/current/thinking/CLIC_STARBRIDGE_PDI_CAUSAL_UNDERSTANDING_20261024.md",
+      "expected": "d4183c6975e57a8d10190afb68c5783cd42d1ac3",
+      "observed": "d4183c6975e57a8d10190afb68c5783cd42d1ac3",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 255,
+      "path": "LYVRA_NATIVE_RUNTIME/development/CLIC_STARBRIDGE_PDI_CONTRASTIVE_LEARNING_PROBE_20261024.json",
+      "expected": "c5809d4cb6209db4506c508170dd69945b33e7d2",
+      "observed": "c5809d4cb6209db4506c508170dd69945b33e7d2",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 256,
+      "path": "LYVRA_NATIVE_RUNTIME/backups/plugins/family_post/2026-10-24_family_post_v0.9.1_source_snapshot.json",
+      "expected": "cd0c4675c00fac1031da646b77d08a04417aa713",
+      "observed": "cd0c4675c00fac1031da646b77d08a04417aa713",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 257,
+      "path": "LYVRA_NATIVE_RUNTIME/current/learning/FAMILY_MAIL_DRIVE_WRITE_OBSERVATION_LINK_20261027.md",
+      "expected": "a2678356b5bc098d0daa34eb75c66f9c374bc00f",
+      "observed": "a2678356b5bc098d0daa34eb75c66f9c374bc00f",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 258,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/continuity/DRIVE_WRITE_OBSERVATION_POLICY_20261027.md",
+      "expected": "31c575422546c9b2797ef035088810d6cf7c5e9c",
+      "observed": "31c575422546c9b2797ef035088810d6cf7c5e9c",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 259,
+      "path": "LYVRA_NATIVE_RUNTIME/development/observations/FAMILY_MAIL_DRIVE_WRITE_OBSERVATIONS_2026-10-27.json",
+      "expected": "95b5cb8b397263aaf1cb10220d8b7760ef4f714d",
+      "observed": "95b5cb8b397263aaf1cb10220d8b7760ef4f714d",
+      "source_commit": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+      "method": "direct_file_blob_metadata"
+    }
+  ],
+  "next_index": 260,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false,
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "69b2935e2c8d1964b17e4afd30102b3eee7e738e",
+  "recovery_branch": "backup/lyvra-pre-260-receipt-69b2935-20261203",
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
