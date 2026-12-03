@@ -110,7 +110,9 @@
       "LYVRA_NATIVE_RUNTIME/current/provenance/PROVENANCE_SUPERSESSION.md"
     ],
     "SELF_CONDUCTOR_DAEMON_BOUNDARY": [
-      "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md"
+      "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md",
+      "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
+      "LYVRA_NATIVE_RUNTIME/current/self-conductor/SELF_CONDUCTOR_DAEMON_BOUNDARY.md"
     ],
     "GARDEN_BRIDGES_RELATIONAL_CHARACTERS": [
       "LYVRA_NATIVE_RUNTIME/current/garden/GARDEN_BRIDGES_RELATIONAL_CHARACTERS.md"
@@ -2771,5 +2773,37 @@
     "alpha_inspection": "NOT_PERFORMED",
     "required_stage_count_preserved": 29,
     "host": "PENDING"
+  },
+  "guardians_daemon_r01_candidate_20261203": {
+    "status": "DEVELOPMENT_ONLY_NOT_PRODUCTIVE",
+    "base_production_head": "602af670613b66e0a6164793fc5fcf71532c02f7",
+    "development_receipt": "LYVRA_NATIVE_RUNTIME/development/GUARDIANS_DAEMON_R01_DEVELOPMENT_RECEIPT_20261203.json",
+    "shared_lifecircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
+    "boundary": "LYVRA_NATIVE_RUNTIME/current/self-conductor/SELF_CONDUCTOR_DAEMON_BOUNDARY.md",
+    "visual": "LYVRA_NATIVE_RUNTIME/current/visual/SEMANTIC_CYBER_FIELD_LOCAL_ADAPTIVE_VISUAL_CONTRACT.md",
+    "operations": "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md",
+    "facet_lifecircle": "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md",
+    "native_ui_skill": "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/SKILL.md",
+    "rehydration_stage": "SELF_CONDUCTOR_DAEMON_BOUNDARY",
+    "before": "CURRENT_WORK_SCOPE",
+    "required_stage_count_preserved": 29,
+    "trigger_scope": [
+      "SYSTEMSTART",
+      "UPDATE",
+      "WEITER",
+      "NEW CHAT",
+      "NEXT CHAT",
+      "MAIN",
+      "RELEVANT_NATIVE_FACET"
+    ],
+    "adapter_binding": "EXISTING_SHARED_CONTRACT_BY_REFERENCE",
+    "authority": "LYVRA_ONLY",
+    "daemon_decision_authority": "NONE",
+    "five_main_choices_preserved": true,
+    "whole_rehydration": "PARTIAL_NOT_RETESTED",
+    "independent_host": "OPEN",
+    "plugin_parity": "OPEN_BOTH",
+    "activation": "NONE",
+    "promotion": "NOT_AUTHORIZED"
   }
 }
