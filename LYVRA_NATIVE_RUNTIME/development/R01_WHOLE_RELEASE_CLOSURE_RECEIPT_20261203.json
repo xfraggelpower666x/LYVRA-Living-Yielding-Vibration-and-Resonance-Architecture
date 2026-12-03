@@ -1,0 +1,69 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "12a853abcf3848e937c415a2e76a00cb32ffc732",
+  "recovery_branch": "backup/lyvra-pre-release-closure-12a853a-20261203",
+  "prior_fingerprint_receipt_blob": "3498aff0811f6be9d9e62cab077eda2b33089d7e",
+  "prior_fingerprint_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_078_RECEIPT_20261203.json",
+  "fingerprint_evidence": "308/308 cumulative revision-bound historical evidence; not fresh whole tree verification",
+  "release_evidence": [
+    {
+      "surface": "Native",
+      "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+      "version": "0.1.96",
+      "current_release_id": "pluginrel_6b106142102c8191aaea0fb400a7775c",
+      "prior_pointer_version": "0.1.94",
+      "fully_read_skills": [
+        "skills/lyvra-systemstart/SKILL.md",
+        "skills/lyvra-rehydration-completion/SKILL.md",
+        "skills/lyvra-update-governance/SKILL.md"
+      ]
+    },
+    {
+      "surface": "ALIVE",
+      "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+      "version": "0.13.92",
+      "current_release_id": "pluginrel_6b10615fe1288191bb4b56f79cde767f",
+      "prior_pointer_version": "0.13.90",
+      "fully_read_skills": [
+        "skills/instructions/SKILL.md",
+        "skills/lyvra-rehydration-completion/SKILL.md",
+        "skills/rehydration-continuity/SKILL.md"
+      ]
+    }
+  ],
+  "release_evidence_method": "Direct Plugin Creator metadata and full selected UTF-8 skill readbacks in preceding conversation turn; no independent host acceptance",
+  "strict_python_guard": "VERIFIED_SOURCE_BOTH_RELEASES; current explicit authorization required; Windows HOLD; no fallback or simulated host acceptance",
+  "operations_center": {
+    "path": "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md",
+    "blob": "f554792af584fabc3d893e01b3bba24326cbb893",
+    "source_commit": "6196c7352b458fd35ba17512237e264541c9486f",
+    "status": "FULL_READ",
+    "qualification": "Historical track revision values not promoted; no independent visual host proof"
+  },
+  "coverage": {
+    "pointer": {
+      "blob": "3cf260d2ee22f7971da370967799fa138dbeb59c",
+      "read_through_line": 1350,
+      "status": "PARTIAL"
+    },
+    "manifest": {
+      "blob": "5fe2c460de939db0e53ae2a76b2f2879828bdc8f",
+      "read_through_line": 780,
+      "status": "PARTIAL"
+    }
+  },
+  "family_mail": {
+    "tree": "11d2fc47907670b62bbec0c2c77968eb510d643f",
+    "status": "PARTIAL"
+  },
+  "lyvkai": "OPEN",
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
