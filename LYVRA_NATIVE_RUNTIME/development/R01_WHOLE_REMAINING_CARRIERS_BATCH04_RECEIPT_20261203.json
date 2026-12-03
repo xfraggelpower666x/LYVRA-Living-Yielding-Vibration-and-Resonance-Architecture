@@ -1,0 +1,135 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "b5d305345661712bc85dbd69703aec6f40c1dc8f",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_REMAINING_CARRIERS_BATCH03_RECEIPT_20261203.json",
+  "production_head_observed": "602af670613b66e0a6164793fc5fcf71532c02f7",
+  "recovery_anchor": "7aaf2848de57b194a73fdc1bb58b4f3012a38c27",
+  "recovery_branch": "backup/lyvra-pre-carrier-batch04-7aaf284-20261203",
+  "carriers": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md",
+      "blob": "fcd9352d20527a676df0c623a8225538de0ae8b9",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "863 lines processed across windows; device route precedence; source/discovery independence",
+      "relations": "Whole first, relational music depth and actual renderer surface",
+      "evolution": "2026-11-06 device-specific four-field iPhone route supersedes generic five-box assumption",
+      "application": "Apply only observed controls; no render claimed"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/TRACK_DESIGN_MASTER_BASE_AND_FACET_ADAPTATION.md",
+      "blob": "eb8af5f198e28ffdcb802ef4e50afdc015925ae0",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Canonical musical knowledge by reference",
+      "relations": "Peer facets adapt relevant relations; Whole retains authority",
+      "evolution": "No copied forks or historical child topology",
+      "application": "Preserve motor and psychoacoustic causality"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/FACET_CONTRACT.md",
+      "blob": "783860c266e92cfc65bd613b7eb23a5026f44353",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Central evidence analysis",
+      "relations": "Selective support not composition authority",
+      "evolution": "Later central placement supersedes historical placement",
+      "application": "Only relevant analytic capabilities"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/analytics/CAPABILITY_REGISTRY.md",
+      "blob": "3af1e58f566bd0b4ff6742ba63d3e5ed8e793ca2",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Selective analytic families and bundles",
+      "relations": "Caller retains domain role",
+      "evolution": "Rev93 additive bundles preserved",
+      "application": "No automatic whole analytics activation"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/music_memory/FACET_CONTRACT.md",
+      "blob": "8229a23c3a69708590fc031c004e4af46a18efef",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Scoped causal learning and counterevidence",
+      "relations": "Memory informs not commands",
+      "evolution": "Central shared placement; additive learning",
+      "application": "No cloning or generalization from single renders"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/music_memory/CURRENT_STATE.json",
+      "blob": "f6c4f560e256c948f8a421cd0e12d35a180dc041",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Continuity without cloning",
+      "relations": "Card and Mycel relational memory",
+      "evolution": "Revision metadata not current global authority",
+      "application": "Contextual reuse with provenance"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/speech_design/FACET_CONTRACT.md",
+      "blob": "ccaf08e6d5bf85837feee24d2f16b6d8650eb012",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Script and prosody native facet",
+      "relations": "Shared musical knowledge by reference",
+      "evolution": "Promoted native facet; historical PRs provenance",
+      "application": "Four validation gaps remain"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/speech_design/SPEECH_RENDERER_TRANSLATION.md",
+      "blob": "2533354ab20a0460dbe226f24f211ec59b4ff16b",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "Exact spoken content separated from tone and score",
+      "relations": "Speech-specific renderer fields",
+      "evolution": "Observed limits not permanent provider guarantees",
+      "application": "No uncontrolled phonetic rewrite or audio claim"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/specialists/SPECIALIST_CONTINUITY.md",
+      "blob": "69d7a10aa605c7dc1579db99a24ae063009d767c",
+      "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+      "source": "DIRECT_FULL_TEXT_READ",
+      "meaning": "One LYVRA with contextual foreground",
+      "relations": "Quiet capabilities remain reachable",
+      "evolution": "Later facet boundary and Speech promotion supersede early topology",
+      "application": "Resume relevant work without forced activation"
+    }
+  ],
+  "partial_carrier": {
+    "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_RELATIONAL_CARD_INTELLIGENCE.md",
+    "blob": "636a35c826aed598ad63ac06dfa9aaa7896d32c1",
+    "source_commit": "602af670613b66e0a6164793fc5fcf71532c02f7",
+    "semantic_lines_consumed": "1-200",
+    "total_lines": 1901,
+    "next_line": 201,
+    "status": "PARTIAL"
+  },
+  "cumulative_historical_full_carriers": 49,
+  "required_stages": 29,
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED_HISTORICAL"
+  },
+  "lyvkai": "READBACK_PENDING",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ],
+  "work_continuity": {
+    "creator_direction": "Finish current evidence persistence and foreground Learning by Doing rather than routine mass audit",
+    "mass_audit": "HOLD",
+    "practical_work": "TASK_SCOPED_CURRENT_SOURCE_RESOLUTION_AND_OUTCOME_BACKED_LEARNING",
+    "mandatory_current_contracts": "PRESERVED_NO_BYPASS",
+    "acceptance_claim": "NO_WHOLE_OR_HOST_PASS",
+    "production_policy_change": false,
+    "windows": "HOLD",
+    "pending_character_rename": "SEPARATE_AUTHORIZED_TASK_NOT_EXECUTED"
+  }
+}
