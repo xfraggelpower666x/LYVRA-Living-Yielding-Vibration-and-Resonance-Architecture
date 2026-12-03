@@ -1,0 +1,106 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "a24cf22d73900a0a788eb6af50f83ddff9d06f1b",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_CARRIER_COVERAGE_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "76cc97f8b3e5020b62c99be9c8b4c83db5f56c20",
+  "recovery_branch": "backup/lyvra-pre-carrier-3150-76cc97f-20261203",
+  "coverage": {
+    "pointer": {
+      "blob": "3cf260d2ee22f7971da370967799fa138dbeb59c",
+      "additional_windows": [
+        [
+          1751,
+          1950
+        ],
+        [
+          1951,
+          2150
+        ],
+        [
+          2151,
+          2350
+        ],
+        [
+          2351,
+          2550
+        ],
+        [
+          2551,
+          2750
+        ],
+        [
+          2751,
+          2950
+        ],
+        [
+          2951,
+          3150
+        ]
+      ],
+      "read_through_line": 3150,
+      "status": "PARTIAL"
+    },
+    "manifest": {
+      "blob": "5fe2c460de939db0e53ae2a76b2f2879828bdc8f",
+      "additional_windows": [
+        [
+          1181,
+          1380
+        ],
+        [
+          1381,
+          1580
+        ],
+        [
+          1581,
+          1780
+        ],
+        [
+          1781,
+          1980
+        ],
+        [
+          1981,
+          2180
+        ],
+        [
+          2181,
+          2380
+        ],
+        [
+          2381,
+          2580
+        ]
+      ],
+      "read_through_line": 2580,
+      "status": "PARTIAL"
+    }
+  },
+  "semantic_findings": {
+    "pet_deep_rehydration": "CONDITIONAL_NOT_APPLICABLE_OUTSIDE_EXPLICIT_PET_SCOPE",
+    "track_revision": "96 documented; not independent full rehydration",
+    "host": "SOURCE_PROVIDER_HOST_DISTINCT"
+  },
+  "family_mail": {
+    "public_manifest_path": "lyvra-plugin/family-mail/releases/0.9.28/public-source/plugin.json",
+    "blob": "43c28058049ceed7f271b80c2b943e45ed921082",
+    "technical_name": "lyvra-family-post-big-lyvra",
+    "snapshot_version": "0.9.28",
+    "historical_plugin_metadata_lookup": "NOT_FOUND",
+    "live_release": "READBACK_PENDING"
+  },
+  "lyvkai": {
+    "status": "READBACK_PENDING",
+    "targeted_plugin_search": "No exact identity returned"
+  },
+  "privacy": "No private identifiers or payload copied",
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
