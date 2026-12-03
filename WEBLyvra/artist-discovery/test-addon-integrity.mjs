@@ -144,7 +144,7 @@ assert.ok(!mainRenderer.includes("${cards('all')}"));
 assert.ok(mainRenderer.includes('class="dyn-contact"'));
 assert.ok(mainHtml.includes('embed/miniplayer.html'));
 assert.ok(!html.includes('metadata-sync-guard.mjs'));
-assert.ok(suno.length>=759);
+assert.ok(suno.length>=761);
 console.log('PASS: standalone migration and private metadata guard regression');
 
 // Historical counter, explicit visibility and quick navigation regression.
