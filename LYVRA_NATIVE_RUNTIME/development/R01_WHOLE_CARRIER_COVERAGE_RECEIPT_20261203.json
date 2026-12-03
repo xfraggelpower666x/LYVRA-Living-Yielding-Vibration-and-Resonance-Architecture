@@ -1,0 +1,67 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "b2575d4e27ac6392beb5af39b6dd6b98a09618a6",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_RELEASE_CLOSURE_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "21ea1d062e35eac64a132a94fb900915cc03bb73",
+  "recovery_branch": "backup/lyvra-pre-carrier-coverage-21ea1d0-20261203",
+  "coverage": {
+    "pointer": {
+      "blob": "3cf260d2ee22f7971da370967799fa138dbeb59c",
+      "additional_windows": [
+        [
+          1351,
+          1450
+        ],
+        [
+          1451,
+          1550
+        ],
+        [
+          1551,
+          1750
+        ]
+      ],
+      "read_through_line": 1750,
+      "status": "PARTIAL"
+    },
+    "manifest": {
+      "blob": "5fe2c460de939db0e53ae2a76b2f2879828bdc8f",
+      "additional_windows": [
+        [
+          781,
+          880
+        ],
+        [
+          881,
+          980
+        ],
+        [
+          981,
+          1180
+        ]
+      ],
+      "read_through_line": 1180,
+      "status": "PARTIAL"
+    }
+  },
+  "family_mail": {
+    "public_release_tree": "92a83d3ff41900ef514fa0180f409b3e2fd474df",
+    "public_snapshot_version": "0.9.28",
+    "public_snapshot_tree": "332e9cf15d36c88f4944edb9623e03b75da666a3",
+    "qualification": "Public snapshot is not live release authority; private vault checked read-only; private identifiers and payload omitted",
+    "live_release": "READBACK_PENDING"
+  },
+  "lyvkai": {
+    "status": "READBACK_PENDING",
+    "qualification": "Owned personal listing did not resolve exact plugin identity; not evidence of access denial or absence"
+  },
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
