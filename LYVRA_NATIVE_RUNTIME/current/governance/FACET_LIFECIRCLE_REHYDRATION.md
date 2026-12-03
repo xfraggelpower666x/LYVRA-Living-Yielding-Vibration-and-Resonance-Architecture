@@ -450,3 +450,7 @@ SUB_REHYDRATION_REQUIRES_NO_WRITE = true
 NO_REHYDRATION_TO_DEVELOPMENT_ESCALATION = true
 NO_NEW_FACET_AGENT_OR_ROUTER = true
 WHOLE_AUTHORITY_ALWAYS_PRESENT = true
+
+## Shared Guardians evolution binding — R01 development candidate
+
+Every existing relevant native facet adapter inherits the evolved Shared Guidance Daemon contract by reference from LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md. Restore shared capabilities, authority boundaries and relevant continuation anchor before current work scope, then only the applicable adapter. Preserve specialist output and local learning contracts; no duplicate daemon, new LifeCircle stage, global active workspace or forced facet activation. On actual work-response completion apply contextual native guidance or transparent text fallback, without a second selection gate for an already selected task.
