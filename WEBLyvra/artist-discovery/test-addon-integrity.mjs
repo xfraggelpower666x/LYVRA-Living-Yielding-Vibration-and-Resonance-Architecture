@@ -146,3 +146,19 @@ assert.ok(mainHtml.includes('embed/miniplayer.html'));
 assert.ok(!html.includes('metadata-sync-guard.mjs'));
 assert.ok(suno.length>=759);
 console.log('PASS: standalone migration and private metadata guard regression');
+
+// Historical counter, explicit visibility and quick navigation regression.
+const {createProductionCounter,reconcileConfirmedVisibility}=await import('./metadata-sync-guard.mjs');
+const historical=createProductionCounter(policy);
+assert.equal(historical.result().total,null);
+const historicalSong={...song,created_at:'2025-11-12T12:00:00Z'};
+assert.equal(historical.ingest({items:[historicalSong],next_cursor:'synthetic-next'}).complete,false);
+assert.equal(historical.result().total,null);
+assert.throws(()=>historical.ingest({items:[]},'wrong-cursor'));
+assert.equal(historical.ingest({items:[historicalSong]},'synthetic-next').complete,true);
+assert.deepEqual(historical.result(),{total:1,earliestMonth:'2025-11',pages:2,complete:true});
+assert.equal(reconcileConfirmedVisibility(projected,[],policy).removedCount,0);
+assert.equal(reconcileConfirmedVisibility(projected,[{...song,visibility:'private'}],policy).removedCount,1);
+assert.equal(reconcileConfirmedVisibility(projected,[{...song,visibility:'private',handle:'different'}],policy).removedCount,0);
+for(const token of ['data-discovery-provider','disco-overview','button.dataset.discoveryProvider','noch nicht vollständig verifiziert','not yet fully verified'])assert.ok(html.includes(token),token);
+console.log('PASS: historical aggregate, confirmed visibility and quick navigation contracts');
