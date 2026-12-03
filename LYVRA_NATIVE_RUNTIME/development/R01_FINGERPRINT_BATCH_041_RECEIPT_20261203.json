@@ -1,0 +1,214 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "6d6c4f4e2d3447f06caf75ed0242f4ff3815eb9e",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_035_RECEIPT_20261203.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 162,
+  "additional_matches": [
+    {
+      "index": 138,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/approval_requests/LYVRA_RUNTIME_PLUGIN_STATE_BINDING_CURRENT.json",
+      "expected": "58bfb75b48dc74ed79266b3685d6c0ee0b06b6ff",
+      "observed": "58bfb75b48dc74ed79266b3685d6c0ee0b06b6ff",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 139,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_LYRIC_INTELLIGENCE.md",
+      "expected": "d14b0687f048e1a4e8b615c36719d8331ad2a617",
+      "observed": "d14b0687f048e1a4e8b615c36719d8331ad2a617",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 140,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_RELATIONAL_CARD_INTELLIGENCE.md",
+      "expected": "636a35c826aed598ad63ac06dfa9aaa7896d32c1",
+      "observed": "636a35c826aed598ad63ac06dfa9aaa7896d32c1",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 141,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.33/PROVENANCE.json",
+      "expected": "3af105c03c0fedf5c013b9dfb7541d6f5cdd1293",
+      "observed": "3af105c03c0fedf5c013b9dfb7541d6f5cdd1293",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 142,
+      "path": "lyvra-plugin/account/releases/v0.13.33/PROVENANCE.json",
+      "expected": "582271c5c9babd933d026386db2e168ec5590f20",
+      "observed": "582271c5c9babd933d026386db2e168ec5590f20",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 143,
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/TRACK_DESIGN_MASTER_BASE_AND_FACET_ADAPTATION.md",
+      "expected": "eb8af5f198e28ffdcb802ef4e50afdc015925ae0",
+      "observed": "eb8af5f198e28ffdcb802ef4e50afdc015925ae0",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 144,
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
+      "expected": "6d1f36218587562d09c490f47c05492619bb8652",
+      "observed": "6d1f36218587562d09c490f47c05492619bb8652",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 145,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.34/PROVENANCE.json",
+      "expected": "98bb9b3393119dc92ed57ed6de9e8842fec75d4a",
+      "observed": "98bb9b3393119dc92ed57ed6de9e8842fec75d4a",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 146,
+      "path": "lyvra-plugin/account/releases/v0.13.34/PROVENANCE.json",
+      "expected": "35513137694eab77da863779464eb5f6dbec5def",
+      "observed": "35513137694eab77da863779464eb5f6dbec5def",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 147,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.35/PROVENANCE.json",
+      "expected": "049f0b98de25f9182cc19f7ebd98b7bd0b120905",
+      "observed": "049f0b98de25f9182cc19f7ebd98b7bd0b120905",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 148,
+      "path": "lyvra-plugin/account/releases/v0.13.35/PROVENANCE.json",
+      "expected": "d60ea84d2ed21e41f5c08bb4ba4b29e35be72007",
+      "observed": "d60ea84d2ed21e41f5c08bb4ba4b29e35be72007",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 149,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.36/PROVENANCE.json",
+      "expected": "47130ef01b27994e829625a6eeec089e1ed36bcf",
+      "observed": "47130ef01b27994e829625a6eeec089e1ed36bcf",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 150,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/external_proposals/CLIC_STREAM_MULTI_PROJECT_CONCEPT_2026-10-07.md",
+      "expected": "83e0f2e19713d32f5848cb9c7639a7a68160c8fc",
+      "observed": "83e0f2e19713d32f5848cb9c7639a7a68160c8fc",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 151,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.37/PROVENANCE.json",
+      "expected": "2d68a395c4a410aba62335d6465df4d7c210d924",
+      "observed": "2d68a395c4a410aba62335d6465df4d7c210d924",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 152,
+      "path": "lyvra-plugin/account/releases/v0.13.36/PROVENANCE.json",
+      "expected": "570a9f3298bfdc96427c9b87970b71a1b9b5c81c",
+      "observed": "570a9f3298bfdc96427c9b87970b71a1b9b5c81c",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 153,
+      "path": "lyvra-plugin/account/releases/v0.13.37/PROVENANCE.json",
+      "expected": "291fadcbc902918a58d240df9b8adbb21182cc32",
+      "observed": "291fadcbc902918a58d240df9b8adbb21182cc32",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 154,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.38/PROVENANCE.json",
+      "expected": "cf89188af19b15208896efc7f3ff8b06bb972971",
+      "observed": "cf89188af19b15208896efc7f3ff8b06bb972971",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 155,
+      "path": "lyvra-plugin/account/releases/v0.13.38/PROVENANCE.json",
+      "expected": "f30167e08fd84b0076d93467635ec627d146a0cf",
+      "observed": "f30167e08fd84b0076d93467635ec627d146a0cf",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 156,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/external_proposals/CLIC_BINARY_BINDING_AND_DEVELOPMENT_EXCHANGE_ADOPTION_2026-10-07.md",
+      "expected": "862c5391da4000c937c4e62e8ae5a1a2971a6821",
+      "observed": "862c5391da4000c937c4e62e8ae5a1a2971a6821",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 157,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.39/PROVENANCE.json",
+      "expected": "695cd3c96946fb3f027d8ee39522b273acabd205",
+      "observed": "695cd3c96946fb3f027d8ee39522b273acabd205",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 158,
+      "path": "lyvra-plugin/account/releases/v0.13.39/PROVENANCE.json",
+      "expected": "cc2e79d7b3e26c46a6fa02cce8b6f9ec41c7351d",
+      "observed": "cc2e79d7b3e26c46a6fa02cce8b6f9ec41c7351d",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 159,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/development_exchange/OUTBOUND_TO_CLIC_DEVELOPMENT_NOTICE_CURRENT.json",
+      "expected": "aa3761f23ea2060329dc195ebfbf0489326d3948",
+      "observed": "aa3761f23ea2060329dc195ebfbf0489326d3948",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 160,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/external_proposals/CLIC_TARGET_STATE_ANALYSIS_ADOPTION_2026-10-07.md",
+      "expected": "dc46fb29bf90db93e42eb40112244da05876e598",
+      "observed": "dc46fb29bf90db93e42eb40112244da05876e598",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 161,
+      "path": "lyvra-plugin/native-runtime/releases/v0.1.40/PROVENANCE.json",
+      "expected": "83d8e9724d691ea06f614f971eb7e642ef64a736",
+      "observed": "83d8e9724d691ea06f614f971eb7e642ef64a736",
+      "source_commit": "0d0f98176ae981c91381b8a322bc21a91328571d",
+      "method": "direct_file_blob_metadata"
+    }
+  ],
+  "next_index": 162,
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification",
+  "production_promotion": false,
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "0d0f98176ae981c91381b8a322bc21a91328571d",
+  "recovery_branch": "backup/lyvra-pre-162-receipt-0d0f981-20261203",
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
