@@ -25,6 +25,54 @@
       "original_path": "LYVRA_NATIVE_RUNTIME/current/visual/LYVRA_Character_Showcase.jpeg",
       "git_blob_sha": "7d117b84dd5e39b8c68bcfcf2ad8e9f3c07f418c",
       "byte_size": 790416
+    },
+    {
+      "role": "CHARACTER_DESIGN_ROLE_PENDING",
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/11DB0928-8B0F-41C9-B2DA-E1FC633539A7.png",
+      "original_path": "11DB0928-8B0F-41C9-B2DA-E1FC633539A7.png",
+      "original_path_status": "CREATOR_REMOVED_FROM_ROOT_AFTER_TRANSFER",
+      "original_source_commit": "4e8ef719356c1ba0b4065b4fb061c1a446ed8694",
+      "git_blob_sha": "9948869afad8708d6a58c2646a5e6604061ace91",
+      "byte_size": 881602,
+      "format": "PNG",
+      "visual_role_verified": false,
+      "alpha_inspection": "NOT_PERFORMED"
+    },
+    {
+      "role": "CHARACTER_DESIGN_ROLE_PENDING",
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/90F27C23-2E2C-4054-895F-9F9DFB64EADF.png",
+      "original_path": "90F27C23-2E2C-4054-895F-9F9DFB64EADF.png",
+      "original_path_status": "CREATOR_REMOVED_FROM_ROOT_AFTER_TRANSFER",
+      "original_source_commit": "4e8ef719356c1ba0b4065b4fb061c1a446ed8694",
+      "git_blob_sha": "64121c56346b4544f6514d8e772dcf75aec1ad35",
+      "byte_size": 2504714,
+      "format": "PNG",
+      "visual_role_verified": false,
+      "alpha_inspection": "NOT_PERFORMED"
+    },
+    {
+      "role": "CHARACTER_DESIGN_ROLE_PENDING",
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/B5330D25-4F59-4ACC-ACDA-CF3C050C3257.png",
+      "original_path": "B5330D25-4F59-4ACC-ACDA-CF3C050C3257.png",
+      "original_path_status": "CREATOR_REMOVED_FROM_ROOT_AFTER_TRANSFER",
+      "original_source_commit": "4e8ef719356c1ba0b4065b4fb061c1a446ed8694",
+      "git_blob_sha": "66e2ce96be8ab4e3de41072621c789950d9519a0",
+      "byte_size": 1135606,
+      "format": "PNG",
+      "visual_role_verified": false,
+      "alpha_inspection": "NOT_PERFORMED"
+    },
+    {
+      "role": "CHARACTER_DESIGN_ROLE_PENDING",
+      "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/CA13EED0-BF55-4859-BA80-D2953F4678A4.png",
+      "original_path": "CA13EED0-BF55-4859-BA80-D2953F4678A4.png",
+      "original_path_status": "CREATOR_REMOVED_FROM_ROOT_AFTER_TRANSFER",
+      "original_source_commit": "4e8ef719356c1ba0b4065b4fb061c1a446ed8694",
+      "git_blob_sha": "e7e45cc11ee0ee4686bb2c510daaf571d3dde5e8",
+      "byte_size": 1468684,
+      "format": "PNG",
+      "visual_role_verified": false,
+      "alpha_inspection": "NOT_PERFORMED"
     }
   ],
   "original_paths_preserved": true,
@@ -32,5 +80,23 @@
   "visual_inspection_this_update": false,
   "independent_binary_download_hash": false,
   "host_acceptance": "PENDING",
-  "plugin_release_change": false
+  "plugin_release_change": false,
+  "character_design_registration_20261203": {
+    "source_commit": "79c8241e0d41522093df408b2eb2234273071798",
+    "transfer": "CREATOR_MANUAL_TRANSFER",
+    "png_count": 4,
+    "jpeg_count": 3,
+    "root_removal": "CREATOR_AUTHORIZED_ALREADY_PERFORMED",
+    "blob_parity": "VERIFIED",
+    "visual_role_mapping": "OPEN",
+    "expected_roles": [
+      "FRONT",
+      "SIDE",
+      "BACK",
+      "CHARACTER_SHEET"
+    ],
+    "conversion": "NONE_PRESERVE_ORIGINAL_PNG",
+    "native_rehydration": "EXISTING_VISUAL_IDENTITY_AND_ASSET_MANIFEST_BINDING",
+    "host_acceptance": "PENDING"
+  }
 }
