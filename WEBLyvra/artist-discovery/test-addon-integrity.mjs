@@ -115,3 +115,34 @@ assert.ok(platform.platforms.length>=15,'platform coverage unexpectedly reduced'
 assert.ok(platform.radio?.players?.length>=4,'radio provider coverage unexpectedly reduced');
 console.log('PASS: '+suno.length+' Suno + '+soundcloud.length+' SoundCloud sets + '+soundcloudTracks.length+' distinct SoundCloud tracks + 17 staged WebP/source byte-pair checks + UI/radio/language regression');
 console.log('NOTE: original WebP binary remote verification is separate; this test does not claim asset delivery.');
+
+// Standalone migration and private metadata projection regression.
+const {collectPublicMetadata}=await import('./metadata-sync-guard.mjs');
+const policy={cost:0,credits:0,downloads:0,privateOnly:true,readOnly:true,publicOnly:true,source:'authorized_public_library_read'};
+const id='12345678-1234-1234-1234-123456789abc';
+const song={id,title:'Public test',song_url:'https://suno.com/song/'+id,handle:'fraggelpower666',visibility:'public',status:'complete',metadata:{style:'DO NOT EXPORT'}};
+assert.throws(()=>collectPublicMetadata({items:[song]},[],{...policy,credits:1}));
+assert.throws(()=>collectPublicMetadata({items:[song]},[],{...policy,downloads:1}));
+assert.throws(()=>collectPublicMetadata({items:[song]},[],{...policy,cost:1}));
+assert.throws(()=>collectPublicMetadata({items:[song]},[],{...policy,privateOnly:false}));
+assert.equal(collectPublicMetadata({items:[song]},[song.song_url],policy).length,0);
+assert.equal(collectPublicMetadata({items:[{...song,visibility:'private'}]},[],policy).length,0);
+assert.equal(collectPublicMetadata({items:[{...song,song_url:'https://example.com/'}]},[],policy).length,0);
+const projected=collectPublicMetadata({items:[song,song]},[],policy);
+assert.equal(projected.length,1);
+assert.deepEqual(Object.keys(projected[0]).sort(),['source','status','title','url']);
+const mainHtml=readFileSync(join(root,'../live/dist/index.html'),'utf8');
+const mainRenderer=readFileSync(join(root,'../live/dist/dynasty.js'),'utf8');
+const mainData=readFileSync(join(root,'../live/dist/dynasty-data.js'),'utf8');
+const embeddedPlatforms=JSON.parse(html.match(/const entries=(\[[^\n]*?\]);const groups=/)[1]);
+const legacyUrls=[...mainData.matchAll(/^\s*(\w+):\{symbol:'[^']*',url:'([^']+)'/gm)].map(x=>x[2]);
+assert.equal(legacyUrls.length,17);
+for(const url of legacyUrls){assert.ok(platform.platforms.some(x=>x.url===url));assert.ok(embeddedPlatforms.some(x=>x.url===url));}
+assert.equal((mainHtml.match(/href="\/artist-discovery\/"/g)||[]).length,1);
+assert.ok(mainHtml.includes('Artist Discovery ↗'));
+assert.ok(!mainRenderer.includes("${cards('all')}"));
+assert.ok(mainRenderer.includes('class="dyn-contact"'));
+assert.ok(mainHtml.includes('embed/miniplayer.html'));
+assert.ok(!html.includes('metadata-sync-guard.mjs'));
+assert.ok(suno.length>=759);
+console.log('PASS: standalone migration and private metadata guard regression');
