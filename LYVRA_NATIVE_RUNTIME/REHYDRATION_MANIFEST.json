@@ -2760,5 +2760,16 @@
     "required_stage_count_preserved": 29,
     "plugin_host": "PENDING",
     "no_music_dna_change": true
+  },
+  "character_design_registration_20261203": {
+    "contract": "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+    "asset_manifest": "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json",
+    "scope": "EXISTING_IDENTITY_PRESENCE_AND_CHARACTER_PERSONALITY_BINDING",
+    "assets_total": 7,
+    "png_originals": 4,
+    "visual_roles": "OPEN",
+    "alpha_inspection": "NOT_PERFORMED",
+    "required_stage_count_preserved": 29,
+    "host": "PENDING"
   }
 }
