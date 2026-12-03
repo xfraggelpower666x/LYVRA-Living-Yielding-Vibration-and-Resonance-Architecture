@@ -1,0 +1,91 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "9453c36089048b1e2c47da3ade6d36f79da016dc",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_SEMANTIC_COVERAGE_6550_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "fb8ac660324ad8a8669da701a64821301fa75119",
+  "recovery_branch": "backup/lyvra-pre-semantic-8524-fb8ac66-20261203",
+  "coverage": {
+    "pointer": {
+      "blob": "3cf260d2ee22f7971da370967799fa138dbeb59c",
+      "additional_full_text_windows": [
+        [
+          6551,
+          6750
+        ],
+        [
+          6751,
+          6950
+        ],
+        [
+          6951,
+          7150
+        ],
+        [
+          7151,
+          7350
+        ],
+        [
+          7351,
+          7550
+        ],
+        [
+          7551,
+          7750
+        ],
+        [
+          7751,
+          7950
+        ],
+        [
+          7951,
+          8150
+        ],
+        [
+          8151,
+          8350
+        ],
+        [
+          8351,
+          8524
+        ]
+      ],
+      "read_through_line": 8524,
+      "eof_line": 8524,
+      "status": "FULL_TEXT_READ_CUMULATIVE",
+      "qualification": "Pointer text coverage complete, referenced carrier semantic acceptance remains partial"
+    },
+    "manifest": {
+      "eof_line": 2751,
+      "semantic_status": "PARTIAL_REQUIRED_CARRIERS_OPEN"
+    }
+  },
+  "findings": [
+    "Renewed understanding preserves differences; causal transfer requires contextual evidence",
+    "Family correspondence historical successes and denials remain scope bound; root cause unknown; no automatic sending",
+    "IRL link-first is not durable backup or current authority",
+    "Track Design one intelligence with contextual output routes; perfect ending over exact duration; UTF16 count guard",
+    "Relational co-player refinement supersedes prior review-only status",
+    "Direct source change only governance and zero additional cost preserved",
+    "29 required stages supersede historical 28; 27 source-mapped and two derived stages documented",
+    "SuperCodeForge R04 historical CI acceptance does not establish independent plugin host acceptance",
+    "Historical release bindings through November 24 do not supersede newer verified releases"
+  ],
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED_PRIOR_RECEIPT"
+  },
+  "lyvkai": {
+    "status": "READBACK_PENDING",
+    "qualification": "No exact native LyvKai release carrier identified in final pointer windows; no new direct release lookup performed"
+  },
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
