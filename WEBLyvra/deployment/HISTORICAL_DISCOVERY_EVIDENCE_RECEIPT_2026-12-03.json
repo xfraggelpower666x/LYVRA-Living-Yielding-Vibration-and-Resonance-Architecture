@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "scope": "WEBLYVRA Artist Discovery historical evidence",
+  "observed_on": "2026-12-03",
+  "source_candidate": "2a3027e15943c2e811feb4b3b4345bbaa3815fe7",
+  "aggregate": {
+    "observed_completed_productions": 5839,
+    "pages": 117,
+    "batches": 15,
+    "earliest_observed_date": "2025-11-21",
+    "latest_observed_date": "2026-12-03",
+    "pagination_exhausted": true,
+    "global_id_deduplication": "PARTIAL_NOT_FULLY_VERIFIED",
+    "meaning": "Aggregated observed completed entries, not certified globally unique total."
+  },
+  "public_catalog": {
+    "suno_references": 761,
+    "soundcloud_sets": 45,
+    "soundcloud_tracks": 122,
+    "discovery_urls": 928,
+    "public_pages": 16,
+    "public_pagination_exhausted": true,
+    "new_public_references": 2,
+    "scope": "Historical catalog retained; no private metadata persisted. Absence alone does not establish revocation."
+  },
+  "source_ci": {
+    "run_id": 47190236689,
+    "job_id": 144553397636,
+    "conclusion": "success",
+    "commit": "2a3027e15943c2e811feb4b3b4345bbaa3815fe7",
+    "scope": "source and static staging only"
+  },
+  "host_acceptance": "PENDING",
+  "production_promotion": "HOLD",
+  "privacy": "No private track IDs, titles, URLs, prompts or cursors included.",
+  "resource_policy": {
+    "additional_cost": 0,
+    "generation_credits": 0,
+    "media_downloads": 0
+  },
+  "provenance": "Historical observations from 15 bounded native LyvKai read-only batches in this conversation; current CI direct GitHub readback."
+}
