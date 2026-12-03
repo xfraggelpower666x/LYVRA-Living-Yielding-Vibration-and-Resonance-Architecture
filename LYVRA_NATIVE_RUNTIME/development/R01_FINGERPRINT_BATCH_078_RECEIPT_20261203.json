@@ -1,0 +1,407 @@
+{
+  "schema": "LYVRA_SCOPED_FINGERPRINT_RECEIPT_V1",
+  "prior_receipt_blob": "bd6f9263a60833db2bba2f6fd097ccf9f36b9dc7",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_FINGERPRINT_BATCH_066_RECEIPT_20261203.json",
+  "registry_blob": "c6e268b8d59b443029ad9a05d279d46c08d81b5f",
+  "registered": 308,
+  "verified_historical_unique_paths": 308,
+  "additional_matches": [
+    {
+      "index": 260,
+      "path": "LYVRA_NATIVE_RUNTIME/development/observations/FAMILY_MAIL_PLUGIN_RELEASE_READBACK_2026-10-27.json",
+      "expected": "87db4a073695239a14d551624ca03556d6660672",
+      "observed": "87db4a073695239a14d551624ca03556d6660672",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 261,
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/track-live-scenario.mjs",
+      "expected": "edf58083d698bd3d46c48b39eb33273019cb731b",
+      "observed": "edf58083d698bd3d46c48b39eb33273019cb731b",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 262,
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/track-live-scenario.test.mjs",
+      "expected": "2c1d0cc22032872bc394896986a2751d75416127",
+      "observed": "2c1d0cc22032872bc394896986a2751d75416127",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 263,
+      "path": ".github/workflows/track-renderer-output-regression.yml",
+      "expected": "46dcd0d5db3db1f1c12ec70fa09f7e0c2b2cbdba",
+      "observed": "46dcd0d5db3db1f1c12ec70fa09f7e0c2b2cbdba",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 264,
+      "path": "LYVRA_NATIVE_RUNTIME/development/reviews/CLIC_TRACK_CURRENTNESS_ASSEMBLY_REVIEW_20261121.md",
+      "expected": "7da0fb668799e48e136b012b10a3c71071804e31",
+      "observed": "7da0fb668799e48e136b012b10a3c71071804e31",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 265,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/development_exchange/LYVRA_TO_CLIC_TRACK_CURRENTNESS_RETURN_20261121_R01.md",
+      "expected": "8c4bfff9628cb39c26fb0ac745d3b7fcf2fd2438",
+      "observed": "8c4bfff9628cb39c26fb0ac745d3b7fcf2fd2438",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 266,
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/examples/THE_SIGNAL_THAT_LEARNED_TO_BREATHE.md",
+      "expected": "3d52daa87bdf6d68991ed2b95268fb894b5ade87",
+      "observed": "3d52daa87bdf6d68991ed2b95268fb894b5ade87",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 267,
+      "path": "LYVRA_NATIVE_RUNTIME/development/verification/ci-manifest-carrier-readback.test.mjs",
+      "expected": "e63780d34c70854a563af332a189364f6d345d37",
+      "observed": "e63780d34c70854a563af332a189364f6d345d37",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 268,
+      "path": ".github/workflows/codeforge-evidence-bound-verifiers.yml",
+      "expected": "ab2e9b0dc491c745757a9d8fcc068c8c69f54d15",
+      "observed": "ab2e9b0dc491c745757a9d8fcc068c8c69f54d15",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 269,
+      "path": "LYVRA_NATIVE_RUNTIME/development/verification/ci-manifest-carrier-readback.mjs",
+      "expected": "17d7cb0bf6ca308a0ca3c02713a9deccf2842f93",
+      "observed": "17d7cb0bf6ca308a0ca3c02713a9deccf2842f93",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 270,
+      "path": "LYVRA_NATIVE_RUNTIME/development/verification/ci-unified-evidence-execution.test.mjs",
+      "expected": "3791b9db4bd2b1e11fe1c440478a2b8535307627",
+      "observed": "3791b9db4bd2b1e11fe1c440478a2b8535307627",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 271,
+      "path": "LYVRA_NATIVE_RUNTIME/continuity/track_design/CREATOR_CONFIRMED_DISCOVERY_SMOKE_20261122_R05.md",
+      "expected": "55757fd615b462966a59ea19c4a9b45e8b543040",
+      "observed": "55757fd615b462966a59ea19c4a9b45e8b543040",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 272,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/capability-contract.mjs",
+      "expected": "8acafcbaae7ef169ea9e9a4cee17d87352090451",
+      "observed": "8acafcbaae7ef169ea9e9a4cee17d87352090451",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 273,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/capability-catalog.mjs",
+      "expected": "6ec0c10606932a9691cddd2a18f1abfcbbf9a557",
+      "observed": "6ec0c10606932a9691cddd2a18f1abfcbbf9a557",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 274,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/peer-source-registry.mjs",
+      "expected": "2a565dc8894632573a6567a6fbaef677be854b7f",
+      "observed": "2a565dc8894632573a6567a6fbaef677be854b7f",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 275,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/parallel-wave-planner.mjs",
+      "expected": "2e28253a636e2e9403bd1bdaec6d8977ce5b44ba",
+      "observed": "2e28253a636e2e9403bd1bdaec6d8977ce5b44ba",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 276,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/composition-planner.mjs",
+      "expected": "de206aa7e93fb64f910bf167c87a28e6e74c74ca",
+      "observed": "de206aa7e93fb64f910bf167c87a28e6e74c74ca",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 277,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/evidence-ledger.mjs",
+      "expected": "bdaacbe4ebc16f3e4572373b57464acef22a09b4",
+      "observed": "bdaacbe4ebc16f3e4572373b57464acef22a09b4",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 278,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/capability-contract.test.mjs",
+      "expected": "239c60af7d2ca15ae40e6429d185486d1b940389",
+      "observed": "239c60af7d2ca15ae40e6429d185486d1b940389",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 279,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/peer-source-registry.test.mjs",
+      "expected": "facc0d5f7e05be924d8c8fb882e2f06157941f43",
+      "observed": "facc0d5f7e05be924d8c8fb882e2f06157941f43",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 280,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/parallel-wave-planner.test.mjs",
+      "expected": "9b3834fa3cb142eb4173fabcd0b57108306f9595",
+      "observed": "9b3834fa3cb142eb4173fabcd0b57108306f9595",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 281,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/evidence-ledger.test.mjs",
+      "expected": "945d216d6cb6aa0402d2f068aee286010b18fbc5",
+      "observed": "945d216d6cb6aa0402d2f068aee286010b18fbc5",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 282,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/composition-planner.test.mjs",
+      "expected": "3d61ac9578c8b8b1bfd35b8f35dc2e3808e21931",
+      "observed": "3d61ac9578c8b8b1bfd35b8f35dc2e3808e21931",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 283,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/README.md",
+      "expected": "3c76456482647b2cc20940ec16b7431d506fdf11",
+      "observed": "3c76456482647b2cc20940ec16b7431d506fdf11",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 284,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/R02_TEST_RECEIPT.md",
+      "expected": "3cfda338bd9c272a361372f18478799fb1184a35",
+      "observed": "3cfda338bd9c272a361372f18478799fb1184a35",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 285,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/peer-source-inventory.json",
+      "expected": "d12dd7423eaf777c0b0fd96a64674735238bd25f",
+      "observed": "d12dd7423eaf777c0b0fd96a64674735238bd25f",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 286,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/parallel-workstreams.json",
+      "expected": "7b3dcfd11038dc1f9ad55dcb06084ff9e12781d4",
+      "observed": "7b3dcfd11038dc1f9ad55dcb06084ff9e12781d4",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 287,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/PARALLEL_DEPLOYMENT_PLAN.md",
+      "expected": "c3e70fcaf94079430264a74432631dd2aa455034",
+      "observed": "c3e70fcaf94079430264a74432631dd2aa455034",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 288,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/ARCHITECTURE.md",
+      "expected": "7fa5bfe16ba510761df92c8dc9c99340249aecaa",
+      "observed": "7fa5bfe16ba510761df92c8dc9c99340249aecaa",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 289,
+      "path": "LYVRA_NATIVE_RUNTIME/development/SUPERCODEFORGE_PARALLEL_COOPERATION_R02_CI_2026-11-23.json",
+      "expected": "2584b381aa79c44f8023b08158685e3dbd83e9ca",
+      "observed": "2584b381aa79c44f8023b08158685e3dbd83e9ca",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 290,
+      "path": "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVRA_SUPERCODEFORGE_PARALLEL_COOPERATION_DUAL_PLUGIN_2026-11-23.json",
+      "expected": "31ff593c05b28223129e45eae563c6610a1947c3",
+      "observed": "31ff593c05b28223129e45eae563c6610a1947c3",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 291,
+      "path": ".github/workflows/supercodeforge-parallel-cooperation-ci.yml",
+      "expected": "8d5a6f8e16a5783c28378d5cf8353a8b2d9c00c3",
+      "observed": "8d5a6f8e16a5783c28378d5cf8353a8b2d9c00c3",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 292,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/coding-profi-coordination.mjs",
+      "expected": "d70de39f88fc4a5c4dab09f3b1635824354b84ba",
+      "observed": "d70de39f88fc4a5c4dab09f3b1635824354b84ba",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 293,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/example-r02-integration.mjs",
+      "expected": "066bbdb7eb5cc8e20ebed2431b298219a0eaf43f",
+      "observed": "066bbdb7eb5cc8e20ebed2431b298219a0eaf43f",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 294,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/coding-profi-coordination.test.mjs",
+      "expected": "c20c72eb4368fb5d107b7510ccbf4108c8c739c3",
+      "observed": "c20c72eb4368fb5d107b7510ccbf4108c8c739c3",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 295,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/coding-profi-r03-r02-integration.test.mjs",
+      "expected": "d64fe2520e7d96d2b4376c9fbab0ef31a748b758",
+      "observed": "d64fe2520e7d96d2b4376c9fbab0ef31a748b758",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 296,
+      "path": "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVRA_SUPERCODEFORGE_R03_PARITY_CI_20261123.json",
+      "expected": "88be789fa1c0e46d9a8c1aaa39692695ab518535",
+      "observed": "88be789fa1c0e46d9a8c1aaa39692695ab518535",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 297,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/coding-profi-host-bridge.mjs",
+      "expected": "75d0d0deeda1d1e91390f71fcc50266b186df476",
+      "observed": "75d0d0deeda1d1e91390f71fcc50266b186df476",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 298,
+      "path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/test/coding-profi-host-bridge.test.mjs",
+      "expected": "c136c47131c6c9445390bf4c14967cc60c8558c1",
+      "observed": "c136c47131c6c9445390bf4c14967cc60c8558c1",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 299,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/SUNO_RESOURCE_INTEGRATION.mjs",
+      "expected": "bb350dad1adacc1fb4e6ec6cc17efb137e88ba8c",
+      "observed": "bb350dad1adacc1fb4e6ec6cc17efb137e88ba8c",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 300,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/SUNO_RESOURCE_INTEGRATION.test.mjs",
+      "expected": "f7b2e60d2a3533d35e1c78c37717d48f8d9d3b3b",
+      "observed": "f7b2e60d2a3533d35e1c78c37717d48f8d9d3b3b",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 301,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/PRIVATE_RESEARCH_CONSUMERS.mjs",
+      "expected": "6d93a139c678b2293a8eb8e1eef361d70c22feb5",
+      "observed": "6d93a139c678b2293a8eb8e1eef361d70c22feb5",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 302,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/PRIVATE_RESEARCH_CONSUMERS.test.mjs",
+      "expected": "05c74f88be708e6ef7309b79d81a045779a9eeb5",
+      "observed": "05c74f88be708e6ef7309b79d81a045779a9eeb5",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 303,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/SUNO_RESOURCE_INTEGRATION_RECEIPT_20261201.json",
+      "expected": "7ebd8a60c9e04e97008e070d65c6909e2416f86a",
+      "observed": "7ebd8a60c9e04e97008e070d65c6909e2416f86a",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 304,
+      "path": "LYVRA_NATIVE_RUNTIME/current/music/PRIVATE_RESEARCH_CONSUMERS_RECEIPT_20261202.json",
+      "expected": "a1f96ac1c4e3c243553ba5b41f8dbc30f483248c",
+      "observed": "a1f96ac1c4e3c243553ba5b41f8dbc30f483248c",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 305,
+      "path": "WEBLyvra/README.md",
+      "expected": "9bf2a2d4cae809f83eaa0a994bd069dfe271e9c8",
+      "observed": "9bf2a2d4cae809f83eaa0a994bd069dfe271e9c8",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 306,
+      "path": "WEBLyvra/artist-discovery/README.md",
+      "expected": "a1a125124369f26384e400e0be3167952707c4c2",
+      "observed": "a1a125124369f26384e400e0be3167952707c4c2",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    },
+    {
+      "index": 307,
+      "path": "LYVRA_NATIVE_RUNTIME/development/R01_OBSERVED_NODE_ACCEPTANCE_20261202.json",
+      "expected": "93fdaa25fa1bf9533a2766e33927b66ec71c70c6",
+      "observed": "93fdaa25fa1bf9533a2766e33927b66ec71c70c6",
+      "source_commit": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+      "method": "direct_file_blob_metadata"
+    }
+  ],
+  "next_index": null,
+  "fingerprint_evidence": "COMPLETE_CUMULATIVE_REVISION_BOUND",
+  "whole_validation": "PARTIAL",
+  "qualification": "Historical revision-bound evidence, not full fresh tree verification or host acceptance",
+  "production_promotion": false,
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "438598f5f4deb4f004ae3f3cf3360d162369d0d8",
+  "recovery_branch": "backup/lyvra-pre-308-receipt-438598f-20261203",
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
