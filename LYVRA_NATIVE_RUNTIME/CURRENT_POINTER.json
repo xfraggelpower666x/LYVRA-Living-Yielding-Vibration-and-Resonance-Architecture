@@ -243,7 +243,9 @@
     "character_personality_subcontinuity": "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json",
     "relational_character_communication": "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_COMMUNICATION_CURRENT.json",
     "semantic_causal_relational_memory": "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_MEMORY_CURRENT.json",
-    "creative_exploration_learning": "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json"
+    "creative_exploration_learning": "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json",
+    "native_visual_identity": "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+    "native_visual_identity_assets": "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json"
   },
   "continuity": {
     "machine_room": "LYVRA_NATIVE_RUNTIME/continuity/MACHINE_ROOM.md",
@@ -8520,5 +8522,38 @@
     "manifest_and_fingerprints": "UNCHANGED_NON_SEMANTIC_EVIDENCE_RECONCILIATION",
     "pointer_last": true,
     "no_post_pointer_mutation": true
+  },
+  "native_visual_identity_20261203": {
+    "status": "SCOPED_REPO_NATIVE_ASSET_BINDING_VERIFIED",
+    "source_base_head": "a13b423a9919d3d208c79ec64feacff954f2c8a5",
+    "body_commit": "8619ccb20e3a469815e99005c5be413a0c4dbada",
+    "registry_manifest_commit": "a4abdcd1313c92c256cfb4842ba021f0216b02e7",
+    "recovery_branch": "backup/lyvra-pre-native-visual-identity-a13b423-20261203",
+    "contract": "LYVRA_NATIVE_RUNTIME/current/identity/character/VISUAL_IDENTITY.md",
+    "asset_manifest": "LYVRA_NATIVE_RUNTIME/current/identity/character/ASSET_MANIFEST.json",
+    "manifest_sha": "b6adf0935c2e7eb2341259db70ce49e16647b686",
+    "fingerprints_sha": "6655547affed8c59760bb1673cec075e2e79d40b",
+    "registered_carrier_count": 305,
+    "assets": [
+      {
+        "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Heart_Logo.jpeg",
+        "git_blob_sha": "06fb03a11aa05454fedb391fc9381c0d84cad7a6"
+      },
+      {
+        "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Leitbild_Character_Card.jpeg",
+        "git_blob_sha": "74599dbb6ee3552072ab42169c975ff94988785d"
+      },
+      {
+        "path": "LYVRA_NATIVE_RUNTIME/current/identity/character/LYVRA_Character_Showcase.jpeg",
+        "git_blob_sha": "7d117b84dd5e39b8c68bcfcf2ad8e9f3c07f418c"
+      }
+    ],
+    "original_paths_preserved": true,
+    "whole_revision_preserved": 242,
+    "track_revision_preserved": 96,
+    "plugin_release_change": false,
+    "independent_host_acceptance": "OPEN",
+    "whole_rehydration_acceptance": "NOT_RETESTED",
+    "pointer_last": true
   }
 }
