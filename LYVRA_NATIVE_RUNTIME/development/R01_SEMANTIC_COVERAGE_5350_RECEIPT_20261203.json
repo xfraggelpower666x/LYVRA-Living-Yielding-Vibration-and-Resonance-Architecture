@@ -1,0 +1,92 @@
+{
+  "schema": "LYVRA_SCOPED_WHOLE_CLOSURE_RECEIPT_V1",
+  "prior_receipt_blob": "9f7642e0945bdf9324fb3f615b0c901a1d076845",
+  "prior_receipt_path": "LYVRA_NATIVE_RUNTIME/development/R01_WHOLE_CARRIER_EOF_RECEIPT_20261203.json",
+  "production_head_observed": "6196c7352b458fd35ba17512237e264541c9486f",
+  "recovery_anchor": "52a07d2802b658d6df3a0bea7ef08d4af4fb9521",
+  "recovery_branch": "backup/lyvra-pre-semantic-5350-52a07d2-20261203",
+  "coverage": {
+    "pointer": {
+      "blob": "3cf260d2ee22f7971da370967799fa138dbeb59c",
+      "additional_full_text_windows": [
+        [
+          3351,
+          3550
+        ],
+        [
+          3551,
+          3750
+        ],
+        [
+          3751,
+          3950
+        ],
+        [
+          3951,
+          4150
+        ],
+        [
+          4151,
+          4350
+        ],
+        [
+          4351,
+          4550
+        ],
+        [
+          4551,
+          4750
+        ],
+        [
+          4751,
+          4950
+        ],
+        [
+          4951,
+          5150
+        ],
+        [
+          5151,
+          5350
+        ]
+      ],
+      "read_through_line": 5350,
+      "eof_line": 8524,
+      "semantic_status": "PARTIAL",
+      "remaining": [
+        5351,
+        8524
+      ]
+    },
+    "manifest": {
+      "eof_line": 2751,
+      "semantic_status": "PARTIAL_REQUIRED_CARRIERS_OPEN"
+    }
+  },
+  "findings": [
+    "Advisory verification does not create authority",
+    "Caller attestation is not authenticated provider evidence",
+    "Local peer receipt is not automatic delivery",
+    "Exact checkout bytes required",
+    "Missing carrier coverage cannot be replaced by caller claims",
+    "Bounded readback end is not whole pass",
+    "PET deep rehydration opt-in",
+    "Five choices supersede four-choice history; development selection read-only",
+    "Patch-first plugin governance",
+    "Historical test and release results not promoted"
+  ],
+  "family_mail": {
+    "version": "0.9.29",
+    "listed_skill_count": 24,
+    "evidence": "PRESERVED_PRIOR_RECEIPT"
+  },
+  "lyvkai": "READBACK_PENDING",
+  "whole_validation": "PARTIAL",
+  "independent_host_acceptance": "OPEN",
+  "production_promotion": false,
+  "open_obligations": [
+    "A01 Whole Rehydration",
+    "A05 Independent Native and ALIVE Host Acceptance",
+    "A06 Evolution Preservation"
+  ]
+}
