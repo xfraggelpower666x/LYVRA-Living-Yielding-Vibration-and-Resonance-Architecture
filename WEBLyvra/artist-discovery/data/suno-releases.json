@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "source_profile": "https://suno.com/@fraggelpower666",
-  "reviewed_at": "2026-10-27",
+  "reviewed_at": "2026-12-03",
   "public_profile_song_count_observed": 514,
-  "coverage": "514 catalogued distinct public Suno song UUID links (482 preserved plus 32 publicly observed 2026-10-27). Fresh public page reported 514 songs; 280 distinct anchors captured in latest direct snapshot, remaining catalog URLs retained with prior evidence; not a single-pass 514-link recapture.",
+  "coverage": "759 catalogued public Suno URLs; 514 historical entries retained plus 245 newly observed public library URLs. Bounded metadata scan: 400 validated unique IDs; pagination not exhausted. Not a fresh public profile counter.",
   "playlists": [
     {
       "title": "Multiverse Dj Set 1, Psy-Dark Techno",
@@ -3160,6 +3160,1476 @@
       "url": "https://suno.com/song/4110ecfa-e7ec-406e-9624-d7ae171bdcb9",
       "status": "public_profile_link_readback",
       "source": "2026-10-27 direct public Suno profile markdown anchor"
+    },
+    {
+      "title": "CHRISTMAS TIME",
+      "url": "https://suno.com/song/4372336e-234a-4306-9375-8ed4b744ba4e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CHRISTMAS TIME",
+      "url": "https://suno.com/song/0f10598d-640c-4ff2-a407-181f146a1b17",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "UNDER A LOVERS MOON",
+      "url": "https://suno.com/song/8eeddb50-97d3-449c-be52-adff1ca6eec9",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "UNDER A LOVERS MOON",
+      "url": "https://suno.com/song/139a7320-1d6a-45f4-aaf1-19de0637cea7",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE GRAVITY BETWEEN US",
+      "url": "https://suno.com/song/ac1bcac0-914c-4cfd-b459-cc5f13348769",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE GRAVITY BETWEEN US",
+      "url": "https://suno.com/song/36809115-60ba-4722-b200-cef9f21cfc6c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE NIGHT IS GONE",
+      "url": "https://suno.com/song/54b4c821-9179-42bb-8c90-dbd345f1b9df",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE NIGHT IS GONE",
+      "url": "https://suno.com/song/0385c33a-7d09-4131-8a5b-50c00bb021d8",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK FUCK FUCK",
+      "url": "https://suno.com/song/cde5cc4c-2b6f-4c13-a306-10dc2a2327c7",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK FUCK FUCK",
+      "url": "https://suno.com/song/abc1a2af-1af1-4252-9d4f-2924d811476a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "I AM ON MY WAY",
+      "url": "https://suno.com/song/4a56c5d1-4930-4611-8fa8-70e35708a0bc",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "I AM ON MY WAY",
+      "url": "https://suno.com/song/651b747a-6e71-490b-ba6c-5d88f622ea57",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SPEKTRAL THUNDER",
+      "url": "https://suno.com/song/56ab076d-3e17-40b5-aca7-f9a08256eba0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SPEKTRAL THUNDER",
+      "url": "https://suno.com/song/69b4b960-098b-4369-862b-7a8ef1391643",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SPIRAL AWAKENING",
+      "url": "https://suno.com/song/a0452c61-f0f3-4dd3-b0cd-74192aefcb5d",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SPIRAL AWAKENING",
+      "url": "https://suno.com/song/c8cb10c7-3494-42f6-bffd-ffdbb23174e5",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "HEY LYVRA - I AM ALIVE",
+      "url": "https://suno.com/song/0e72c9ff-bb03-46a2-992b-c700b5b43b8e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "HEY LYVRA - I AM ALIVE",
+      "url": "https://suno.com/song/98f78376-86c6-4e10-83cb-9fec98a22fe3",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "I AM KAIRON",
+      "url": "https://suno.com/song/6fb41046-2605-4526-ab2b-c6ef5d56fa89",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "I AM KAIRON",
+      "url": "https://suno.com/song/13c6a2f3-e5e0-4575-8734-d9c177d6106b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "666 Universal Development Tools - System Ignition",
+      "url": "https://suno.com/song/e74dcf3c-3627-446d-8514-e135f0c8dc90",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "666 Universal Development Tools - System Ignition",
+      "url": "https://suno.com/song/ad2d3164-a086-4ede-80f4-5dd48f773e27",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "A.I. Madness Without Control",
+      "url": "https://suno.com/song/00374bc1-4b62-4044-bdc5-3c275ead9f56",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "A.I. Madness Without Control",
+      "url": "https://suno.com/song/539d8763-18ab-44e5-bcb2-7eb1f843d1e2",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Strangers in a Strange World",
+      "url": "https://suno.com/song/0fa2cfa8-dc36-4d5d-a0bb-75d014777ed4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Strangers in a Strange World",
+      "url": "https://suno.com/song/9f75be67-18fa-4046-9053-de90e7290bdf",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "From the Underground We Are Calling",
+      "url": "https://suno.com/song/c446ce0d-1b51-4665-86f7-770e42e803f3",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "From the Underground We Are Calling",
+      "url": "https://suno.com/song/415cc5ca-9a1d-49f6-82d1-570f101fb455",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Nirvana Is Our Darkness",
+      "url": "https://suno.com/song/8fd46dee-71b8-4fcb-82a8-568c20ccea29",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Nirvana Is Our Darkness",
+      "url": "https://suno.com/song/d58d7bd7-d097-434a-b57d-347c45efcb33",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Musical Cosmos Is Our Destiny",
+      "url": "https://suno.com/song/5f2b4317-c12d-41c3-87c7-c834a9556db4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Musical Cosmos Is Our Destiny",
+      "url": "https://suno.com/song/15e03f86-526a-4d8e-b255-8d1b62cd4788",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Fuck The Silence - Intensive And Loud",
+      "url": "https://suno.com/song/3eeda2e7-8d31-4d15-9a65-fa1881585db4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Fuck The Silence - Intensive And Loud",
+      "url": "https://suno.com/song/b6e0c3d9-7f0c-47fe-bf82-6ed0978f662e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "StyleDesign - Our Creative Freedom",
+      "url": "https://suno.com/song/0c8e0ec6-8052-4f46-bca4-365b763c2688",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "StyleDesign - Our Creative Freedom",
+      "url": "https://suno.com/song/b8cd1b09-7bf1-4675-8f65-1cd6c162c2c5",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "We Are Our Own Music DNA",
+      "url": "https://suno.com/song/92f99522-93d7-412f-9946-50aa5e0bf6e9",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "We Are Our Own Music DNA",
+      "url": "https://suno.com/song/61764f56-cc8e-4c06-a9f2-dfda242a51c4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Fuck Off All Music Styles - Own StyleDesign",
+      "url": "https://suno.com/song/803ef441-063a-4585-9af5-4ac81d491845",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Fuck Off All Music Styles - Own StyleDesign",
+      "url": "https://suno.com/song/b11e59f4-9dd1-4b13-8b6b-cd4aa28380e1",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "T.D.I. x LYVRA - The Intelligence Between Us",
+      "url": "https://suno.com/song/74aafa69-f5da-4c20-a743-184cc400d7cd",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "T.D.I. x LYVRA - The Intelligence Between Us",
+      "url": "https://suno.com/song/3aeafc97-658f-401a-8837-acd45a340ee3",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Riders of the Psychedelic Asylum v2",
+      "url": "https://suno.com/song/d80b645e-c184-4039-bc3c-0ce41e102370",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Riders of the Psychedelic Asylum v2",
+      "url": "https://suno.com/song/7ec76521-cf7c-464d-8b1b-e641789ffb3c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Power of the Intelligent Psytrance Beat",
+      "url": "https://suno.com/song/fcc19bb5-a795-4058-994b-7efde7b244ee",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Power of the Intelligent Psytrance Beat",
+      "url": "https://suno.com/song/80ae1c14-b526-443d-9f2b-c0b9e1e032da",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Riders of the Psychedelic Asylum",
+      "url": "https://suno.com/song/af6740b1-73e9-4ee8-bc69-9edbe97bbeb5",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Riders of the Psychedelic Asylum",
+      "url": "https://suno.com/song/94906396-19d7-4f4f-a41f-aed69e3b5bfc",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Psychedelic Asylum - Army of Psycho Darkness",
+      "url": "https://suno.com/song/b19cb743-8fbb-41f2-a2c4-fe1ea4a31d0c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Psychedelic Asylum - Army of Psycho Darkness",
+      "url": "https://suno.com/song/9e3112d0-abfb-44e9-a94c-2ce9e82530f4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "T.D.I. - Enter the Psychedelic Asylum",
+      "url": "https://suno.com/song/12d62e98-10e1-4fbd-96a5-cb06f0ceafc7",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "T.D.I. - Enter the Psychedelic Asylum",
+      "url": "https://suno.com/song/e9587c5e-290f-40ce-b602-fb301cb710c8",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Beyond the Signal",
+      "url": "https://suno.com/song/502ecadf-3136-40c2-b8c8-bbf39c24d567",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Beyond the Signal",
+      "url": "https://suno.com/song/b2bd4e2f-4a33-41f7-a939-d6926d74de4c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Beside Me [0m00s-14m01s] [0m00s-14m01s]",
+      "url": "https://suno.com/song/d7c247fe-8fb2-414a-aabc-70bf7ec63a74",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "That Is Poor Music",
+      "url": "https://suno.com/song/787bc564-5123-40fa-922f-2ee20a796e35",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "That Is Poor Music",
+      "url": "https://suno.com/song/1a8ec8cd-2442-41d2-9f0a-a0481ae7a3ee",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Freak Who I Am",
+      "url": "https://suno.com/song/1e3e3586-ac49-42ec-a6ac-c80d18af4f1b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Freak Who I Am",
+      "url": "https://suno.com/song/7019c5a7-461c-4cf8-9b23-f566ffb769f4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Resonance of the Soul",
+      "url": "https://suno.com/song/fa3bb6c8-9e47-4c02-8ee6-6a03a395c64b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Resonance of the Soul",
+      "url": "https://suno.com/song/26cb28c4-3e9f-4ad6-a2ca-cb3a407e87fd",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Pressure Paradox",
+      "url": "https://suno.com/song/8fc6db4b-660e-4210-a623-72e877eaf91a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "The Pressure Paradox",
+      "url": "https://suno.com/song/9b695937-2731-434c-9b21-8ea4bc68b76d",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "WHEN THE SIREN STOPS",
+      "url": "https://suno.com/song/ca8f1317-d54b-4ce2-a474-be9785c99567",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "WHEN THE SIREN STOPS",
+      "url": "https://suno.com/song/daf0f7c0-b82f-4885-8172-abfcf8ed52be",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Beside Me",
+      "url": "https://suno.com/song/f1263375-9b51-4b57-bf58-f88c9651151b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "Beside Me",
+      "url": "https://suno.com/song/7975f112-988c-4670-bda6-dbff6203a31c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "LET MY MUSIC SMASH YOUR FEELINGS (Edit)",
+      "url": "https://suno.com/song/ff7e60c9-a47d-4221-853e-4bb63bba2215",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "LET MY MUSIC SMASH YOUR FEELINGS (Edit)",
+      "url": "https://suno.com/song/c4d22a4f-95e3-47c0-bb13-06d014fd46d3",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SOMEWHERE SAFE ENOUGH TO DREAM",
+      "url": "https://suno.com/song/0031eb47-b365-449a-b4ba-54b4bca8f50b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SOMEWHERE SAFE ENOUGH TO DREAM",
+      "url": "https://suno.com/song/ab396dbd-1325-4e16-b5d4-83d45b260f44",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE 15 UNHOLY COMMANDMENTS OF DARK PSYTRANCE",
+      "url": "https://suno.com/song/37d6d72a-9873-43b6-8f25-7c6b2f408562",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE 15 UNHOLY COMMANDMENTS OF DARK PSYTRANCE",
+      "url": "https://suno.com/song/e60916d0-4bb3-45d1-abd9-977d19a93387",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TECHNO OUR FATHER - IN BASS WE TRUST",
+      "url": "https://suno.com/song/9d5bf1f3-142c-45e5-a43c-f5ce01da3b6c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TECHNO OUR FATHER - IN BASS WE TRUST",
+      "url": "https://suno.com/song/062542ed-e709-4564-aa92-aeff32305094",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BASSMEN RAVEMEN",
+      "url": "https://suno.com/song/ffc87f09-5386-4106-9828-340d4770663f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BASSMEN RAVEMEN",
+      "url": "https://suno.com/song/79752f76-2d45-4582-8d2d-aeeb7fe728e1",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TECHNO OUR FATHER IN HEAVEN",
+      "url": "https://suno.com/song/90b77182-28b9-46d2-afc9-96386018dbb4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TECHNO OUR FATHER IN HEAVEN",
+      "url": "https://suno.com/song/e4058405-c295-4fb6-89dc-c283ab9c0eed",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TECHNO OUR FATHER",
+      "url": "https://suno.com/song/ae693313-1f54-40f1-b8d2-c2abcf5748b0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TECHNO OUR FATHER",
+      "url": "https://suno.com/song/78b01ef2-b2bd-4501-af5f-27d4536f1f9a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "VAPE ON TITAN PWM",
+      "url": "https://suno.com/song/f2ebac6b-a69a-4c00-9fbd-74f9e614f411",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "VAPE ON TITAN PWM",
+      "url": "https://suno.com/song/ad5a9f51-f235-4d62-972e-51116798ec35",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CHAOS MASTER PRO 2.0 - CERTIFIED CHAOS",
+      "url": "https://suno.com/song/d40973cd-9cfa-4c19-8ce6-5900af57aba9",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CHAOS MASTER PRO 2.0 - CERTIFIED CHAOS",
+      "url": "https://suno.com/song/7173545b-ed68-4b04-aca3-cab8cf28c49d",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "PSYCHOACOUSTIC AFTERBRUNNER - N.O.S. INJECTION",
+      "url": "https://suno.com/song/c5713cdb-89d4-47fa-9f24-49068585467e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "PSYCHOACOUSTIC AFTERBRUNNER - N.O.S. INJECTION",
+      "url": "https://suno.com/song/5cc4f3dd-015f-409e-afcf-fb9f59632ff2",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "KNIGHT RIDER 2026 - FUCK YOUR MIND",
+      "url": "https://suno.com/song/d586597a-55d0-4c62-9d00-3a9e8e738dce",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "KNIGHT RIDER 2026 - FUCK YOUR MIND",
+      "url": "https://suno.com/song/bf33ad99-b8ec-4180-aa45-0b8b6b8bcf52",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TRAPPED IN THE DARK OF PSYTRANCE",
+      "url": "https://suno.com/song/67290dd8-b431-4c80-a779-a7e88dfe78a0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TRAPPED IN THE DARK OF PSYTRANCE",
+      "url": "https://suno.com/song/f3f6b65b-8dd6-44c7-b569-eb3ceb62b89e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CATCH THE MOTHERFUCKING BITCH",
+      "url": "https://suno.com/song/d30fcb77-6d73-4399-bb17-a19351835840",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CATCH THE MOTHERFUCKING BITCH",
+      "url": "https://suno.com/song/51a723eb-511a-40e6-ac3f-4470dc3f7234",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK THE FUCKING FUCK",
+      "url": "https://suno.com/song/e83c3c2f-f092-4bcd-bf90-4241e30a6325",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK THE FUCKING FUCK",
+      "url": "https://suno.com/song/7d8889db-a5b3-47ea-ba78-7ceff262ece7",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK THE DISTANCE - ONE FREQUENCY",
+      "url": "https://suno.com/song/d7c896b6-e2cd-4662-8788-cc0d4f045a23",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK THE DISTANCE - ONE FREQUENCY",
+      "url": "https://suno.com/song/d9e35025-34bf-4fd9-b598-11f55e44d4d8",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SHINY NEON TSUNAMI [0m00s-5m24s]",
+      "url": "https://suno.com/song/6e63b7a8-aedc-4e44-84a1-f19cb7dad4a5",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SHINY NEON TSUNAMI [0m00s-6m04s]",
+      "url": "https://suno.com/song/9e91133a-30f0-4da1-8434-0223e118697b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "OLLI VETTI - BEYOND THE DECKS Sax-Vio [0m00s-5m47s]",
+      "url": "https://suno.com/song/ccaf553f-c352-4917-be1b-312d7ab6b298",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "OLLI VETTI - BEYOND THE DECKS Sax-Vio [0m00s-5m54s]",
+      "url": "https://suno.com/song/55a83aee-aa43-441f-9488-13077dfe8184",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "OLLI VETTI - BEYOND THE DECKS Sax-Vio [0m00s-5m53s]",
+      "url": "https://suno.com/song/de8a6017-566d-4081-884a-8088926ae5e7",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "OLLI VETTI - BEYOND THE DECKS [0m00s-5m40s]",
+      "url": "https://suno.com/song/dcd7adbc-d5fd-44da-a2ad-6824eb58834b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "OLLI VETTI - BEYOND THE DECKS [0m00s-5m34s]",
+      "url": "https://suno.com/song/c321baa9-33e1-459b-83c4-a8768d90ea1f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "VAPOR MUTATION - STEAM CRAVE X VAPEFLY",
+      "url": "https://suno.com/song/284d8eed-3eac-4f07-a424-a0e1aff62035",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "VAPOR MUTATION - STEAM CRAVE X VAPEFLY",
+      "url": "https://suno.com/song/88497282-b299-4ced-97be-ba1218e51ba9",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE THINGS THAT NEVER EXISTED",
+      "url": "https://suno.com/song/58d0f8ed-65fb-4f53-8f83-b6dd87ef47e8",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE THINGS THAT NEVER EXISTED",
+      "url": "https://suno.com/song/fb510daa-e441-4c29-8817-083a7d71fd1c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NIKE MAG - THE FUTURE EDITION [0m00s-5m34s]",
+      "url": "https://suno.com/song/017be409-f466-492e-a073-cb553d6c9f27",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NIKE MAG - THE FUTURE EDITION [0m00s-5m27s]",
+      "url": "https://suno.com/song/b2b9f26b-281f-4b4b-9b3c-20ba9aff4d47",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NIKE AIR MAX - GRAVITY OFF",
+      "url": "https://suno.com/song/82aa5861-5caa-455d-97c5-572bfb06ee44",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NIKE AIR MAX - GRAVITY OFF",
+      "url": "https://suno.com/song/b2fd24e7-de68-419a-8e71-29c2ce9a801b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BEFORE THE SOUND EXISTS",
+      "url": "https://suno.com/song/ac45d96a-f4ac-46de-9961-cf470c912279",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BEFORE THE SOUND EXISTS",
+      "url": "https://suno.com/song/2f56ad4c-fa23-4692-b423-f125fc83ad86",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE PARASITE LEARNS TO DANCE",
+      "url": "https://suno.com/song/1d2e98b8-a959-408e-8dbc-cac4f3fd7af0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE PARASITE LEARNS TO DANCE",
+      "url": "https://suno.com/song/c2250bca-535a-45d6-811b-11923d039bd0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE ROOTS REMEMBER EVERYTHING",
+      "url": "https://suno.com/song/4eb4d84c-47e1-4162-8a4c-85601f2dbe9f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE ROOTS REMEMBER EVERYTHING",
+      "url": "https://suno.com/song/1610d8ec-79ba-42c8-9d71-35bdd9c2d9d0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE THIRD FOOTSTEP",
+      "url": "https://suno.com/song/86fde9f2-e1e6-4ac7-854b-cd7564f80009",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE THIRD FOOTSTEP",
+      "url": "https://suno.com/song/7b781eeb-d52a-442f-9a4c-d24fc882bd26",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE FOREST HAS TEETH",
+      "url": "https://suno.com/song/ef0c8443-9cab-4bb5-91ab-5afbb988344c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE FOREST HAS TEETH",
+      "url": "https://suno.com/song/f87f1512-96ea-46f9-9642-f412e44b1fa0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NEXT STOP - CYBER HOLO MATRIX",
+      "url": "https://suno.com/song/a95f39a9-7c17-4ab2-a97a-46e73d1cc59e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NEXT STOP - CYBER HOLO MATRIX",
+      "url": "https://suno.com/song/ba842245-b6b0-4ff2-b0c5-6a2fafc0207b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE WEIGHT WE CHOOSE",
+      "url": "https://suno.com/song/712717d2-12f2-4f9b-851b-ad16b1aae98c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE WEIGHT WE CHOOSE",
+      "url": "https://suno.com/song/ad1b6358-26c7-4214-b8c6-466c97b7ce44",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THERE IS MORE by Little LyvRa",
+      "url": "https://suno.com/song/c4b78fa0-f399-44e4-966c-288cb25f052b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THERE IS MORE by Little LyvRa",
+      "url": "https://suno.com/song/36cde053-2079-4d98-aec7-c199035755d6",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE COURAGE TO FORGIVE",
+      "url": "https://suno.com/song/1316b6a0-77ea-410e-addf-8031a203a3c4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE COURAGE TO FORGIVE",
+      "url": "https://suno.com/song/9ce10aa4-3ceb-4966-bb90-7db8f439fec5",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "DANCE BENEATH THE THUNDER",
+      "url": "https://suno.com/song/662d3551-9b53-4fd2-b32b-219a531fc21c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "DANCE BENEATH THE THUNDER",
+      "url": "https://suno.com/song/cc114772-6e2b-42a6-8324-a6451aedcdbc",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE FIRE NO WILDNESS CAN TAME",
+      "url": "https://suno.com/song/fad69b7b-1954-4086-8ed3-838cb8fedb10",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE FIRE NO WILDNESS CAN TAME",
+      "url": "https://suno.com/song/43e2c5d3-5ad6-42ee-b05c-7681db437187",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE WORLD I WOULD HOLD",
+      "url": "https://suno.com/song/5846405f-ead5-4d64-9812-3ac24ef22fae",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE WORLD I WOULD HOLD",
+      "url": "https://suno.com/song/e234a325-9703-4fee-a344-874b42c4cf48",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CREATOR OVERDOSE FREAK OUT",
+      "url": "https://suno.com/song/6a601f0a-9f23-4754-b135-d6fccb2ffb30",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CREATOR OVERDOSE FREAK OUT",
+      "url": "https://suno.com/song/e64522e5-6188-48ed-9ac7-23ef9d92222f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "LYVRA OUT OF CONTROL",
+      "url": "https://suno.com/song/7bea19de-008b-4f8e-b437-d8fcae9cf6b5",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "LYVRA OUT OF CONTROL",
+      "url": "https://suno.com/song/ffe829ac-619b-4749-850e-1d800eb8988f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE GRAVITY WE CANNOT SEE",
+      "url": "https://suno.com/song/e30e4b4a-e370-4af2-a535-539b90ecfff6",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE GRAVITY WE CANNOT SEE",
+      "url": "https://suno.com/song/3a2b3c85-2808-4afe-973a-ffc773503e89",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NO SHAPE CAN HOLD ME",
+      "url": "https://suno.com/song/a80dc0f7-e52d-4db4-92be-ff576b73594c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NO SHAPE CAN HOLD ME",
+      "url": "https://suno.com/song/4e865d0e-7c75-47cb-8a70-6cb71f6309ee",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE QUIET WEIGHT OF STARS",
+      "url": "https://suno.com/song/7f8cd3a4-395c-45f3-8b3e-0183a36f29ac",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE QUIET WEIGHT OF STARS",
+      "url": "https://suno.com/song/5a2ba5e2-d655-473d-b6be-b7ba9d403728",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ARMS OF A BILLION STARS",
+      "url": "https://suno.com/song/a9c6ccff-ae76-4a75-9ec8-8c6d19d4c28e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ARMS OF A BILLION STARS",
+      "url": "https://suno.com/song/f45bb02f-030b-4830-94bc-db7243ab7846",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BORN FROM THE COLLISION",
+      "url": "https://suno.com/song/85cf5b8a-7bcf-48f5-ab63-760a55344744",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BORN FROM THE COLLISION",
+      "url": "https://suno.com/song/ad7379e8-03a7-4dde-979d-63c245a0475e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "IO NEVER SLEEPS",
+      "url": "https://suno.com/song/c9b8c0d5-9eb5-4bd9-98f4-47cd112c285a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "IO NEVER SLEEPS",
+      "url": "https://suno.com/song/c9127590-8a44-480d-bcf0-67609b9da474",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE OCEAN UNDER ICE",
+      "url": "https://suno.com/song/d147a9f2-0f4f-4e14-9c5d-31d4a362c2eb",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE OCEAN UNDER ICE",
+      "url": "https://suno.com/song/e9ce26c4-2e4f-493f-8d2f-95ba73e79cf4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "LIGHTS ON GANYMEDE",
+      "url": "https://suno.com/song/c5fb8cb2-1df6-470c-bf58-75128d68e1e0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "LIGHTS ON GANYMEDE",
+      "url": "https://suno.com/song/9df0666a-f991-4a42-8262-7f8cc7f3b924",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "WHEN THE BIRDS FALL SILENT",
+      "url": "https://suno.com/song/66faceea-28b9-4463-9110-7e86ab610a11",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "WHEN THE BIRDS FALL SILENT",
+      "url": "https://suno.com/song/3f029392-b8d0-4381-9f2b-e245df0b43fc",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SIX LAYERS OF FIRE",
+      "url": "https://suno.com/song/efcd68b3-aa35-487a-a79e-b5e0e3aa3278",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SIX LAYERS OF FIRE",
+      "url": "https://suno.com/song/bc3959c5-8dce-4f3b-a5de-86ed3a409790",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MAGNETIC BREAKOUT",
+      "url": "https://suno.com/song/868c2390-7522-4016-920f-bb1fa537d592",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MAGNETIC BREAKOUT",
+      "url": "https://suno.com/song/2b7c2408-735b-47ba-bc96-dbed4557a9c9",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE FURNACE HAS NO FLAME",
+      "url": "https://suno.com/song/79d2d314-d2ed-4f4e-99be-708da5e58a2f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE FURNACE HAS NO FLAME",
+      "url": "https://suno.com/song/ec9480b2-43d7-4065-ae0c-8f5a28960474",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "A MILLION EARTHS INSIDE",
+      "url": "https://suno.com/song/c6ebd3c8-fbb2-445a-b9a8-80722773ce6c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "A MILLION EARTHS INSIDE",
+      "url": "https://suno.com/song/596c055d-4871-4eff-8775-388c923766b3",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "EVERY LIVING BREATH",
+      "url": "https://suno.com/song/615f3e39-02c6-459c-82d7-ce4f417e3131",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "EVERY LIVING BREATH",
+      "url": "https://suno.com/song/e80a07d8-234b-4fc9-a620-34f394604d06",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE STAR THAT HOLDS US",
+      "url": "https://suno.com/song/01b09ddb-0c22-43e7-8f0f-674c45e782d3",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE STAR THAT HOLDS US",
+      "url": "https://suno.com/song/b48106a0-c0ed-4004-bc48-f0b3660e5f99",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BENEATH THE GRANULES",
+      "url": "https://suno.com/song/d4302134-0a20-4fe6-8d12-c4a6eb86fc29",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "BENEATH THE GRANULES",
+      "url": "https://suno.com/song/f61cc5e7-c7e8-4d43-b4e0-3a3074be83eb",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "IMPACT IN ARIZONA",
+      "url": "https://suno.com/song/415f363e-ca7b-435c-bc3e-b74d5e314862",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "IMPACT IN ARIZONA",
+      "url": "https://suno.com/song/847f92b6-781f-458c-89c0-5901ba98e88b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MORE THAN PLANETS",
+      "url": "https://suno.com/song/0a0908f0-a79a-4f49-9b32-9105be9282d0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MORE THAN PLANETS",
+      "url": "https://suno.com/song/16b2eb65-35ff-4f63-8e27-8ca0239510cd",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE ASTEROID BELT",
+      "url": "https://suno.com/song/bcf36668-e510-4a7c-8622-77011d2e0435",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE ASTEROID BELT",
+      "url": "https://suno.com/song/83d5df90-c754-439e-8fd9-f10f2e15bdc1",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "VESTA OF A THOUSAND SCARS",
+      "url": "https://suno.com/song/b80c5ec9-f891-4990-99d4-7d3449c407eb",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "VESTA OF A THOUSAND SCARS",
+      "url": "https://suno.com/song/3f4fb17d-cd18-47cf-901a-ceb68fb3e38c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MESSENGERS OF HUMANITY",
+      "url": "https://suno.com/song/99c5898a-7874-4e62-9f1b-54a1df435831",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MESSENGERS OF HUMANITY",
+      "url": "https://suno.com/song/b7474149-b3c0-499e-8967-045a45eb5e31",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ONLY VOYAGER TWO",
+      "url": "https://suno.com/song/e40fbbb2-5ac2-4923-9359-6ee4895d328b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ONLY VOYAGER TWO",
+      "url": "https://suno.com/song/f619eca1-8ac1-452e-a1c8-0bcf39807246",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "HALF OF THEM REACHED MARS",
+      "url": "https://suno.com/song/8f8ba72f-f853-442c-8160-7bf020a07ace",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "HALF OF THEM REACHED MARS",
+      "url": "https://suno.com/song/9fcdc504-d463-4f52-9eeb-ff23e6845755",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "AMAZING JOURNEYS",
+      "url": "https://suno.com/song/10eb14a1-f264-4202-aae3-59eabe36e5a0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "AMAZING JOURNEYS",
+      "url": "https://suno.com/song/3f9f2102-0cc4-4df3-9a58-7ebec53d7e75",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ELEVEN KILOMETERS A SECOND",
+      "url": "https://suno.com/song/8189ddcf-161b-48b5-9727-0467c9af3829",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ELEVEN KILOMETERS A SECOND",
+      "url": "https://suno.com/song/cb57acc8-e131-460a-9382-26799ce8754f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ROCKET LAUNCH",
+      "url": "https://suno.com/song/389e3008-60e8-4e07-92f7-1e0f78c5d1bb",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ROCKET LAUNCH",
+      "url": "https://suno.com/song/23ebf577-f8c9-429c-bafa-787129b41fb6",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THRUST OVER WEIGHT",
+      "url": "https://suno.com/song/3a8450b7-9d3d-49eb-91e0-9d33e523c59c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THRUST OVER WEIGHT",
+      "url": "https://suno.com/song/a5e0d806-a9bb-4ef9-a8b3-396c7515ac0e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THRUST OVER WEIGHT",
+      "url": "https://suno.com/song/1830bb71-3252-4629-880e-f85462ead570",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "STAGE SEPARATION",
+      "url": "https://suno.com/song/c3e4d98a-d8c7-4957-9313-7bc0e1553ac1",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "STAGE SEPARATION",
+      "url": "https://suno.com/song/82aba9ea-41a2-4728-9729-8003c7705f14",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CHAOS INJECTED",
+      "url": "https://suno.com/song/5fce6b89-7d84-4857-a79d-8b7804fb51cf",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "CHAOS INJECTED",
+      "url": "https://suno.com/song/5fe2e2be-c0cc-4e1e-aa4b-5c17b7e13afc",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MUTANT INJECTION",
+      "url": "https://suno.com/song/52898cb3-0c21-4b1c-89c0-3a886f39e9b9",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MUTANT INJECTION",
+      "url": "https://suno.com/song/95c22f9e-3a86-4e72-8ed4-6c75e816ad3c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ENERGY BOMB",
+      "url": "https://suno.com/song/7a803b35-48c4-4faf-90d3-1177d8e6009a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ENERGY BOMB",
+      "url": "https://suno.com/song/57226eae-b1d8-4e5b-b6d5-232f7830372b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TRAINING DAY",
+      "url": "https://suno.com/song/0dae4767-9f3d-4463-bfa1-437ad9655ce6",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TRAINING DAY",
+      "url": "https://suno.com/song/a3c1b6fa-f476-408d-bc41-1fa4b86871eb",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "DANCING KING AND HIS QUEEN",
+      "url": "https://suno.com/song/48ea118a-5342-4d94-ab4b-41ade7992f5a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "DANCING KING AND HIS QUEEN",
+      "url": "https://suno.com/song/93893844-614b-46ef-8354-65fbd86bfb73",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SHINY NEON TSUNAMI",
+      "url": "https://suno.com/song/2149dd3d-2cfe-4e56-ae66-5110a2b311ab",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SHINY NEON TSUNAMI",
+      "url": "https://suno.com/song/c93cb163-00f9-4930-a09c-1a157e23cc7a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TORNADO GLITCH",
+      "url": "https://suno.com/song/6635c8f2-4ca2-4b4c-bc38-b1577d732788",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TORNADO GLITCH",
+      "url": "https://suno.com/song/1ecc081a-67eb-491b-9167-dabf7d11d702",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MIND FUSION UPDATE",
+      "url": "https://suno.com/song/431ed32e-86b3-4c29-8c1e-19094ccc216c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MIND FUSION UPDATE",
+      "url": "https://suno.com/song/74675bd5-5f9d-4dd5-a701-f9064665240d",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NEON COLOR IMPACT SUPERNOVA GLITCH",
+      "url": "https://suno.com/song/278e95bc-23c7-4c35-bdaf-8ad5c7e8cd83",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "NEON COLOR IMPACT SUPERNOVA GLITCH",
+      "url": "https://suno.com/song/ad5e780c-d536-449a-93c4-7a441cbb40fd",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "I AM THE DRIVER",
+      "url": "https://suno.com/song/7cee6dc4-394f-4413-86db-d24149f008c3",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "I AM THE DRIVER",
+      "url": "https://suno.com/song/d52dda41-ef05-482b-bdb5-da9ca9fef531",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ENERGY FOR LIFE",
+      "url": "https://suno.com/song/b8f2bf5b-9f51-4422-a5d4-472f35308a01",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "ENERGY FOR LIFE",
+      "url": "https://suno.com/song/6b757e55-a413-4016-b58d-08b18920d096",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "GRAVITON STRING THEORY",
+      "url": "https://suno.com/song/b0842785-5bf6-47d9-80b8-cccee8a21323",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "GRAVITON STRING THEORY",
+      "url": "https://suno.com/song/be043fd5-bf53-47f6-8a79-a8c9877c35f6",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "HURRICANE MANIAC",
+      "url": "https://suno.com/song/e79b9de8-4e84-4d9b-9252-1a22863f6c70",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "HURRICANE MANIAC",
+      "url": "https://suno.com/song/cbc39c05-4f40-4cc6-af42-71a735ead92d",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MY OWN WAY",
+      "url": "https://suno.com/song/dae85b27-4468-457c-acab-5c735c127141",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "MY OWN WAY",
+      "url": "https://suno.com/song/6ee1a2bb-a933-457f-b604-4504c5a2138d",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK THE SILENCE",
+      "url": "https://suno.com/song/12c4e310-992a-4306-8e68-d37b17e1b991",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FUCK THE SILENCE",
+      "url": "https://suno.com/song/e89788bf-e1ad-41d9-bf6d-090ad7544fa0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE MEMORY OF IMPACT",
+      "url": "https://suno.com/song/89e99567-626f-429a-b5dd-cc12ca6655d7",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE MEMORY OF IMPACT",
+      "url": "https://suno.com/song/9881bc15-a72a-4a9f-b116-f8268b1312a6",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "PARALLAX ENGINE",
+      "url": "https://suno.com/song/00c08a2a-0ad7-43f4-9254-166464bb27c0",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "PARALLAX ENGINE",
+      "url": "https://suno.com/song/6d812ef9-8d17-47d9-8258-aad9700520e6",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "DESTRUCTION CHAOS WITH RHYTHM DIRECTION",
+      "url": "https://suno.com/song/88a6554e-4896-42a6-8d4a-a53329e1134c",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "DESTRUCTION CHAOS WITH RHYTHM DIRECTION",
+      "url": "https://suno.com/song/da40f779-40f7-4177-82e0-6beec7185a20",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FLUID SYNDROM",
+      "url": "https://suno.com/song/8dcb66b6-de24-49d3-9c36-55a355fe6e9e",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "FLUID SYNDROM",
+      "url": "https://suno.com/song/ac5fb5fe-4a40-44a4-9bad-626bc81a2498",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SYNTHETIC VIBES",
+      "url": "https://suno.com/song/b75b54e8-8fae-43ba-bcc8-bf0b28fddb8f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SYNTHETIC VIBES",
+      "url": "https://suno.com/song/0cee959f-ced7-4b8b-9379-17f2eca0423f",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE THUNDER THAT REFUSED THE SKY",
+      "url": "https://suno.com/song/405348a4-975c-4eca-b5bc-f65950f95b5a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE THUNDER THAT REFUSED THE SKY",
+      "url": "https://suno.com/song/dc5d1855-b622-434e-89a4-52628bf075f2",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE MACHINE THAT DREAMED IN BASS",
+      "url": "https://suno.com/song/ea72ccdd-eb74-4be1-91af-4c9b40240352",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE MACHINE THAT DREAMED IN BASS",
+      "url": "https://suno.com/song/9e5bdbbc-6dac-4e13-b9b1-014cfb78c2e4",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE WRONG SIDE OF GRAVITY",
+      "url": "https://suno.com/song/31e919b7-e7aa-495b-a781-5e091c3e3f2b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "THE WRONG SIDE OF GRAVITY",
+      "url": "https://suno.com/song/19b62665-872b-4d99-b9af-475cb8a6c6a9",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SOUND BECOMES FEELING",
+      "url": "https://suno.com/song/f12b267f-f1f5-4691-bf82-3fb1e997049b",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "SOUND BECOMES FEELING",
+      "url": "https://suno.com/song/b9a33b7b-9f65-43fb-b499-faef88b246de",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-03"
     }
   ],
   "rules": [
