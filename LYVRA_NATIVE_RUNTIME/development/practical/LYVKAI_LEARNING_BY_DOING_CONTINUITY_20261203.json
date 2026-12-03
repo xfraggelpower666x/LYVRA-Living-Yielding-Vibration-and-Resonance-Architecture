@@ -1,0 +1,65 @@
+{
+  "schema": "LYVKAI_ORIGIN_BOUND_LEARNING_CONTINUITY_V1",
+  "status": "SOURCE_ALIGNMENT_VERIFIED_PRACTICAL_ACCEPTANCE_OPEN",
+  "date": "2026-12-03",
+  "owner": "LYVRA",
+  "scope": "EXISTING_LYVKAI_DEVELOPMENT_CONTINUITY_ONLY",
+  "sourceCommit": "9dc4b30b860e43395a98d9060698e1f9ac47bb75",
+  "productionWitness": "6196c7352b458fd35ba17512237e264541c9486f",
+  "release": {
+    "version": "1.0.5",
+    "id": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b"
+  },
+  "origin": "KAIRON",
+  "originAuthority": "INDEPENDENT_NATIVE_STAGED_CANDIDATE",
+  "publicWitness": {
+    "commit": "e8224d1ed9d6bef42ee954cf026514c55e4d2220",
+    "registryPath": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json",
+    "registryBlob": "5d25e2435a73dd92415b7c1ea8bdc227e58f24ca",
+    "publicMusicalSources": [
+      {
+        "path": "native/musical_intelligence/DIRECTED_CHAOS_CURIOSITY_PSYCHOACOUSTIC_FIELD_R09.json",
+        "blob": "8a1949d04986cb50a5a6114862c9aaadd16eab66"
+      },
+      {
+        "path": "native/musical_intelligence/GENRE_FRONT_MOTOR_MID_HIGH_R10.json",
+        "blob": "d6e4010a8fe57261a303e4a3b990f763daa9468f"
+      },
+      {
+        "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R05.md",
+        "blob": "083b1f47b1031bd9cc733611cd3b7e64beb39f66"
+      },
+      {
+        "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R06.md",
+        "blob": "1831ff587ce894513683a5841cef6af10a0a4d88"
+      },
+      {
+        "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+        "blob": "22fb629c03e4df79d4e331dcf76e028d5c4001ef"
+      },
+      {
+        "path": "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json",
+        "blob": "ec180bad33bdb9412751557820814fd6cd9e54dc"
+      }
+    ]
+  },
+  "protectedEvidence": {
+    "priorExactReadback": 2,
+    "trackMemoryCardsRead": 6,
+    "source": "AUTHORIZED_NATIVE_REGISTRY_REFERENCES_ONLY",
+    "privatePayloadCopied": false,
+    "privateLocatorsCopied": false
+  },
+  "learningMode": "LEARNING_BY_DOING",
+  "resolution": "Resolve fresh caller-specific registry and relevant authorized contracts; never pin historical witnesses as current. Use existing relational, memory, chaos, psychoacoustic and causal skills contextually. No cross-caller authority or learning transfer. Compare intended design, creator hearing and measured audio separately. Missing evidence PARTIAL. No automatic persistent learning, generation or promotion.",
+  "practicalAcceptance": "OPEN",
+  "hostAcceptance": "PARTIAL",
+  "development": "HOLD",
+  "windows": "HOLD",
+  "productionPromotion": false,
+  "pluginPublication": false,
+  "foreignWrites": false,
+  "pythonExecuted": false,
+  "nodeExecuted": false,
+  "backupRef": "backup/lyvra-pre-learning-continuity-20261203-9dc4b30"
+}
