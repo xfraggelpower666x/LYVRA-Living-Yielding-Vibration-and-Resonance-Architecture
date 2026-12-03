@@ -192,7 +192,7 @@ function makeDiscography(){
   overview.append(button);
  }
  const history=document.createElement('p');history.className='radio-warning';
- history.textContent=de?'Produktionsgeschichte seit November 2025 (Künstlerangabe). Gesamtzahl: noch nicht vollständig verifiziert.':'Production history since November 2025 (artist statement). Total: not yet fully verified.';
+ history.textContent=de?'Seit 21.11.2025 · 5.839 erfasste fertiggestellte Suno-Produktionen (Bibliotheksstand 03.12.2026; 117 Seiten vollständig gelesen, globale Deduplikation noch nicht vollständig verifiziert). Nur öffentliche Veröffentlichungen sind verlinkt.':'Since 21 November 2025 · 5,839 observed completed Suno productions (library snapshot 3 December 2026; all 117 pages read, global deduplication not yet fully verified). Only public releases are linked.';
  host.append(micro,title,intro,note,overview,history,controls,counter,grid,more);render();
  if(discoFocus){
   const replacement=discoFocus.kind==='quick'?Array.from(overview.children).find(b=>b.dataset.discoveryProvider===discoFocus.key):discoFocus.kind==='search'?search:discoFocus.kind==='provider'?provider:discoFocus.kind==='more'&&!more.hidden?more:discoFocus.kind==='item'?[...grid.querySelectorAll('.disco-item')].find(link=>link.href===discoFocus.href):null;
