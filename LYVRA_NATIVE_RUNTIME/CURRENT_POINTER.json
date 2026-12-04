@@ -8579,5 +8579,28 @@
     "independent_host_acceptance": "OPEN",
     "whole_rehydration_acceptance": "NOT_RETESTED",
     "pointer_last": true
+  },
+  "direct_productive_development_20261204": {
+    "status": "CREATOR_AUTHORIZED_DIRECT_PRODUCTIVE_DEVELOPMENT",
+    "source_base_head": "602af670613b66e0a6164793fc5fcf71532c02f7",
+    "accepted_preview_commit": "80990bbb6c1244a4c02d430fb6b65889cb85ddb7",
+    "creator_receipt": "WEBLyvra/deployment/CREATOR_HOST_ACCEPTANCE_RECEIPT_2026-12-04.json",
+    "creator_receipt_blob": "b5791f8e95189770d441f89face7a51c5301c47b",
+    "creator_host_acceptance": "12/12 CREATOR_ATTESTED_PASS",
+    "independent_host_acceptance": "OPEN",
+    "preview_deployment": "00a9aabd-11b4-42df-a799-926b2028c403",
+    "production_deployment": "READBACK_PENDING",
+    "governance": "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md",
+    "weblyvra_contract": "WEBLyvra/artist-discovery/README.md",
+    "body_commit": "83bd50a6749b2365d4eec38d9af9e5ebe29ef13c",
+    "registry_commit": "c4841007433e281c18ef9f2c3f064a1bda21064b",
+    "fingerprints_sha": "6501d869f25db23dbe23fa28f74e09667bb82521",
+    "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
+    "registered_carrier_count": 309,
+    "recovery_branch": "backup/lyvra-pre-direct-production-602af67-20261204",
+    "whole_rehydration_acceptance": "NOT_RETESTED",
+    "plugin_release_change": false,
+    "plugin_host_adoption": "NOT_RETESTED",
+    "pointer_last": true
   }
 }
