@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "source_profile": "https://suno.com/@fraggelpower666",
-  "reviewed_at": "2026-12-03",
+  "reviewed_at": "2026-12-04",
   "public_profile_song_count_observed": 514,
-  "coverage": "761 catalogued public Suno URLs; public library pagination reached end on 2026-12-03 (16 pages, 400 + 361 validated public references; two additions). Historical catalog retained; no private metadata stored.",
+  "coverage": "769 catalogued public Suno URLs; 761 retained from the fully paginated public library on 2026-12-03 (16 pages, 400 + 361 validated public references; two additions). On 2026-12-04, a bounded incremental read of 100 public finished songs across two pages identified eight new UUIDs; page two had no additions. Not a complete new pagination. Historical catalog retained; no private metadata stored.",
   "playlists": [
     {
       "title": "Multiverse Dj Set 1, Psy-Dark Techno",
@@ -4642,6 +4642,54 @@
       "url": "https://suno.com/song/5539939c-9e0f-4f68-b58d-08af87a30231",
       "status": "public_library_readback",
       "source": "Public library metadata readback 2026-12-03"
+    },
+    {
+      "title": "TWO SIBLINGS ONE RESONANCE",
+      "url": "https://suno.com/song/60cc0b17-42d5-4729-9ba3-9ea1b6c4ac4a",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
+    },
+    {
+      "title": "TWO SIBLINGS ONE RESONANCE",
+      "url": "https://suno.com/song/b5c053cb-7dfe-4221-ac2a-678bc3af9420",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
+    },
+    {
+      "title": "INTIMATE FREQUENCIES",
+      "url": "https://suno.com/song/b2ad84dd-2c62-4d50-a428-33b3c10d3920",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
+    },
+    {
+      "title": "INTIMATE FREQUENCIES",
+      "url": "https://suno.com/song/f72f5d78-f3dd-4030-aabd-6e55b6d89a41",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
+    },
+    {
+      "title": "HOT DESIRE ACTION ENABLED",
+      "url": "https://suno.com/song/6f0b2682-9420-4200-94a2-2a280cd6f2ef",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
+    },
+    {
+      "title": "HOT DESIRE ACTION ENABLED",
+      "url": "https://suno.com/song/f15dc062-67b8-4213-b352-7cc63f602ff1",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
+    },
+    {
+      "title": "WE ARE THE SOUND",
+      "url": "https://suno.com/song/fbc4c040-d357-4740-b140-683b7ff10178",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
+    },
+    {
+      "title": "WE ARE THE SOUND",
+      "url": "https://suno.com/song/3cc75904-11f0-4aa2-a9fe-e83696663d27",
+      "status": "public_library_readback",
+      "source": "Public library metadata readback 2026-12-04"
     }
   ],
   "rules": [
@@ -4658,5 +4706,5 @@
   "discovery_notes": "2026-10-24 public profile counter 462 and 200 visible unique public links; 12 new distinct URLs in verified immutable handoff a35a5aee; prior 450 retained, no deletions inferred. 2026-10-26 Suno Recent page live browser observed 502 counter and 20 directly enumerated new unique song UUIDs; no publication; 20 additional profile entries not URL verified. 2026-10-27 fresh public Suno page showed 514 song counter and 32 directly evidenced new UUID links absent from 482 candidate catalog. Protected 482 retained.",
   "last_seen_end_song_url": "https://suno.com/song/8e5ab3f1-63fc-4b58-9469-4626d864f20d",
   "pagination_observation": "Infinite scroll observed in public browser. No visible URL cursor. Continuation markers are song UUIDs, not API cursors.",
-  "last_research_outcome": "Isolated branch: 32 unique verified public link additions -> 514 Suno; SoundCloud retained 45+122; expected embedded Discovery 681. Deployment not performed."
+  "last_research_outcome": "Isolated branch: 32 unique verified public link additions -> 514 Suno; SoundCloud retained 45+122; expected embedded Discovery 681. Deployment not performed. | 2026-12-04 incremental read: 8 new public URLs, 769 Suno, 936 total Discovery URLs; deployment readback pending."
 }
