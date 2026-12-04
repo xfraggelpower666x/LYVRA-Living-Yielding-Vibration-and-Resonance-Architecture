@@ -157,6 +157,62 @@
       "status": "linked_from_current_weblyvra_or_mixcloud",
       "source": "Live WEBLyvra page and/or verified Mixcloud profile",
       "kind": "website/social"
+    },
+    {
+      "id": "main-radio",
+      "name": "666SOUNDsDESIGn — WebRadio",
+      "group": "web",
+      "url": "https://webradio.666soundsdesign-broadcaster.com/",
+      "status": "existing_main_link_preserved",
+      "source": "WEBLYVRA MAIN dynasty-data.js; historical public link, current provider availability not independently verified"
+    },
+    {
+      "id": "main-veluna",
+      "name": "VELUNA — Radio",
+      "group": "web",
+      "url": "https://webradio.666soundsdesign-broadcaster.com/veluna/",
+      "status": "existing_main_link_preserved",
+      "source": "WEBLYVRA MAIN dynasty-data.js; historical public link, current provider availability not independently verified"
+    },
+    {
+      "id": "main-twitchRadio",
+      "name": "666SOUNDsDESIGn — Twitch-Webseite",
+      "group": "web",
+      "url": "https://webradio.666soundsdesign-broadcaster.com/TWITCH",
+      "status": "existing_main_link_preserved",
+      "source": "WEBLYVRA MAIN dynasty-data.js; historical public link, current provider availability not independently verified"
+    },
+    {
+      "id": "main-spotifyArtist",
+      "name": "Spotify — FRAGGLEPOWER666 Musik",
+      "group": "music",
+      "url": "https://open.spotify.com/intl-de/artist/3zCE2VC90X2GI016N2vuBS",
+      "status": "existing_main_link_preserved",
+      "source": "WEBLYVRA MAIN dynasty-data.js; historical public link, current provider availability not independently verified"
+    },
+    {
+      "id": "main-apple",
+      "name": "Apple Music — FRAGGLEPOWER666",
+      "group": "music",
+      "url": "https://music.apple.com/de/artist/fraggelpower666/1896220408",
+      "status": "existing_main_link_preserved",
+      "source": "WEBLYVRA MAIN dynasty-data.js; historical public link, current provider availability not independently verified"
+    },
+    {
+      "id": "main-amazon",
+      "name": "Amazon Music — FRAGGLEPOWER666",
+      "group": "music",
+      "url": "https://amazon.de/music/player/artists/B0GZH1T7DW/fraggelpower666",
+      "status": "existing_main_link_preserved",
+      "source": "WEBLYVRA MAIN dynasty-data.js; historical public link, current provider availability not independently verified"
+    },
+    {
+      "id": "main-spotifyUser",
+      "name": "Spotify — Persönliches Profil",
+      "group": "social",
+      "url": "https://open.spotify.com/user/1132163452",
+      "status": "existing_main_link_preserved",
+      "source": "WEBLYVRA MAIN dynasty-data.js; historical public link, current provider availability not independently verified"
     }
   ],
   "pending": [

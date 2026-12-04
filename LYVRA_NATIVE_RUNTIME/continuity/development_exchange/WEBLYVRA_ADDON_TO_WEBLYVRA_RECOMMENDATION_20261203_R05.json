@@ -1,0 +1,43 @@
+{
+  "schema": "LYVRA_EXISTING_DEVELOPMENT_EXCHANGE_RECOMMENDATION_V1",
+  "recommendation_id": "WEBLYVRA_ADDON_TO_WEBLYVRA_20261203_R05",
+  "origin": "WEBLYVRA_ADDON",
+  "target": "WEBLYVRA_MAIN",
+  "status": "PROPOSED_UNCONSUMED",
+  "permissions": "INFORMATION_ONLY",
+  "source_head": "c4099281e23ebc11a4112200608426dc3eb6f535",
+  "source_paths": [
+    {
+      "path": "WEBLyvra/artist-discovery/index.html",
+      "blob": "da165a8813ee1267ccd65eb85ff0a900e7fbd5b8"
+    },
+    {
+      "path": "WEBLyvra/artist-discovery/data/suno-releases.json",
+      "blob": "97399caddfec651f5410fde346ca6dcc828d5e53"
+    },
+    {
+      "path": "WEBLyvra/artist-discovery/data/platforms.json",
+      "blob": "785460167eab5def9ac5589c5a84e7fb5458be38"
+    }
+  ],
+  "evidence": {
+    "exact_readback": true,
+    "legacy_destinations": 17,
+    "suno": 759,
+    "soundcloud": 167,
+    "total": 926,
+    "ci": "PENDING",
+    "host": "PENDING",
+    "pagination": "BOUNDED"
+  },
+  "causal_reason": "Standalone ADDON now preserves all 17 exact legacy destinations; duplicate MAIN gallery can be removed under explicit creator authorization.",
+  "recommendation": "One existing navigation link to standalone ADDON; preserve contact and radio.",
+  "limitations": [
+    "Candidate only",
+    "Independent browser and CI acceptance pending"
+  ],
+  "related_prior_notices": [
+    "WEBLYVRA_ADDON_TO_WEBLYVRA_20261027_R04"
+  ],
+  "no_automatic_adoption": true
+}

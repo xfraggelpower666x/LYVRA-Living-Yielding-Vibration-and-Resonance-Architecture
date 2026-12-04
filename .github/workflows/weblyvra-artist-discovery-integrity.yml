@@ -2,7 +2,7 @@ name: WEBLyvra Artist Discovery — source integrity
 
 on:
   push:
-    branches: [lyvra]
+    branches: [lyvra, lyvra-candidate-addon-main-dec03-20261203-r01]
     paths:
       - 'WEBLyvra/artist-discovery/**'
       - '.github/workflows/weblyvra-artist-discovery-integrity.yml'
