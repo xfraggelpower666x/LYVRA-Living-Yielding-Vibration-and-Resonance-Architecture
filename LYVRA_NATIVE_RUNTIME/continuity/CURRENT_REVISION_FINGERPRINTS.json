@@ -2632,5 +2632,21 @@
     "independent_host": "OPEN",
     "fresh_full_registry_verification": "NOT_PERFORMED",
     "registered_carrier_count": 309
+  },
+  "weblyvra_incremental_suno_20261204": {
+    "scope": "SCOPED_CHANGED_PATH_BINDING",
+    "body_commit": "cfc5456592f0e3e1981fa2ad88406d271107e0ca",
+    "bindings": {
+      "WEBLyvra/artist-discovery/data/suno-releases.json": "9d4d534820c3af4973059a653f744ff816315546",
+      "WEBLyvra/artist-discovery/index.html": "01638bfd3f56dc7c5061d6b2eff8fbda1b9b84de"
+    },
+    "suno": 769,
+    "discovery": 936,
+    "added": 8,
+    "source": "LyvKai MCP bounded public library metadata readback; 100 songs across two pages; second page zero additions",
+    "historical_snapshot_preserved": 5839,
+    "independent_host": "NOT_RETESTED",
+    "fresh_full_registry_verification": "NOT_PERFORMED",
+    "registered_carrier_count": 309
   }
 }
