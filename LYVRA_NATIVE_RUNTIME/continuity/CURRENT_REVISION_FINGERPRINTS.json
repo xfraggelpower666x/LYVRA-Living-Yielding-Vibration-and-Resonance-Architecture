@@ -63,7 +63,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/PET_FACET_ADAPTIVE_LEARNING_DASHBOARD.md": "781f65dc3089e2fb66309cb0a4977cd47df96c93",
     "LYVRA_NATIVE_RUNTIME/continuity/LYVRA_PET_AUTO_REPO_HANDOFF_CURRENT.json": "9db1d88fe4bc1a1626d9115ccbdc8a7199227830",
     "WEBLyvra/PET_INTEGRATION_HANDOFF.md": "54f00f8928c486ce2c22f6ab9746a0ff81bf3b34",
-    "WEBLyvra/live/dist/index.html": "76d92daa4381e196a88ce1b21357a30561c786bd",
+    "WEBLyvra/live/dist/index.html": "9e6fa0646aadd0c8dec7cb33fd46cc797822e580",
     "WEBLyvra/live/dist/pet-presence.css": "4775196c7d791c16623d01afe137eed8b05090d4",
     "WEBLyvra/live/dist/pet-presence.js": "725e189d72166fdd4f0ee60bb376e3417e0506e4",
     "WEBLyvra/live/tests/preservation-baseline.json": "d0187375833170632ce1128c014ae0c5b2b33a30",
@@ -78,7 +78,7 @@
     "LYVRA_NATIVE_RUNTIME/development/LYVRA_TWO_PLUGIN_SYNC_CONTRACT.md": "9545364a724533a805821faab8f023d320a38a69",
     "LYVRA_NATIVE_RUNTIME/continuity/PFS_PRIVATE_PLUGIN_BACKUP_TARGET_2026-10-05.json": "2962c1dbb102d26db3420a9a9818a81ac852909b",
     "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md": "590a516c99f75f36e3fda3c198d3e20ab6897649",
-    "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "4c3249dffe37c5c9b833ab498b3d4a1295a59902",
+    "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "925974e3571b8b53751f59644b1716cc5a12576c",
     "lyvra-plugin/account/releases/v0.13.12/PROVENANCE.json": "0850b64b5809c705196af11c0ffdcb6f1cc7258d",
     "lyvra-plugin/account/releases/v0.13.12/RESTORE.md": "d90999c60fddeb36977fb5a26bba88b55befee4d",
     "lyvra-plugin/native-runtime/releases/v0.1.13/PROVENANCE.json": "1c16b0bd32c31484e15fe23fc303dd0dd3e96c34",
@@ -2618,5 +2618,19 @@
     "visual_roles": "OPEN",
     "fresh_full_registry_verification": "NOT_PERFORMED",
     "host": "PENDING"
+  },
+  "direct_productive_development_20261204": {
+    "scope": "SCOPED_CHANGED_PATH_BINDING",
+    "body_commit": "83bd50a6749b2365d4eec38d9af9e5ebe29ef13c",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "925974e3571b8b53751f59644b1716cc5a12576c",
+      "WEBLyvra/live/dist/index.html": "9e6fa0646aadd0c8dec7cb33fd46cc797822e580",
+      "WEBLyvra/artist-discovery/README.md": "eb63e6a6dd506b029e2e4ff2cfb4a0b60d7074f5",
+      "WEBLyvra/deployment/CREATOR_HOST_ACCEPTANCE_RECEIPT_2026-12-04.json": "b5791f8e95189770d441f89face7a51c5301c47b"
+    },
+    "creator_acceptance": "12/12 CREATOR_ATTESTED_PASS",
+    "independent_host": "OPEN",
+    "fresh_full_registry_verification": "NOT_PERFORMED",
+    "registered_carrier_count": 309
   }
 }
