@@ -1,0 +1,98 @@
+{
+  "schema": "WEBLYVRA_CREATOR_HOST_ACCEPTANCE_RECEIPT_V1",
+  "status": "CREATOR_ATTESTED_PASS_INDEPENDENT_HOST_PENDING",
+  "attested_at": "2026-12-04T06:17:17Z",
+  "creator_statement": "Ich bestätige die zwölf manuell geprüften ADDON/MAIN Host-Prüfpunkte am Preview 00a9aabd.",
+  "evidence_class": "CREATOR_ATTESTED_HOST_ACCEPTANCE",
+  "tested_integration_commit": "80990bbb6c1244a4c02d430fb6b65889cb85ddb7",
+  "production_base_head": "602af670613b66e0a6164793fc5fcf71532c02f7",
+  "preview": {
+    "deployment_id": "00a9aabd-11b4-42df-a799-926b2028c403",
+    "addon": "https://00a9aabd.weblyvra-live.pages.dev/artist-discovery/",
+    "main": "https://00a9aabd.weblyvra-live.pages.dev/",
+    "binding_provenance": "Prior chat deployment evidence; not freshly independently retested in receipt transaction."
+  },
+  "creator_checks": {
+    "addon": [
+      {
+        "check": "Seitenaufbau vollständig",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "Historische Musikstatistik korrekt",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "761 Suno- und 928 Discovery-URLs",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "Suche und Filter funktionieren",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "DE/EN-Sprachwechsel funktioniert",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "Navigation funktioniert",
+        "result": "CREATOR_PASS"
+      }
+    ],
+    "main": [
+      {
+        "check": "Startseite vollständig",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "Character-Identität erhalten",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "Artist Discovery verlinkt",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "Radio und Player funktionieren",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "DE/EN-Sprachwechsel funktioniert",
+        "result": "CREATOR_PASS"
+      },
+      {
+        "check": "Mobile Darstellung funktioniert",
+        "result": "CREATOR_PASS"
+      }
+    ]
+  },
+  "creator_total": {
+    "passed": 12,
+    "total": 12
+  },
+  "independent_host": {
+    "addon": "OPEN",
+    "main": "OPEN",
+    "iphone_voiceover": "NOT_VERIFIED",
+    "reason": "No verified zero-cost independently controllable browser in prior session."
+  },
+  "historical_evidence": {
+    "blob_parity": "27/27 preserved from prior chat; not rerun",
+    "source_ci_and_aggregate": "WEBLyvra/deployment/HISTORICAL_DISCOVERY_EVIDENCE_RECEIPT_2026-12-03.json",
+    "main_integration": "WEBLyvra/deployment/ADDON_STANDALONE_MAIN_INTEGRATION_RECEIPT_2026-12-03.json"
+  },
+  "promotion": {
+    "status": "HOLD",
+    "lifecycle": "ACCEPTED_PENDING_PROMOTION",
+    "contract": "WEBLyvra/artist-discovery/README.md",
+    "contract_blob": "7a1b8f5d0c886b7df6f0416ae3ca8d01bdd5c4e9",
+    "reason": "Independent fresh-host acceptance required for MAIN changes; creator attestation does not replace it.",
+    "current_pointer_changed": false
+  },
+  "recovery_branch": "backup/weblyvra-pre-creator-acceptance-80990bb-20261204",
+  "resource_policy": {
+    "additional_cost": 0,
+    "generation_credits": 0,
+    "media_downloads": 0
+  }
+}
