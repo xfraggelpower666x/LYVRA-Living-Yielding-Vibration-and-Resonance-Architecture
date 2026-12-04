@@ -51,3 +51,20 @@ VARIETY_CURRENT_OFFICIAL_FUNCTION = STYLE_PROMPT_VARIATION_WITH_ZERO_FOR_STYLE_T
 MAX_MODE_CURRENT_OFFICIAL_FUNCTION = LONGER_COMPLEX_SOURCE_ADHERENCE_STYLE_VOCAL_CONSISTENCY_WITH_HIGHER_CREDIT_COST
 v6_PER_GENERATION_MAX = 8_MINUTES_OFFICIAL
 COMMUNITY_V6_PROMPT_MIGRATION = CONFLICTING_SIGNAL_REQUIRES_OWN_RENDER_VALIDATION
+
+
+## Adaptive research connector priority — 2026-12-04
+
+CREATOR_AUTHORIZED = TRUE
+FIRECRAWL_BEFORE_TINYFISH = TRUE
+NATIVE_PLATFORM_MCP_PREFERRED_FOR_AUTHORIZED_PLATFORM_DATA = TRUE
+WEB_SEARCH_PREFERRED_FOR_SOURCE_DISCOVERY = TRUE
+EDGE_FOR_INTERACTIVE_OR_AUTHENTICATED_READS_WHEN_AVAILABLE = TRUE
+TINYFISH_TARGETED_LAST_RESORT = TRUE
+NO_RIGID_CONNECTOR_CHAIN = TRUE
+NO_NEW_ROUTER = TRUE
+COST_CONTROL_AND_EXPLICIT_AUTHORIZATION_PRESERVED = TRUE
+
+Choose the least costly authorized connector that can actually satisfy the current evidence requirement. For web research use ordinary web search for discovery and Firecrawl before TinyFish for direct page extraction and structured public data. Use an available authorized Edge session for interactive reads where appropriate; a failed browser connection is not evidence that content is absent. Native MCP remains preferred for authorized platform-native data. Do not equate search snippets with direct page readback. Do not bypass access restrictions, download media, expose private content or automatically spend additional credits or money. Report actual connector consumption when available; unknown cost is not zero. Preserve source authority independently of connector selection.
+
+Observed SoundCloud case (2026-12-04): TinyFish static pages exposed five tracks per album; interactive run 3868e3e4-454c-4c79-bcc1-2cf793a2b633 returned 41/41 and 15/42 album track links. Edge connector was unavailable in the originating browser context. Firecrawl direct page readback (scrape 01a24053-d4ed-7559-adc6-c46fd57cc6bc, one Firecrawl credit reported) exposed all 42 v2.0 album-context track links, closing the 27 missing positions. Combined album coverage 83/83; unique catalog delta still requires URL deduplication against current catalog. This is task-specific comparative evidence, not a universal performance claim. Preserve provider-specific source classification and album membership. No catalog publication or plugin adoption is implied by this research rule.
