@@ -68,3 +68,12 @@ COST_CONTROL_AND_EXPLICIT_AUTHORIZATION_PRESERVED = TRUE
 Choose the least costly authorized connector that can actually satisfy the current evidence requirement. For web research use ordinary web search for discovery and Firecrawl before TinyFish for direct page extraction and structured public data. Use an available authorized Edge session for interactive reads where appropriate; a failed browser connection is not evidence that content is absent. Native MCP remains preferred for authorized platform-native data. Do not equate search snippets with direct page readback. Do not bypass access restrictions, download media, expose private content or automatically spend additional credits or money. Report actual connector consumption when available; unknown cost is not zero. Preserve source authority independently of connector selection.
 
 Observed SoundCloud case (2026-12-04): TinyFish static pages exposed five tracks per album; interactive run 3868e3e4-454c-4c79-bcc1-2cf793a2b633 returned 41/41 and 15/42 album track links. Edge connector was unavailable in the originating browser context. Firecrawl direct page readback (scrape 01a24053-d4ed-7559-adc6-c46fd57cc6bc, one Firecrawl credit reported) exposed all 42 v2.0 album-context track links, closing the 27 missing positions. Combined album coverage 83/83; unique catalog delta still requires URL deduplication against current catalog. This is task-specific comparative evidence, not a universal performance claim. Preserve provider-specific source classification and album membership. No catalog publication or plugin adoption is implied by this research rule.
+
+## Zero-euro research clarification — 2026-12-04
+
+CREATOR_AUTHORIZED_FREE_INCLUDED_RESEARCH_CREDITS = TRUE
+ADDITIONAL_FINANCIAL_SPEND = 0 EUR
+NO_PAID_TOP_UP_OR_UPGRADE = TRUE
+SUNO_PRODUCTION_CREDITS_FOR_RESEARCH = FORBIDDEN
+
+Creator clarification: zero euros means no additional financial expense, not a blanket prohibition on already available free included research credits. Firecrawl before TinyFish remains preferred where suitable. Verify free quota and no incremental charge before consuming credits; if uncertain, use a verified free alternative or stop with an explicit cost uncertainty. Report actual consumption. This supersedes only the blanket additional-credit restriction for verified free included research credits; no automatic paid usage or Suno production credit usage is authorized.
