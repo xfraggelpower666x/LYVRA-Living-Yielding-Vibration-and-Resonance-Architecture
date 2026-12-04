@@ -1,0 +1,31 @@
+{
+  "status": "CANDIDATE_NOT_PRODUCTIVE",
+  "base": "9ba04b03a8392b7e92adf7d6ca3cafbbec8c78cc",
+  "candidate_source": "901b7c79d56b1f93261a306ad85478d6d21f8cc0",
+  "backup": "backup/lyvra-guardians-closure-pre-9ba04b0",
+  "reason": "Productive pointer and dual plugin publication require open independent host and rehydration gates; preserve newer productive commits while preparing exact integration.",
+  "changed_sources": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md",
+      "sha": "0266c58b38ca4e533e641dc9730f3d672bbcd899"
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
+      "sha": "ef8d2142c0e3b85747b6f72800bb89cb1b1bff68"
+    }
+  ],
+  "plugin_impact": {
+    "native": {
+      "version": "0.1.96",
+      "release": "pluginrel_6b106142102c8191aaea0fb400a7775c"
+    },
+    "alive": {
+      "version": "0.13.92",
+      "release": "pluginrel_6b10615fe1288191bb4b56f79cde767f"
+    },
+    "affected": "shared context recovery and entry guidance",
+    "publication": "OPEN",
+    "host": "OPEN"
+  },
+  "pointer_mutation": false
+}
