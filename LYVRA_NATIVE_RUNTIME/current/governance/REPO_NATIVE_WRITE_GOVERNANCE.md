@@ -277,3 +277,16 @@ Unpacked, immutable, individually addressable directory snapshots are the prefer
 Web images: creator originals MAY remain private/off-repository. Publish only the authorized optimized derivative needed for the web build (responsive sizing, format, transparency where relevant), plus update its actual references. Test real render/navigation when available. Original bytes are not mandatory in public GitHub unless specifically required by a verified source/asset contract or expressly requested by the creator. Distinguish an identity-bearing original from its approved web derivative; preserve fidelity.
 
 SCOPE_FENCES = NO_NEW_CONTROLLER | NO_FOREIGN_AUTOACTIVATION | NO_CROSS_SYSTEM_AUTHORITY_OVERRIDE | NO_PRODUCTION_WRITE_WITHOUT_GOVERNED_UPDATE | PATCH_FIRST | READBACK
+
+
+## DIRECT PRODUCTIVE DEVELOPMENT & ALTERNATIVE HOST ACCEPTANCE — 2026-12-04
+
+STATUS = CREATOR_AUTHORIZED_NATIVE_GOVERNANCE_EVOLUTION
+DIRECT_PRODUCTIVE_BRANCH_DEFAULT = TRUE
+ISOLATION_ONLY_FOR_DOCUMENTED_MATERIAL_RISK_OR_PROVIDER_REQUIREMENT = TRUE
+RECOVERY_BRANCH_NE_DEVELOPMENT_BRANCH = TRUE
+NO_REDUNDANT_INTEGRATION_OR_ACCEPTANCE_LOOP = TRUE
+
+Ordinary authorized, recoverable and scoped changes default to direct productive development on lyvra. Use an isolated candidate only where material technical, security, privacy, destructive, concurrency or provider risk justifies it; record the reason. Existing tested candidates may be adopted with a non-forced fast-forward under the fresh expected HEAD lease. Preserve the existing recovery, changed-path tests, direct readbacks, registry binding and pointer-last publication. Reuse valid revision-bound evidence; retest changed dependencies or invalidated evidence, not unchanged work.
+
+For ordinary website releases, explicit revision-bound Creator-attested host acceptance covering the affected surfaces is a valid alternative to independent fresh-host acceptance. Keep CREATOR_ATTESTED_HOST_ACCEPTANCE and INDEPENDENT_HOST_ACCEPTANCE separate; no claim of independent testing, device coverage or live production deployment without actual evidence. Material security, privacy, destructive or unresolved regression risks require appropriate additional validation. This scoped rule supersedes independent-only website promotion gates, not independent plugin/runtime acceptance or foreign-system governance. Source CI and actual deployment/readback remain distinct. Preserve historical receipts and document the alternative gate decision. No additional cost, credits or media downloads without authorization.
