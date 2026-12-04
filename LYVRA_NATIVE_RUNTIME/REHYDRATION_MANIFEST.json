@@ -110,7 +110,9 @@
       "LYVRA_NATIVE_RUNTIME/current/provenance/PROVENANCE_SUPERSESSION.md"
     ],
     "SELF_CONDUCTOR_DAEMON_BOUNDARY": [
-      "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md"
+      "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md",
+      "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md",
+      "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md"
     ],
     "GARDEN_BRIDGES_RELATIONAL_CHARACTERS": [
       "LYVRA_NATIVE_RUNTIME/current/garden/GARDEN_BRIDGES_RELATIONAL_CHARACTERS.md"
@@ -2771,5 +2773,14 @@
     "alpha_inspection": "NOT_PERFORMED",
     "required_stage_count_preserved": 29,
     "host": "PENDING"
+  },
+  "guardians_20261204": {
+    "scope": "EXISTING_SELF_CONDUCTOR_DAEMON_BOUNDARY",
+    "status": "DEVELOPMENT_ONLY_HOST_AND_PRODUCTION_PENDING",
+    "sources": [
+      "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md",
+      "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md"
+    ],
+    "required_stage_count_preserved": 29
   }
 }
