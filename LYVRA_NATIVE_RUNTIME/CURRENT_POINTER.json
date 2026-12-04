@@ -8634,5 +8634,42 @@
       "media_downloads": 0
     },
     "pointer_last": true
+  },
+  "weblyvra_soundcloud_research_closure_20261204": {
+    "status": "SCOPED_SOURCE_PARITY_AND_READBACK_VERIFIED",
+    "source_base_head": "ca1f59a48ba81713f512af1adfa335cdd9d32193",
+    "body_commit": "080c1b81cbc03282dae6778251b59559a3db2abb",
+    "recovery_branch": "backup/lyvra-pre-discovery-closure-ca1f59a-20261204",
+    "research_previous_blob": "e301da9da18e932a7fde687ce0f331613be2574c",
+    "research_current_blob": "80749cf6d48ac5211de121bb3364012f80906800",
+    "research_path": "LYVRA_NATIVE_RUNTIME/facets/analytics/current/RESEARCH_REGISTER.md",
+    "firecrawl_before_tinyfish": true,
+    "discovery_bindings": {
+      "WEBLyvra/artist-discovery/data/soundcloud-albums.json": "7f269531550bb576befff96fe4aa1781abd1b99a",
+      "WEBLyvra/artist-discovery/data/soundcloud-tracks.json": "dc160ad472f4052ff690f6065bff75b2d5e8e748",
+      "WEBLyvra/artist-discovery/index.html": "07100c95fa4e2db8a3da67e5362ec89cf73c9118",
+      "WEBLyvra/artist-discovery/test-addon-integrity.mjs": "89d3f06581f661a8946919b1163710a1ac14acbb"
+    },
+    "suno_public_urls": 769,
+    "soundcloud_track_urls": 205,
+    "soundcloud_set_urls": 49,
+    "discovery_urls": 1023,
+    "added_track_urls": 83,
+    "added_albums": 2,
+    "added_playlists": 2,
+    "album_coverage": "83/83",
+    "catalog_listing_completeness": "PARTIAL",
+    "historical_observed_suno_productions": 5839,
+    "main_changed": false,
+    "full_ci": "NOT_RETESTED",
+    "production_deployment": "READBACK_PENDING",
+    "plugin_release_change": false,
+    "other_carriers_not_rehashed": true,
+    "registered_carrier_count": 309,
+    "pointer_last": true,
+    "registry_commit": "c0e701dfa03138399b27793c01542e28054e39d0",
+    "fingerprints_sha": "50dfa41ad1ea82396893703f68901427f78f6b6a",
+    "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
+    "whole_rehydration_acceptance": "NOT_RETESTED"
   }
 }
