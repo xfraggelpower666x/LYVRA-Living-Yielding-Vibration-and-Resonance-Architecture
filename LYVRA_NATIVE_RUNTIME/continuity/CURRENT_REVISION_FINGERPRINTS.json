@@ -18,7 +18,7 @@
     "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/scripts/render_whole_lyvra.py": "dce5036c923814ed556a97a1a4a03aa74a34498c",
     "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/view.example.json": "3e002118fab7ee90bd64d2685c4d7b2b598c2b79",
     "LYVRA_NATIVE_RUNTIME/current/skills/NATIVE_SKILL_RUNTIME.md": "d7c7ae49fea4629c3b4b0b21f9c5def0008f3bfd",
-    "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061",
+    "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md": "0266c58b38ca4e533e641dc9730f3d672bbcd899",
     "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json": "2b813d2c44acabf41da3b64dbea0cce16254aae8",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_VISUAL_CONTINUITY_LEARNING_20261024.md": "e847e7e3aadf5b8ec7262349d47c37adece1646d",
     "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9",
@@ -150,7 +150,7 @@
     "lyvra-plugin/native-runtime/releases/v0.1.33/PROVENANCE.json": "3af105c03c0fedf5c013b9dfb7541d6f5cdd1293",
     "lyvra-plugin/account/releases/v0.13.33/PROVENANCE.json": "582271c5c9babd933d026386db2e168ec5590f20",
     "LYVRA_NATIVE_RUNTIME/current/governance/TRACK_DESIGN_MASTER_BASE_AND_FACET_ADAPTATION.md": "eb8af5f198e28ffdcb802ef4e50afdc015925ae0",
-    "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md": "6d1f36218587562d09c490f47c05492619bb8652",
+    "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md": "b92f4b5c995a962dfd0be314fedc04b0ec1c61dc",
     "lyvra-plugin/native-runtime/releases/v0.1.34/PROVENANCE.json": "98bb9b3393119dc92ed57ed6de9e8842fec75d4a",
     "lyvra-plugin/account/releases/v0.13.34/PROVENANCE.json": "35513137694eab77da863779464eb5f6dbec5def",
     "lyvra-plugin/native-runtime/releases/v0.1.35/PROVENANCE.json": "049f0b98de25f9182cc19f7ebd98b7bd0b120905",
@@ -2709,5 +2709,16 @@
       "media_downloads": 0
     },
     "pointer_last": true
+  },
+  "guardians_scoped_binding_20261204": {
+    "status": "DEVELOPMENT_ONLY_SCOPED_SOURCE_BINDING_HOST_AND_PRODUCTION_PENDING",
+    "body_commit": "17f72114f10c8dfc20dcc79e1b94c050427f21f8",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/governance/LYVRA_VORNE_FUCK_HORST_CONTEXT_RECOVERY_20261016.md": "0266c58b38ca4e533e641dc9730f3d672bbcd899",
+      "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md": "b92f4b5c995a962dfd0be314fedc04b0ec1c61dc"
+    },
+    "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
+    "registered_carrier_count": 309,
+    "other_carriers_not_rehashed": true
   }
 }
