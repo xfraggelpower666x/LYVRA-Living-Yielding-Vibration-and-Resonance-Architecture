@@ -8703,5 +8703,37 @@
     "fingerprints_sha": "50ec68a951e2ea2d96976b24cf6ed8b53f53994a",
     "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
     "whole_rehydration_acceptance": "NOT_RETESTED"
+  },
+  "weblyvra_incremental_suno_evening_20261204": {
+    "status": "SCOPED_SOURCE_PARITY_AND_READBACK_VERIFIED",
+    "source_base_head": "9ba04b03a8392b7e92adf7d6ca3cafbbec8c78cc",
+    "body_commit": "8638b3bc134a29c975d22d9880d5ec988d1917ff",
+    "recovery_branch": "backup/lyvra-pre-suno-evening-9ba04b0-20261204",
+    "bindings": {
+      "WEBLyvra/artist-discovery/data/suno-releases.json": "b911d790317abb060e196cb31cd9b4bd09eab821",
+      "WEBLyvra/artist-discovery/index.html": "72b344ca6343a48dee063b8efb7a11cbce5213cf"
+    },
+    "suno_public_urls": 779,
+    "soundcloud_urls": 254,
+    "discovery_urls": 1033,
+    "added_public_urls": 2,
+    "source_scan": "REUSED_SAME_CHAT_VERIFIED_50_PUBLIC_FINISHED_SONGS_48_ALREADY_CATALOGUED",
+    "historical_observed_productions": 5839,
+    "historical_snapshot_date": "2026-12-03",
+    "main_changed": false,
+    "full_ci": "NOT_RETESTED",
+    "production_deployment": "READBACK_PENDING",
+    "registered_carrier_count": 309,
+    "other_carriers_not_rehashed": true,
+    "resource_policy": {
+      "additional_cost": 0,
+      "credits": 0,
+      "media_downloads": 0
+    },
+    "pointer_last": true,
+    "registry_commit": "d391f670bf3832351fc7efc82b36e2bc164efa25",
+    "fingerprints_sha": "8464b9516d6c5442e5e88b33a113afb4191c0d75",
+    "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
+    "whole_rehydration_acceptance": "NOT_RETESTED"
   }
 }
