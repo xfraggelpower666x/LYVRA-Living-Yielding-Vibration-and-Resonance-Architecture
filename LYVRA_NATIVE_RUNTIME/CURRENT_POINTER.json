@@ -8735,5 +8735,53 @@
     "fingerprints_sha": "8464b9516d6c5442e5e88b33a113afb4191c0d75",
     "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
     "whole_rehydration_acceptance": "NOT_RETESTED"
+  },
+  "weblyvra_live_deployment_repair_20261204": {
+    "status": "PRODUCTION_DEPLOYMENT_VERIFIED_CREATOR_LIVE_COUNT_CONFIRMED",
+    "source_base_head": "c31ba41ac4da686073c70a1d84155a327f7e2e4f",
+    "repair_commit": "9f75fb30a4793ba475e98a5e821449f5f2ff1c84",
+    "research_clarification_commit": "593277d20431cb2461b89affdb11f5b12212837d",
+    "recovery_branches": [
+      "backup/lyvra-pre-live-stage-repair-c31ba41",
+      "backup/lyvra-pre-live-closure-9f75fb3"
+    ],
+    "bindings": {
+      "WEBLyvra/live/tests/stage-artist-discovery.cjs": "c71ed2d47fe91e092c758771271909b4c3b0409b",
+      "LYVRA_NATIVE_RUNTIME/facets/analytics/current/RESEARCH_REGISTER.md": "85c2b85b8eb3cdde3dd885017c7394a52a7888f2"
+    },
+    "cloudflare_project": "weblyvra-live",
+    "production_deployment_id": "5ffbf15d-ffe6-4bf5-a2b8-903aa6bc7d86",
+    "deployment_source_commit": "9f75fb30a4793ba475e98a5e821449f5f2ff1c84",
+    "deployment_completed_utc": "2026-12-04T23:09:07.439390Z",
+    "deployment_status": "SUCCESS_CANONICAL_DOMAIN_ALIAS_VERIFIED",
+    "failure_deployment_id": "94eb38d8-1bda-4a16-87da-04116777081f",
+    "failure_cause": "stage-artist-discovery.cjs:17 strict obsolete SoundCloud set count 49 !== 45",
+    "repair": "minimum preserved historical baselines plus exact current inventory parity and bilingual counts",
+    "build_evidence": {
+      "discovery": "PASS_1033_UNIQUE_URLS",
+      "static": "PASS_6_HTML_92_LOCAL_FILES",
+      "runtime": "PASS_HEADLESS_DOM",
+      "explorers": "PASS",
+      "asset_staging": "PASS_22_WEBP_4_INVENTORIES"
+    },
+    "creator_live_count": 1033,
+    "creator_confirmation": "2026-12-04 user confirmed 1033 after successful production deployment",
+    "independent_public_html_after_repair": "NOT_PERFORMED",
+    "suno_public_urls": 779,
+    "soundcloud_track_urls": 205,
+    "soundcloud_set_urls": 49,
+    "discovery_urls": 1033,
+    "main_content_changed": false,
+    "cloudflare_config_changed": false,
+    "free_included_research_credits_allowed": true,
+    "additional_financial_spend_eur": 0,
+    "suno_production_credits": 0,
+    "registered_carrier_count": 309,
+    "other_carriers_not_rehashed": true,
+    "whole_rehydration_acceptance": "NOT_RETESTED",
+    "pointer_last": true,
+    "registry_commit": "f95b15447feeb2b1fc64d73056254fd808626d8f",
+    "fingerprints_sha": "c143491183ff71e3b5683655e86c62bcc55fb340",
+    "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b"
   }
 }
