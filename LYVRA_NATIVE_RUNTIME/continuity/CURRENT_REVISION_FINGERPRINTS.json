@@ -40,7 +40,7 @@
     "LYVRA_NATIVE_RUNTIME/continuity/TRACK_DESIGN_SUNO_STUDIO2_REPO_HANDOFF_CURRENT.json": "a42dd4ad2cdd1db695ce5017c18b63cac480ce3f",
     "LYVRA_NATIVE_RUNTIME/continuity/VERSION_FRESHNESS_GUARD.md": "115af69473f8738218a5c1041c5ff284905eccaf",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/current/V6_STUDIO2_CALIBRATION_2026-10-01.md": "0743afce6c6cc307e2a6c47ee42c4c807aeb8ab6",
-    "LYVRA_NATIVE_RUNTIME/facets/analytics/current/RESEARCH_REGISTER.md": "e301da9da18e932a7fde687ce0f331613be2574c",
+    "LYVRA_NATIVE_RUNTIME/facets/analytics/current/RESEARCH_REGISTER.md": "80749cf6d48ac5211de121bb3364012f80906800",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/current/OPEN_WORK.json": "dee6392ac4e1b9be8d3510823f096bf9bf47f16c",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/current/EXPERIMENT_REGISTER.json": "91758b373d055a7c143537c856183ef8c3610702",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/current/MODEL_COVERAGE_REGISTER.json": "ac2ea0a796d131c16b7f2e0bcba86acc07182010",
@@ -2648,5 +2648,38 @@
     "independent_host": "NOT_RETESTED",
     "fresh_full_registry_verification": "NOT_PERFORMED",
     "registered_carrier_count": 309
+  },
+  "weblyvra_soundcloud_research_closure_20261204": {
+    "status": "SCOPED_SOURCE_PARITY_AND_READBACK_VERIFIED",
+    "source_base_head": "ca1f59a48ba81713f512af1adfa335cdd9d32193",
+    "body_commit": "080c1b81cbc03282dae6778251b59559a3db2abb",
+    "recovery_branch": "backup/lyvra-pre-discovery-closure-ca1f59a-20261204",
+    "research_previous_blob": "e301da9da18e932a7fde687ce0f331613be2574c",
+    "research_current_blob": "80749cf6d48ac5211de121bb3364012f80906800",
+    "research_path": "LYVRA_NATIVE_RUNTIME/facets/analytics/current/RESEARCH_REGISTER.md",
+    "firecrawl_before_tinyfish": true,
+    "discovery_bindings": {
+      "WEBLyvra/artist-discovery/data/soundcloud-albums.json": "7f269531550bb576befff96fe4aa1781abd1b99a",
+      "WEBLyvra/artist-discovery/data/soundcloud-tracks.json": "dc160ad472f4052ff690f6065bff75b2d5e8e748",
+      "WEBLyvra/artist-discovery/index.html": "07100c95fa4e2db8a3da67e5362ec89cf73c9118",
+      "WEBLyvra/artist-discovery/test-addon-integrity.mjs": "89d3f06581f661a8946919b1163710a1ac14acbb"
+    },
+    "suno_public_urls": 769,
+    "soundcloud_track_urls": 205,
+    "soundcloud_set_urls": 49,
+    "discovery_urls": 1023,
+    "added_track_urls": 83,
+    "added_albums": 2,
+    "added_playlists": 2,
+    "album_coverage": "83/83",
+    "catalog_listing_completeness": "PARTIAL",
+    "historical_observed_suno_productions": 5839,
+    "main_changed": false,
+    "full_ci": "NOT_RETESTED",
+    "production_deployment": "READBACK_PENDING",
+    "plugin_release_change": false,
+    "other_carriers_not_rehashed": true,
+    "registered_carrier_count": 309,
+    "pointer_last": true
   }
 }
