@@ -3,7 +3,7 @@
   "source_profile": "https://suno.com/@fraggelpower666",
   "reviewed_at": "2026-12-04",
   "public_profile_song_count_observed": 514,
-  "coverage": "769 catalogued public Suno URLs; 761 retained from the fully paginated public library on 2026-12-03 (16 pages, 400 + 361 validated public references; two additions). On 2026-12-04, a bounded incremental read of 100 public finished songs across two pages identified eight new UUIDs; page two had no additions. Not a complete new pagination. Historical catalog retained; no private metadata stored. 2026-12-04 midday incremental read of the newest 50 public finished songs: 8 additional unique public URLs and 42 already catalogued; 777 cumulative. Historical coverage statement retained.",
+  "coverage": "769 catalogued public Suno URLs; 761 retained from the fully paginated public library on 2026-12-03 (16 pages, 400 + 361 validated public references; two additions). On 2026-12-04, a bounded incremental read of 100 public finished songs across two pages identified eight new UUIDs; page two had no additions. Not a complete new pagination. Historical catalog retained; no private metadata stored. 2026-12-04 midday incremental read of the newest 50 public finished songs: 8 additional unique public URLs and 42 already catalogued; 777 cumulative. Historical coverage statement retained. 2026-12-04 evening bounded read of 50 public finished songs: 2 new unique URLs, 48 previously catalogued; 779 cumulative. No full new pagination.",
   "playlists": [
     {
       "title": "Multiverse Dj Set 1, Psy-Dark Techno",
@@ -4738,6 +4738,18 @@
       "url": "https://suno.com/song/b1eb1c2f-e384-4c4f-9def-4203b44fd230",
       "status": "public_library_readback",
       "source": "LyvKai public finished library metadata readback 2026-12-04 midday"
+    },
+    {
+      "title": "THE NIGHT COMES - HARDER LOUDER BRUTALITY",
+      "url": "https://suno.com/song/2e824703-2b42-41ea-93f7-3196f671f753",
+      "status": "public_library_readback",
+      "source": "LyvKai public finished library metadata readback 2026-12-04 evening"
+    },
+    {
+      "title": "THE NIGHT COMES - HARDER LOUDER BRUTALITY",
+      "url": "https://suno.com/song/6c552a5b-a63c-4ecf-921f-1131b4a0f841",
+      "status": "public_library_readback",
+      "source": "LyvKai public finished library metadata readback 2026-12-04 evening"
     }
   ],
   "rules": [
@@ -4754,5 +4766,5 @@
   "discovery_notes": "2026-10-24 public profile counter 462 and 200 visible unique public links; 12 new distinct URLs in verified immutable handoff a35a5aee; prior 450 retained, no deletions inferred. 2026-10-26 Suno Recent page live browser observed 502 counter and 20 directly enumerated new unique song UUIDs; no publication; 20 additional profile entries not URL verified. 2026-10-27 fresh public Suno page showed 514 song counter and 32 directly evidenced new UUID links absent from 482 candidate catalog. Protected 482 retained.",
   "last_seen_end_song_url": "https://suno.com/song/8e5ab3f1-63fc-4b58-9469-4626d864f20d",
   "pagination_observation": "Infinite scroll observed in public browser. No visible URL cursor. Continuation markers are song UUIDs, not API cursors.",
-  "last_research_outcome": "Isolated branch: 32 unique verified public link additions -> 514 Suno; SoundCloud retained 45+122; expected embedded Discovery 681. Deployment not performed. | 2026-12-04 incremental read: 8 new public URLs, 769 Suno, 936 total Discovery URLs; deployment readback pending. | 2026-12-04 midday LyvKai: 8 new public URLs, 777 Suno, 1031 total Discovery URLs; deployment readback pending."
+  "last_research_outcome": "Isolated branch: 32 unique verified public link additions -> 514 Suno; SoundCloud retained 45+122; expected embedded Discovery 681. Deployment not performed. | 2026-12-04 incremental read: 8 new public URLs, 769 Suno, 936 total Discovery URLs; deployment readback pending. | 2026-12-04 midday LyvKai: 8 new public URLs, 777 Suno, 1031 total Discovery URLs; deployment readback pending. | 2026-12-04 evening LyvKai: 2 new public URLs, 779 Suno, 1033 total Discovery URLs; deployment readback pending."
 }
