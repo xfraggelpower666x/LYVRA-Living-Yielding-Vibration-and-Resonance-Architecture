@@ -8783,5 +8783,34 @@
     "registry_commit": "f95b15447feeb2b1fc64d73056254fd808626d8f",
     "fingerprints_sha": "c143491183ff71e3b5683655e86c62bcc55fb340",
     "manifest_sha": "3e88a6e2b57051a007a4b66c54425cc4a84de07b"
+  },
+  "supercodeforge_universal_engineering_r05_20261205": {
+    "status": "PRODUCTIVE_SCOPED_SOURCE_AND_DUAL_RELEASE_RECEIPT_VERIFIED_HOST_BACKUP_PENDING",
+    "source_base_head": "274984d5e8f3c582ff0b443e310e6c372eb0fb51",
+    "adopted_candidate": "5c113a0736ba325958ed2ddcf64ae8ea7b62ca59",
+    "recovery_branch": "backup/lyvra-pre-r05-final-274984d-20261205",
+    "release_receipt_commit": "ef20cba95e2a772b1d220f7e60bcadd1988aa614",
+    "registry_commit": "75a9a9fa42f82f0871b1d4f0719dac8236e8fc07",
+    "manifest_sha": "0bbf7f776d07c4f46c94b0d813ac890460c6130b",
+    "fingerprints_sha": "aea04e753db5bf83671b7ee246386ae6ec02e16c",
+    "registered_carrier_count": 313,
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/SUB_REHYDRATION.md": "be0553eb226ee82b63e09d38a50d63e043f08418",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/CURRENT_STATE.json": "623133453ae7e6f7ab81d24b84f6d3d2551c1a48",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/DUAL_RELEASE_RECEIPT_20261205.json": "7fb05532ce5be6d7ef142a9774f44d52c1d33d33",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/NATIVE_SOURCE_BACKUP_HANDOFF.json": "dd4a0bb3e5a3e35d7a2cf7f7bed784c62ddb52c9",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/SKILL.md": "56440537ddcb4242056efba924827147de6d8602",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/FAMILY_MAIL_0.9.30_LEARNING.json": "ebb3a7fef9400016794a6aa5699fb8ca736a58bd",
+      "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "0bbf7f776d07c4f46c94b0d813ac890460c6130b"
+    },
+    "native_version": "0.1.98",
+    "alive_version": "0.13.94",
+    "host": "NOT_VERIFIED",
+    "external_backup": "PREPARED_NOT_DELIVERED_NOT_BACKUP_VERIFIED",
+    "other_carriers_not_rehashed": true,
+    "whole_rehydration_acceptance": "NOT_RETESTED",
+    "foreign_writes": false,
+    "plugin_republished": false,
+    "pointer_last": true
   }
 }
