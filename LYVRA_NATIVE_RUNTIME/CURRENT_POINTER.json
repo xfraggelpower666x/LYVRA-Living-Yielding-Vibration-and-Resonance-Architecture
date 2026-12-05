@@ -8879,5 +8879,41 @@
     "manifest_sha": "1f9ce0589a7744d93840ee6001ee3e9f7a2d38b3",
     "fingerprints_sha": "99160dd38e2f7b960d57b8f15c2c800798dcf354",
     "pointer_last": true
+  },
+  "coding_profi_mandatory_cooperation_20261205": {
+    "status": "PRODUCTIVE_SCOPED_GOVERNANCE_BINDING_VERIFIED",
+    "owner": "WHOLE_LYVRA",
+    "source_base_head": "7834def25e3a458ea9a542dc55274d7bd9bee3e7",
+    "body_commit": "7297ce3d4c4763010719c09d3c88221952234533",
+    "registry_commit": "36a75655395810613f563a49468f1da192a07db6",
+    "recovery_branch": "backup/lyvra-pre-coding-profi-binding-7834def-20261205",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "265fd9fabd6100f628ccb214df9de984d018d59d",
+      "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "8498052aefa6c54644a4accf69837ae67bf95d5c",
+      "LYVRA_NATIVE_RUNTIME/continuity/CURRENT_REVISION_FINGERPRINTS.json": "574fda025b5ddb9f775241707bfc7a21ac19f77b"
+    },
+    "manifest_sha": "8498052aefa6c54644a4accf69837ae67bf95d5c",
+    "fingerprints_sha": "574fda025b5ddb9f775241707bfc7a21ac19f77b",
+    "registered_carrier_count": 313,
+    "other_carriers_not_rehashed": true,
+    "original_specialist_authority": "ACTUAL_INSTALLED_CODING_PROFI_PLUGIN",
+    "historical_version_witness": "0.87.9",
+    "all_lyvra_owned_plugin_updates_including_lyvkai": "MANDATORY_ACTUAL_SPECIALIST_PARTICIPATION_BEFORE_PUBLICATION",
+    "coding_problems_and_technical_analysis": "CONTEXTUAL",
+    "handoff": "EXISTING_SEND_RECEIVE_VERIFY_R05",
+    "missing_invocation": "WRITE_BLOCKED_DEPENDENT_PUBLICATION_ONLY",
+    "actual_specialist_execution": "OPEN",
+    "specific_provider_change_procedure": "PARTIAL",
+    "independent_host": "OPEN",
+    "whole_rehydration": "NOT_RETESTED",
+    "r05_preserved": true,
+    "guardians_preserved": true,
+    "visual_evolution_preserved": true,
+    "learning_by_doing_preserved": true,
+    "development_hold_preserved": true,
+    "foreign_writes": false,
+    "plugin_republished": false,
+    "pointer_last": true,
+    "mutation_after_pointer": "NONE"
   }
 }
