@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "1f9ce0589a7744d93840ee6001ee3e9f7a2d38b3",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "8498052aefa6c54644a4accf69837ae67bf95d5c",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -78,7 +78,7 @@
     "LYVRA_NATIVE_RUNTIME/development/LYVRA_TWO_PLUGIN_SYNC_CONTRACT.md": "9545364a724533a805821faab8f023d320a38a69",
     "LYVRA_NATIVE_RUNTIME/continuity/PFS_PRIVATE_PLUGIN_BACKUP_TARGET_2026-10-05.json": "2962c1dbb102d26db3420a9a9818a81ac852909b",
     "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md": "590a516c99f75f36e3fda3c198d3e20ab6897649",
-    "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "925974e3571b8b53751f59644b1716cc5a12576c",
+    "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "265fd9fabd6100f628ccb214df9de984d018d59d",
     "lyvra-plugin/account/releases/v0.13.12/PROVENANCE.json": "0850b64b5809c705196af11c0ffdcb6f1cc7258d",
     "lyvra-plugin/account/releases/v0.13.12/RESTORE.md": "d90999c60fddeb36977fb5a26bba88b55befee4d",
     "lyvra-plugin/native-runtime/releases/v0.1.13/PROVENANCE.json": "1c16b0bd32c31484e15fe23fc303dd0dd3e96c34",
@@ -2857,5 +2857,17 @@
     "r05_preserved": true,
     "registered_carrier_count": 313,
     "other_carriers_not_rehashed": true
+  },
+  "coding_profi_mandatory_cooperation_20261205": {
+    "status": "SCOPED_PRODUCTIVE_SOURCE_VERIFIED",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "265fd9fabd6100f628ccb214df9de984d018d59d",
+      "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "8498052aefa6c54644a4accf69837ae67bf95d5c"
+    },
+    "registered_carrier_count": 313,
+    "other_carriers_not_rehashed": true,
+    "actual_specialist_execution": "OPEN",
+    "independent_host": "OPEN",
+    "plugin_release_change": false
   }
 }
