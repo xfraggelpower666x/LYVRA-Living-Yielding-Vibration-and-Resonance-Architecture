@@ -36,3 +36,9 @@ INDEPENDENT_LEDGER_AUTHENTICATION=NOT_VERIFIED
 ACTUAL_PEER_DELIVERY=NOT_VERIFIED
 NATIVE_ALIVE_HOST=NOT_VERIFIED
 The module fail-closes on invalid source, unauthorized scope, replay, stale sequence, supersession contradictions, missing ledger/clock and blob mismatch; a caller-provided ledger attestation flag does not authenticate the ledger. Only the authorized provider may establish ledger origin independently. Do not promote source tests into receipt/delivery/host PASS.
+
+## R05 Universal Plugin Engineering — isolated candidate 2026-12-05
+READ_ON_EXPLICIT_ENGINEERING_SCOPE=universal-plugin-engineering/SKILL.md
+LEARNING_EVIDENCE=universal-plugin-engineering/FAMILY_MAIL_0.9.30_LEARNING.json
+STATUS=SOURCE_CANDIDATE_ONLY
+Preserve R04 read-only executor and existing five main choices. The new skill defines conditional authorized plugin maintenance and contextual guidance; it does not grant writes or autonomously dispatch. Do not treat this branch as productive Current. Native/ALIVE release parity, independent host acceptance, exact backup authority and pointer publication remain open. No Family Mail re-release required.
