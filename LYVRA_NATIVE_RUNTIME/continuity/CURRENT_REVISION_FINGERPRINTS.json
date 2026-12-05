@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "3e88a6e2b57051a007a4b66c54425cc4a84de07b",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "103f66ffdc2cf7b3b97cb5407c640030805fd4ca",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -245,7 +245,7 @@
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/CURRENT_STATE.json": "2cdeb8a749d59472d1d22eb39c28b79cc2caecea",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/CAPABILITY_REGISTRY_PROPOSAL.json": "8ee5cb43b60cc4cde2a65b1b0140805c820bb098",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/INTEGRATION_PLAN.md": "95d6137e4f2e831e52ed6085e227aeefc244d64a",
-    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/SUB_REHYDRATION.md": "1ac15c782f23c9be3acbd13c4fc02b6fbbdc38ab",
+    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/SUB_REHYDRATION.md": "5964dd24657929764d1d7575012a3973728cafb6",
     "LYVRA_NATIVE_RUNTIME/development/DUAL_LAYER_PROJECT_VIEW_REGISTRY.json": "522d08b709066d13600b9a3607f2ffca214523d8",
     "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/CURRENT_STATE.json": "eee3e0e0d201062b1a206f586827cf250f156949",
     "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/continuity/POST_HOST_OUTCOMES_20261105_R01_DEV.json": "21ec21af2374910ac30a8651b51c38de0b35a404",
@@ -314,7 +314,9 @@
     "LYVRA_NATIVE_RUNTIME/current/identity/character/11DB0928-8B0F-41C9-B2DA-E1FC633539A7.png": "9948869afad8708d6a58c2646a5e6604061ace91",
     "LYVRA_NATIVE_RUNTIME/current/identity/character/90F27C23-2E2C-4054-895F-9F9DFB64EADF.png": "64121c56346b4544f6514d8e772dcf75aec1ad35",
     "LYVRA_NATIVE_RUNTIME/current/identity/character/B5330D25-4F59-4ACC-ACDA-CF3C050C3257.png": "66e2ce96be8ab4e3de41072621c789950d9519a0",
-    "LYVRA_NATIVE_RUNTIME/current/identity/character/CA13EED0-BF55-4859-BA80-D2953F4678A4.png": "e7e45cc11ee0ee4686bb2c510daaf571d3dde5e8"
+    "LYVRA_NATIVE_RUNTIME/current/identity/character/CA13EED0-BF55-4859-BA80-D2953F4678A4.png": "e7e45cc11ee0ee4686bb2c510daaf571d3dde5e8",
+    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/SKILL.md": "56440537ddcb4242056efba924827147de6d8602",
+    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/FAMILY_MAIL_0.9.30_LEARNING.json": "ebb3a7fef9400016794a6aa5699fb8ca736a58bd"
   },
   "validation_rule": "DIRECT_READ_SHA_MUST_MATCH_REGISTRY_AND_POINTER_EPOCH",
   "stale_policy": "MISMATCH_NE_CURRENT",
@@ -2782,5 +2784,18 @@
     "other_carriers_not_rehashed": true,
     "whole_rehydration_acceptance": "NOT_RETESTED",
     "pointer_last": true
+  },
+  "supercodeforge_universal_engineering_r05_20261205": {
+    "status": "SCOPED_CANDIDATE_BINDINGS_READBACK_VERIFIED",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/SUB_REHYDRATION.md": "5964dd24657929764d1d7575012a3973728cafb6",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/SKILL.md": "56440537ddcb4242056efba924827147de6d8602",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/FAMILY_MAIL_0.9.30_LEARNING.json": "ebb3a7fef9400016794a6aa5699fb8ca736a58bd",
+      "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "103f66ffdc2cf7b3b97cb5407c640030805fd4ca"
+    },
+    "registered_carrier_count": 311,
+    "other_carriers_not_rehashed": true,
+    "host": "NOT_VERIFIED",
+    "plugin_adoption": "PENDING"
   }
 }
