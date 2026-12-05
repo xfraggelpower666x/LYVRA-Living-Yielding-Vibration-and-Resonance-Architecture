@@ -2840,5 +2840,26 @@
     "all_facet_acceptance": "NOT_RETESTED",
     "guardians_preserved": true,
     "r05_preserved": true
+  },
+  "coding_profi_mandatory_cooperation_20261205": {
+    "status": "PRODUCTIVE_SOURCE_GOVERNANCE_BOUND_HOST_OPEN",
+    "owner": "WHOLE_LYVRA",
+    "scope": "ALL_LYVRA_OWNED_PLUGIN_UPDATES_INCLUDING_LYVKAI",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "265fd9fabd6100f628ccb214df9de984d018d59d"
+    },
+    "originalAuthority": "ACTUAL_INSTALLED_CODING_PROFI_RELEASE",
+    "historicalVersionWitness": "0.87.9",
+    "specialistInvocation": "REQUIRED_BEFORE_PLUGIN_PUBLICATION",
+    "codingAndAnalysis": "CONTEXTUAL",
+    "handoff": "EXISTING_SEND_RECEIVE_VERIFY_R05",
+    "missingInvocation": "WRITE_BLOCKED_DEPENDENT_PUBLICATION_ONLY",
+    "actualExecution": "OPEN",
+    "specificProviderChangeProcedure": "PARTIAL",
+    "pluginRepublished": false,
+    "foreignWrites": false,
+    "learningByDoingPreserved": true,
+    "developmentHoldPreserved": true,
+    "requiredOrderUnchanged": true
   }
 }
