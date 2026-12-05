@@ -257,7 +257,9 @@
       "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/parallel-workstreams.json",
       "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/parallel-cooperation/PARALLEL_DEPLOYMENT_PLAN.md",
       "LYVRA_NATIVE_RUNTIME/development/SUPERCODEFORGE_PARALLEL_COOPERATION_R02_CI_2026-11-23.json",
-      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVRA_SUPERCODEFORGE_PARALLEL_COOPERATION_DUAL_PLUGIN_2026-11-23.json"
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVRA_SUPERCODEFORGE_PARALLEL_COOPERATION_DUAL_PLUGIN_2026-11-23.json",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/SKILL.md",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/FAMILY_MAIL_0.9.30_LEARNING.json"
     ]
   },
   "validation_closeout": {
@@ -2771,5 +2773,21 @@
     "alpha_inspection": "NOT_PERFORMED",
     "required_stage_count_preserved": 29,
     "host": "PENDING"
+  },
+  "supercodeforge_universal_engineering_r05_20261205": {
+    "status": "CANDIDATE_SOURCE_VERIFIED_PLUGIN_ADOPTION_PENDING",
+    "owner": "WHOLE_LYVRA",
+    "scope": "EXPLICIT_SUPERCODEFORGE_ENGINEERING_ONLY",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/SUB_REHYDRATION.md": "5964dd24657929764d1d7575012a3973728cafb6",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/SKILL.md": "56440537ddcb4242056efba924827147de6d8602",
+      "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/FAMILY_MAIL_0.9.30_LEARNING.json": "ebb3a7fef9400016794a6aa5699fb8ca736a58bd"
+    },
+    "existing_r04_preserved": true,
+    "required_order_unchanged": true,
+    "plugin_native_and_alive_impact": "BOTH_PENDING",
+    "host": "NOT_VERIFIED",
+    "foreign_writes": false,
+    "main_brain_backup": "HANDOFF_ONLY_SEPARATE_AUTHORITY"
   }
 }
