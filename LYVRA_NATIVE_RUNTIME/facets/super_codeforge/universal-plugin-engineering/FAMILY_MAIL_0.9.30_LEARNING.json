@@ -1,0 +1,45 @@
+{
+  "schema": "LYVRA_ENGINEERING_CAUSAL_EVIDENCE_R01",
+  "date": "2026-12-05",
+  "status": "RELEASE_VERIFIED_HOST_ACCEPTANCE_OPEN",
+  "case": "Family Mail PATCH-FIRST",
+  "release": "pluginrel_6b1368c717808191be6704ab9b0f14ff",
+  "version": "0.9.30",
+  "source_snapshot_commit": "0603b5277d572c83a171b3470bffc98f14bef233",
+  "prior_release": "pluginrel_6b117e9f91d881918ee4e322657a9fa9",
+  "checks": [
+    {
+      "path": "plugin.json",
+      "source_blob": "73335b737ae1926ec18f1635560a33087b8fa0d1",
+      "exact": true
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "source_blob": "27aecfa1d8f7bb104c77e8454eb42e5405147626",
+      "exact": false,
+      "semantic": true
+    },
+    {
+      "path": "FAMILY_MAIL_DUAL_NATIVE_GUIDANCE.md",
+      "source_blob": "9b3ab68489f9e1d12b53baf1edffbe4856aa5f7c",
+      "exact": true
+    },
+    {
+      "path": "skills/family-post-language/SKILL.md",
+      "source_blob": "654ee276ee36b48aea0286d0b3b40ad00cdc95d6",
+      "exact": true
+    }
+  ],
+  "inventory_count": 80,
+  "method_reported_in_execution_chat": "GitHub exact source bytes to local shell, git blob comparison, four-file overlay, Plugin Creator expected_release_id",
+  "transport_observation": "Successful provider update and independent content readback; exact mechanism of host file injection not independently reproduced by this candidate.",
+  "previous_failure": "Historical shell DNS and host archive handoff failure; GitHub connector read access remained available.",
+  "learning": "Separate source availability from host file transport; use exact delta and release lease. JSON formatting may differ; compare full parsed object separately. Do not retry successful release.",
+  "limits": [
+    "No independent fresh host acceptance",
+    "No full binary byte comparison",
+    "Native release binding and MAIN BRAIN backup not closed",
+    "No generalized guarantee from one case"
+  ],
+  "foreign_writes": false
+}
