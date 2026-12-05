@@ -1,0 +1,46 @@
+{
+  "schema": "LYVRA_R05_NATIVE_SOURCE_AND_BACKUP_HANDOFF_R01",
+  "status": "PREPARED_NOT_DELIVERED_NOT_BACKUP_VERIFIED",
+  "owner": "WHOLE_LYVRA",
+  "recipient": "666MAIN BRAIN",
+  "scope": "Versioned clearcode backup of R05 changed files; separate native authority required",
+  "source_repository": "xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture",
+  "source_commit": "ef20cba95e2a772b1d220f7e60bcadd1988aa614",
+  "receipt_path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/DUAL_RELEASE_RECEIPT_20261205.json",
+  "receipt_blob": "7fb05532ce5be6d7ef142a9774f44d52c1d33d33",
+  "source_bindings": [
+    {
+      "repository_path": "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/SKILL.md",
+      "plugin_path": "skills/lyvra-universal-plugin-engineering/SKILL.md",
+      "blob": "56440537ddcb4242056efba924827147de6d8602"
+    }
+  ],
+  "releases": [
+    {
+      "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+      "version": "0.1.98",
+      "release_id": "pluginrel_6b1373f68ec081919c511b1f412b58ce",
+      "previous_release_id": "pluginrel_6b12eaffd108819183279871e09cf2f0",
+      "manifest_source": "receipt.releases[].manifests",
+      "inventory_source": "receipt.releases[].inventory"
+    },
+    {
+      "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+      "version": "0.13.94",
+      "release_id": "pluginrel_6b137410af1c819182c7faa71abfe2b1",
+      "previous_release_id": "pluginrel_6b12eb108c508191825f3d1230d1fefe",
+      "manifest_source": "receipt.releases[].manifests",
+      "inventory_source": "receipt.releases[].inventory"
+    }
+  ],
+  "restore": [
+    "Resolve exact release tuple and private authorized backup destination in receiver native Current.",
+    "Materialize original relative paths from verified receipt and R05 skill; verify hashes and manifest versions.",
+    "For full independent restore obtain all unchanged original files and binary assets from exact authorized release; inventory alone is insufficient.",
+    "Directly read back saved paths and restore manifest; return receipt to LYVRA. Never restore over newer release without separate authorization."
+  ],
+  "destination": "Resolve existing MAIN BRAIN PROJECTS native registry; no invented path. Private plugin content requires authorized private storage.",
+  "foreign_write": false,
+  "full_backup_verified": false,
+  "host_verified": false
+}
