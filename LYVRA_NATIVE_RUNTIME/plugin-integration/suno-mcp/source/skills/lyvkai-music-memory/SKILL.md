@@ -14,3 +14,6 @@ For LYVRA, preserve expected cause, decision, observation, evidence class, inter
 
 ## Return contract
 Return caller, project, source commit, request ID, work context, evidence class, observation, interpretation, uncertainty and next countercheck. No cross-system learning. Host acceptance pending.
+
+## Learning by Doing continuity — 2026-12-11 candidate
+Resolve the originating caller's latest authorized track memory and applicable anti-sameness contracts dynamically; never fix a historical card count or copy private payload or locators across systems. Compare whole musical personalities, intended design, submitted fields, creator listening and measured audio separately. Preserve intentional recurrence, contradictions and uncertainty. Use relevant creator feedback only; no automatic persistence, generation, credits or promotion. Missing private evidence is PARTIAL.
