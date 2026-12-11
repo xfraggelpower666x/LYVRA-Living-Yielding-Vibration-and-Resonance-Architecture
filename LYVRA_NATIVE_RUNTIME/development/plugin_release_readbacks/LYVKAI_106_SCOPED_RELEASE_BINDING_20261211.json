@@ -1,0 +1,80 @@
+{
+  "schema": "LYVRA_SCOPED_LYVKAI_RELEASE_BINDING_V1",
+  "status": "PUBLISHED_RELEASE_AND_DEVELOPMENT_SOURCE_READBACK_VERIFIED",
+  "date": "2026-12-11",
+  "owner": "WHOLE_LYVRA",
+  "scope": "SCOPED_ORIGINAL_PLUGIN_RELEASE_EVIDENCE_ONLY_NO_DEVELOPMENT_RUNTIME_PROMOTION",
+  "previousVersion": "1.0.5",
+  "version": "1.0.6",
+  "originalPluginIdentityPreserved": true,
+  "releaseId": "pluginrel_6b1b4c4b22788191867b173f69293684",
+  "previousReleaseId": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
+  "privateRelease": true,
+  "sourceWitness": {
+    "branch": "dev/lyvra-r062-native-mcp-20261127",
+    "commit": "5a05e1e369f56b3044a38928287e83e750b1401d",
+    "releaseEvidence": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_106_RELEASE_EVIDENCE.json",
+      "blob": "713903c12aa2ba70748b7d979a35fb54c9f68a2e"
+    },
+    "candidateManifest": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/CONTINUOUS_GUIDANCE_CANDIDATE_MANIFEST.json",
+      "blob": "50c72de0c75a98bccc8f9880438a25749782049b"
+    },
+    "changedSourceBlobs": {
+      "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-skill-integration/SKILL.md": {
+        "blob": "6be9b3eba9b6c9fcb4f39dc632a0147add1a586a",
+        "utf8Length": 10477
+      },
+      "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-relational-music/SKILL.md": {
+        "blob": "7040a2e5dd03aa37c86a4dd92fc7d93117e04be3",
+        "utf8Length": 2993
+      },
+      "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-music-memory/SKILL.md": {
+        "blob": "0142b180d6c64400ac6d419fe6df8e15e74352a1",
+        "utf8Length": 2170
+      },
+      "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-execution-supervision/SKILL.md": {
+        "blob": "e8c4d55fe29ec7608410befc7e29a601347320e4",
+        "utf8Length": 3927
+      }
+    },
+    "manifestTextsStorage": "EXACT_RELEASE_EVIDENCE_NOT_DUPLICATED_ROOT_FILES",
+    "manifestGitBlobHashes": {
+      "plugin.json": "74d5960d3098b0a65461dd4fb0ea641053cbe417",
+      ".codex-plugin/plugin.json": "d87fd00ea4fd8056002c437f434c4b4b3232d7b0"
+    }
+  },
+  "specialist": {
+    "reference": "CP-LYVKAI-SYNC-20261211",
+    "version": "0.92.0",
+    "method": "ORIGINAL_SKILL_CONSULTATION_AND_CREATOR_ACCEPTED_EXTERNAL_RECEIPT",
+    "acceptanceScope": "THIS_1.0.6_RELEASE_ONLY",
+    "separateAgentExecution": "NOT_VERIFIED",
+    "externalCounterprobes": "22/22 REPORTED_PASS",
+    "permanentGateUnchanged": true
+  },
+  "readback": {
+    "changedFilesExact": 6,
+    "inventory": 76,
+    "skills": 18,
+    "appBindingExact": true,
+    "unchangedByteParity": "NOT_FULLY_VERIFIED"
+  },
+  "transport": {
+    "method": "SHELL_MINIMAL_ZIP_HASH_VERIFIED",
+    "files": 6,
+    "archiveSha256": "5656081b79fae938e9d109dca4b6bf6eb30e792ffa061a807d3e67be09c704ee",
+    "sourceHashMatch": "6/6",
+    "archiveIntegrity": "PASS",
+    "directRawDownload": "DNS_FAILED_FALLBACK_TO_VERIFIED_CONNECTOR_CONTENT"
+  },
+  "host": "OPEN",
+  "wholeRehydration": "NOT_RETESTED",
+  "privateKaironCurrent": "READBACK_PENDING",
+  "developmentHold": true,
+  "learningByDoingPreserved": true,
+  "productionRuntimePromotion": false,
+  "foreignWrites": false,
+  "backupRef": "backup/lyvra-pre-106-release-binding-20261211-a55a3b2"
+}
