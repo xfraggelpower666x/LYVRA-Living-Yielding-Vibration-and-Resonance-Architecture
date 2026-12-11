@@ -2861,5 +2861,26 @@
     "learningByDoingPreserved": true,
     "developmentHoldPreserved": true,
     "requiredOrderUnchanged": true
+  },
+  "lyvkai_106_scoped_release_binding_20261211": {
+    "status": "PUBLISHED_ORIGINAL_RELEASE_AND_DEVELOPMENT_SOURCE_VERIFIED",
+    "scope": "SCOPED_RELEASE_EVIDENCE_ONLY",
+    "owner": "WHOLE_LYVRA",
+    "version": "1.0.6",
+    "releaseId": "pluginrel_6b1b4c4b22788191867b173f69293684",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_106_SCOPED_RELEASE_BINDING_20261211.json": "1435a8940149365c31b5a4306e43382309431915"
+    },
+    "developmentSourceCommit": "5a05e1e369f56b3044a38928287e83e750b1401d",
+    "developmentManifestBlob": "50c72de0c75a98bccc8f9880438a25749782049b",
+    "sourceReadback": "6/6 EXACT RELEASE; 4/4 EXACT SKILL SOURCE; TWO EXACT MANIFEST TEXTS IN RECEIPT",
+    "specialist": "CREATOR_ACCEPTED_ORIGINAL_SKILL_CONSULTATION_AND_RECEIPT_FOR_THIS_RELEASE_ONLY",
+    "separateAgentExecution": "NOT_VERIFIED",
+    "host": "OPEN",
+    "privateKaironCurrent": "READBACK_PENDING",
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true,
+    "productionRuntimePromotion": false,
+    "foreignWrites": false
   }
 }
