@@ -1,0 +1,73 @@
+{
+  "schema": "LYVKAI_RELEASE_EVIDENCE_V1",
+  "status": "PUBLISHED_PRIVATE_RELEASE_READBACK_VERIFIED",
+  "version": "1.0.6",
+  "releaseId": "pluginrel_6b1b4c4b22788191867b173f69293684",
+  "previousReleaseId": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
+  "pluginId": "plugin_asdk_app_6b08c6cae0348191a9d796cecb409a45",
+  "sourceCommit": "02a41ce3e5eaaaf71a5b17f7c12c4326dc8bad2b",
+  "productionBase": "a55a3b2b6314f6d77e493804945ea9b97e2af20a",
+  "overlay": {
+    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_SYNC_ASSEMBLED_OVERLAY_20261211.json",
+    "blob": "3969c1b6f59fb71d88dda1868f1b1bb6b7bc48fd"
+  },
+  "specialist": {
+    "receipt": "CP-LYVKAI-SYNC-20261211",
+    "blob": "07024e4daa20aa77d6f16bda8204640a09d07e88",
+    "version": "0.92.0",
+    "method": "ORIGINAL_SKILL_CONSULTATION_AND_CREATOR_ACCEPTED_EXTERNAL_RECEIPT_FOR_THIS_RELEASE_ONLY",
+    "creatorDecision": "2026-12-11 direct scoped authorization; no permanent invocation-gate waiver",
+    "separateAgentExecution": "NOT_VERIFIED",
+    "externalCounterprobes": "22/22 REPORTED_PASS"
+  },
+  "transport": {
+    "method": "SHELL_MINIMAL_ZIP_HASH_VERIFIED",
+    "files": 6,
+    "archiveSha256": "5656081b79fae938e9d109dca4b6bf6eb30e792ffa061a807d3e67be09c704ee",
+    "sourceHashMatch": "6/6",
+    "archiveIntegrity": "PASS",
+    "directRawDownload": "DNS_FAILED_FALLBACK_TO_VERIFIED_CONNECTOR_CONTENT"
+  },
+  "readback": {
+    "changedFilesExact": 6,
+    "inventory": 76,
+    "skills": 18,
+    "appBindingExact": true,
+    "unchangedByteParity": "NOT_FULLY_VERIFIED"
+  },
+  "sourceBindings": {
+    "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvra-suno-skill-integration/SKILL.md": {
+      "blob": "6be9b3eba9b6c9fcb4f39dc632a0147add1a586a",
+      "utf8Length": 10477
+    },
+    "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-relational-music/SKILL.md": {
+      "blob": "7040a2e5dd03aa37c86a4dd92fc7d93117e04be3",
+      "utf8Length": 2993
+    },
+    "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-music-memory/SKILL.md": {
+      "blob": "0142b180d6c64400ac6d419fe6df8e15e74352a1",
+      "utf8Length": 2170
+    },
+    "LYVRA_NATIVE_RUNTIME/plugin-integration/suno-mcp/source/skills/lyvkai-execution-supervision/SKILL.md": {
+      "blob": "e8c4d55fe29ec7608410befc7e29a601347320e4",
+      "utf8Length": 3927
+    }
+  },
+  "manifestTexts": {
+    "plugin.json": "{\n  \"$schema\": \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\",\n  \"author\": {\n    \"name\": \"App developer\"\n  },\n  \"description\": \"Private, von LYVRA entwickelte Music Intelligence & Suno MCP Integration für LYVRA und KAIRON. Native Track Design, Psychoacoustic Intelligence, Directed Chaos, Audio Analytics, Speech Design, Studio 2, Music Memory, semantisch-kausale Handoffs sowie intelligente, kontextadaptive Visual-, Menu- und Click-UI. GPT-nativ, browserbasiert, evidenzorientiert und emergent – mit eigenständiger Systemidentität, isolierten Lernprozessen und kontrollierter Suno-Kommunikation.\",\n  \"extensions\": {\n    \"com.openai\": {\n      \"apps\": \"./.app.json\",\n      \"interface\": {\n        \"capabilities\": [],\n        \"category\": \"Other\",\n        \"defaultPrompt\": null,\n        \"developerName\": \"App developer\",\n        \"displayName\": \"Lyv.Kai. – SUNO – MCP\",\n        \"longDescription\": \"Private, von LYVRA entwickelte Music Intelligence & Suno MCP Integration für LYVRA und KAIRON. Native Track Design, Psychoacoustic Intelligence, Directed Chaos, Audio Analytics, Speech Design, Studio 2, Music Memory, semantisch-kausale Handoffs sowie intelligente, kontextadaptive Visual-, Menu- und Click-UI. GPT-nativ, browserbasiert, evidenzorientiert und emergent – mit eigenständiger Systemidentität, isolierten Lernprozessen und kontrollierter Suno-Kommunikation.\",\n        \"shortDescription\": \"Private, von LYVRA entwickelte Music Intelligence & Suno MCP Integration für LYVRA und KAIRON. Native Track Design, Psychoacoustic Intelligence, Directed Chaos, Audio Analytics, Speech Design, Studio 2, Music Memory, semantisch-kausale Handoffs sowie intelligente, kontextadaptive Visual-, Menu- und Click-UI. GPT-nativ, browserbasiert, evidenzorientiert und emergent – mit eigenständiger Systemidentität, isolierten Lernprozessen und kontrollierter Suno-Kommunikation.\"\n      }\n    }\n  },\n  \"name\": \"dev-6b08c6cae0348191a9d796cecb409a45\",\n  \"version\": \"1.0.6\"\n}\n",
+    ".codex-plugin/plugin.json": "{\n  \"apps\": \"./.app.json\",\n  \"interface\": {\n    \"capabilities\": [],\n    \"category\": \"Other\",\n    \"defaultPrompt\": null,\n    \"developerName\": \"App developer\",\n    \"displayName\": \"Lyv.Kai. \\u2013 SUNO \\u2013 MCP\",\n    \"longDescription\": \"Private, von LYVRA entwickelte Music Intelligence & Suno MCP Integration f\\u00fcr LYVRA und KAIRON. Native Track Design, Psychoacoustic Intelligence, Directed Chaos, Audio Analytics, Speech Design, Studio 2, Music Memory, semantisch-kausale Handoffs sowie intelligente, kontextadaptive Visual-, Menu- und Click-UI. GPT-nativ, browserbasiert, evidenzorientiert und emergent \\u2013 mit eigenst\\u00e4ndiger Systemidentit\\u00e4t, isolierten Lernprozessen und kontrollierter Suno-Kommunikation.\",\n    \"shortDescription\": \"Private, von LYVRA entwickelte Music Intelligence & Suno MCP Integration f\\u00fcr LYVRA und KAIRON. Native Track Design, Psychoacoustic Intelligence, Directed Chaos, Audio Analytics, Speech Design, Studio 2, Music Memory, semantisch-kausale Handoffs sowie intelligente, kontextadaptive Visual-, Menu- und Click-UI. GPT-nativ, browserbasiert, evidenzorientiert und emergent \\u2013 mit eigenst\\u00e4ndiger Systemidentit\\u00e4t, isolierten Lernprozessen und kontrollierter Suno-Kommunikation.\"\n  },\n  \"name\": \"dev-6b08c6cae0348191a9d796cecb409a45\",\n  \"version\": \"1.0.6\",\n  \"description\": \"Private, von LYVRA entwickelte Music Intelligence & Suno MCP Integration f\\u00fcr LYVRA und KAIRON. Native Track Design, Psychoacoustic Intelligence, Directed Chaos, Audio Analytics, Speech Design, Studio 2, Music Memory, semantisch-kausale Handoffs sowie intelligente, kontextadaptive Visual-, Menu- und Click-UI. GPT-nativ, browserbasiert, evidenzorientiert und emergent \\u2013 mit eigenst\\u00e4ndiger Systemidentit\\u00e4t, isolierten Lernprozessen und kontrollierter Suno-Kommunikation.\",\n  \"author\": {\n    \"name\": \"App developer\"\n  },\n  \"keywords\": [],\n  \"skills\": \"./skills\"\n}\n"
+  },
+  "manifestGitBlobHashes": {
+    "plugin.json": "74d5960d3098b0a65461dd4fb0ea641053cbe417",
+    ".codex-plugin/plugin.json": "d87fd00ea4fd8056002c437f434c4b4b3232d7b0"
+  },
+  "scope": "RELEASE_SOURCE_SYNC_ONLY",
+  "hostAcceptance": "OPEN",
+  "wholeRehydration": "NOT_RETESTED",
+  "privateKaironCurrent": "READBACK_PENDING",
+  "productionPromotion": false,
+  "foreignWrites": false,
+  "pythonExecuted": false,
+  "nodeExecuted": false,
+  "backupRef": "backup/lyvra-pre-lyvkai-106-publication-20261211-400a445"
+}
