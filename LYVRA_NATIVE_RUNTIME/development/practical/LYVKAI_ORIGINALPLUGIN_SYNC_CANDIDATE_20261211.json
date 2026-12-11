@@ -1,0 +1,62 @@
+{
+  "schema": "LYVKAI_SCOPED_SYNC_DELTA_V1",
+  "status": "WRITE_BLOCKED_SPECIALIST_RECEIPT_REQUIRED",
+  "owner": "LYVRA",
+  "baseline": {
+    "version": "1.0.5",
+    "release": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
+    "development": "9bade8b420ee8a7565e3e2607a2b32e7f9512d69",
+    "production": "a55a3b2b6314f6d77e493804945ea9b97e2af20a"
+  },
+  "backup": "backup/lyvra-pre-lyvkai-sync-20261211-9bade8b",
+  "provenance": {
+    "governance": "265fd9fabd6100f628ccb214df9de984d018d59d",
+    "learningContinuity": "343c8e3b7e41c88ffcb0df2b886736936c508618",
+    "kaironPublicHead": "3a084cd3945786b7edce521920916f070343c1c6",
+    "kaironRegistry": "0dcee6101de00a7bb343e08fd8948f4f3442df00",
+    "kaironPublicReadbacks": {
+      "R08": "6b53d56f2310857064426a3a67a1d5e1769f95bb",
+      "R09": "66b279820e4edc3e114b0206ece8fe5c35f3ca95",
+      "R10": "f8f56b5fcc69de93b727c15f11737772f77695cb"
+    },
+    "privateCurrentEvidence": "READBACK_PENDING; resolve only authorized relevant native registry references"
+  },
+  "specialist": {
+    "version": "0.92.0",
+    "release": "pluginrel_6b1b223655148191b46d4c74bc328467",
+    "originalSkillsConsulted": [
+      "coding-lyvra",
+      "sceeri-coding-multisystem-orchestrator",
+      "sceeri-patch-first-delivery",
+      "sceeri-coding-profi-chat"
+    ],
+    "method": "DIRECT_ORIGINAL_INSTALLED_SKILL_CONSULTATION_NOT_SEPARATE_AGENT_EXECUTION",
+    "requiredReceipt": "OPEN",
+    "dispatch": "NO_AUTHORIZED_SEPARATE_EXECUTION_HANDLE_DISCOVERED"
+  },
+  "delta": [
+    {
+      "path": "skills/lyvra-suno-skill-integration/SKILL.md",
+      "append": "\n## Current native cooperation and maintenance — 2026-12-11 candidate\nFor LYVRA-owned plugin maintenance, resolve fresh productive LYVRA write governance and enforce mandatory actual original Coding Profi participation before publication, using existing R05 SEND/RECEIVE/VERIFY, PATCH-FIRST, recovery and direct readbacks. Skill consultation alone is not specialist execution. Missing actual participation blocks dependent publication only. Revalidate exact original release at use time. For explicit KAIRON creative work resolve its latest independent native registry, top-level valid successor bindings and relevant authorized contracts; never pin older nested witnesses or promote staged authority. Preserve both musical identities and Learning by Doing.\n"
+    },
+    {
+      "path": "skills/lyvkai-relational-music/SKILL.md",
+      "append": "\n## Native successor relations — 2026-12-11 candidate\nFor explicit KAIRON work resolve current R08, R09 and R10 via its native registry, including relevant living semantic resonance, native relational music evolution and whole-field anti-sameness. Apply only contextually under KAIRON authority; preserve native genre, four-field functions, renderer semantics, creator text, motor, clarity and ending guards. No fixed sequence, new engine or imported LYVRA rules. Historical source witnesses never override newer valid bindings. Missing evidence is PARTIAL.\n"
+    },
+    {
+      "path": "skills/lyvkai-music-memory/SKILL.md",
+      "append": "\n## Learning by Doing continuity — 2026-12-11 candidate\nResolve the originating caller's latest authorized track memory and applicable anti-sameness contracts dynamically; never fix a historical card count or copy private payload or locators across systems. Compare whole musical personalities, intended design, submitted fields, creator listening and measured audio separately. Preserve intentional recurrence, contradictions and uncertainty. Use relevant creator feedback only; no automatic persistence, generation, credits or promotion. Missing private evidence is PARTIAL.\n"
+    },
+    {
+      "path": "skills/lyvkai-execution-supervision/SKILL.md",
+      "append": "\n## Specialist publication gate — 2026-12-11 candidate\nFor LYVRA-owned plugin updates including LyvKai, enforce fresh productive LYVRA governance: actual original Coding Profi participation with origin-bound SEND/RECEIVE/VERIFY receipt before publication. Source reads and local reasoning are not execution proof. Missing invocation is WRITE_BLOCKED for dependent publication; preserve candidate and continue independent authorized work. No foreign writes, new router, Python or Node requirement, or musical authority transfer.\n"
+    }
+  ],
+  "assembly": "Append only against fresh exact original file readbacks; preserve manifests and all other assets. Choose successor version only at authorized assembly; no release claimed.",
+  "pluginPublication": false,
+  "productionPromotion": false,
+  "hostAcceptance": "OPEN",
+  "developmentHold": true,
+  "foreignWrites": false,
+  "privatePayloadCopied": false
+}
