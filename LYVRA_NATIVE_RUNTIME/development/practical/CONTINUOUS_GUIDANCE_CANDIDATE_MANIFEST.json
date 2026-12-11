@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "f45c71f782139193e2ae89bde86ae39af49f2671",
+  "sourceCommit": "3e39215afc07fc191230207b0d5169a060809788",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -169,6 +169,16 @@
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_ORIGINALPLUGIN_SYNC_CANDIDATE_20261211.json",
       "gitBlobSha1": "5392b01eabaf8be8a5c2d0967857230cc9474cab",
       "utf8Length": 4686
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_CP_SPECIALIST_RECEIPT_20261211.json",
+      "gitBlobSha1": "07024e4daa20aa77d6f16bda8204640a09d07e88",
+      "utf8Length": 1897
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_SYNC_ASSEMBLED_OVERLAY_20261211.json",
+      "gitBlobSha1": "3969c1b6f59fb71d88dda1868f1b1bb6b7bc48fd",
+      "utf8Length": 25570
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
@@ -347,12 +357,30 @@
   "originalPluginSyncCandidate": {
     "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_ORIGINALPLUGIN_SYNC_CANDIDATE_20261211.json",
     "blob": "5392b01eabaf8be8a5c2d0967857230cc9474cab",
-    "status": "WRITE_BLOCKED_SPECIALIST_RECEIPT_REQUIRED",
+    "status": "ASSEMBLED_UNPUBLISHED_SPECIALIST_INVOCATION_OPEN",
     "baselineVersion": "1.0.5",
     "deltaFiles": 4,
     "specialistVersion": "0.92.0",
     "actualSpecialistExecution": "OPEN",
     "pluginPublication": false,
-    "productionPromotion": false
+    "productionPromotion": false,
+    "specialistReceipt": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_CP_SPECIALIST_RECEIPT_20261211.json",
+      "blob": "07024e4daa20aa77d6f16bda8204640a09d07e88",
+      "externalCounterprobes": "22/22 REPORTED_PASS",
+      "receiverAck": "REVISION_BINDINGS_MATCH",
+      "independentExecution": "NOT_VERIFIED"
+    },
+    "assembledOverlay": {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_SYNC_ASSEMBLED_OVERLAY_20261211.json",
+      "blob": "3969c1b6f59fb71d88dda1868f1b1bb6b7bc48fd",
+      "files": 6,
+      "changedSkills": 4,
+      "unchangedManifests": 2,
+      "appBinding": "UNCHANGED_OMITTED"
+    },
+    "kaironCurrentPublicWitness": "3a084cd3945786b7edce521920916f070343c1c6",
+    "newPublicChangesSinceCandidate": 0,
+    "privateCurrent": "READBACK_PENDING"
   }
 }
