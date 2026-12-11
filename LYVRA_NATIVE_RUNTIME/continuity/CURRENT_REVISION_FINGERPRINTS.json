@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "8498052aefa6c54644a4accf69837ae67bf95d5c",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "93e6971982f196c50f12bee4b630a8ff271a209a",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -318,7 +318,8 @@
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/SKILL.md": "56440537ddcb4242056efba924827147de6d8602",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/FAMILY_MAIL_0.9.30_LEARNING.json": "ebb3a7fef9400016794a6aa5699fb8ca736a58bd",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/DUAL_RELEASE_RECEIPT_20261205.json": "7fb05532ce5be6d7ef142a9774f44d52c1d33d33",
-    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/NATIVE_SOURCE_BACKUP_HANDOFF.json": "dd4a0bb3e5a3e35d7a2cf7f7bed784c62ddb52c9"
+    "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/NATIVE_SOURCE_BACKUP_HANDOFF.json": "dd4a0bb3e5a3e35d7a2cf7f7bed784c62ddb52c9",
+    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_106_SCOPED_RELEASE_BINDING_20261211.json": "1435a8940149365c31b5a4306e43382309431915"
   },
   "validation_rule": "DIRECT_READ_SHA_MUST_MATCH_REGISTRY_AND_POINTER_EPOCH",
   "stale_policy": "MISMATCH_NE_CURRENT",
@@ -2869,5 +2870,20 @@
     "actual_specialist_execution": "OPEN",
     "independent_host": "OPEN",
     "plugin_release_change": false
+  },
+  "lyvkai_106_scoped_release_binding_20261211": {
+    "status": "SCOPED_RELEASE_EVIDENCE_VERIFIED",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "93e6971982f196c50f12bee4b630a8ff271a209a",
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_106_SCOPED_RELEASE_BINDING_20261211.json": "1435a8940149365c31b5a4306e43382309431915"
+    },
+    "registered_carrier_count": 314,
+    "other_carriers_not_rehashed": true,
+    "developmentSourceCommit": "5a05e1e369f56b3044a38928287e83e750b1401d",
+    "developmentManifestBlob": "50c72de0c75a98bccc8f9880438a25749782049b",
+    "pluginVersion": "1.0.6",
+    "releaseId": "pluginrel_6b1b4c4b22788191867b173f69293684",
+    "host": "OPEN",
+    "productionRuntimePromotion": false
   }
 }
