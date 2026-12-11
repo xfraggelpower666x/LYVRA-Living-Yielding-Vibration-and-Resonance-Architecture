@@ -1,7 +1,7 @@
 {
   "status": "DEVELOPMENT_CANDIDATE",
   "authority": "LYVRA",
-  "sourceCommit": "bc07c42f35b611bf5fc6fa3478e13d337776b32a",
+  "sourceCommit": "f45c71f782139193e2ae89bde86ae39af49f2671",
   "productionBase": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
   "release": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b",
   "parentLifeCircle": "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md",
@@ -164,6 +164,11 @@
       "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_LEARNING_BY_DOING_CONTINUITY_20261203.json",
       "gitBlobSha1": "343c8e3b7e41c88ffcb0df2b886736936c508618",
       "utf8Length": 2758
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_ORIGINALPLUGIN_SYNC_CANDIDATE_20261211.json",
+      "gitBlobSha1": "5392b01eabaf8be8a5c2d0967857230cc9474cab",
+      "utf8Length": 4686
     }
   ],
   "hashAlgorithm": "Git blob SHA-1 (not SHA-256)",
@@ -338,5 +343,16 @@
       "blob": "ef2fd834d3fa05daab1cc4cf63a93c23a1706a89"
     },
     "overlayExactReadback": 6
+  },
+  "originalPluginSyncCandidate": {
+    "path": "LYVRA_NATIVE_RUNTIME/development/practical/LYVKAI_ORIGINALPLUGIN_SYNC_CANDIDATE_20261211.json",
+    "blob": "5392b01eabaf8be8a5c2d0967857230cc9474cab",
+    "status": "WRITE_BLOCKED_SPECIALIST_RECEIPT_REQUIRED",
+    "baselineVersion": "1.0.5",
+    "deltaFiles": 4,
+    "specialistVersion": "0.92.0",
+    "actualSpecialistExecution": "OPEN",
+    "pluginPublication": false,
+    "productionPromotion": false
   }
 }
