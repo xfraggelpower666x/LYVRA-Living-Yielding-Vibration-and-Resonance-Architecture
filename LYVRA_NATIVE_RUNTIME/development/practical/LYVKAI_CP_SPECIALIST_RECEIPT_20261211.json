@@ -1,0 +1,48 @@
+{
+  "schema": "LYVKAI_SPECIALIST_RECEIPT_V1",
+  "reference": "CP-LYVKAI-SYNC-20261211",
+  "date": "2026-12-11",
+  "origin": "666 CODING PROFI AGENT",
+  "receiver": "LYVRA",
+  "specialist": {
+    "version": "0.92.0",
+    "pluginId": "plugins_6af753996b5c81918daadc40df266ce7",
+    "release": "pluginrel_6b1b223655148191b46d4c74bc328467"
+  },
+  "transport": "USER_SUPPLIED_CHAT_HANDOFF",
+  "receiverAck": "RECEIVED_REVISION_BINDINGS_MATCH",
+  "reviewedCommit": "e47f7e1425df941e7ba151e92aededca568fa630",
+  "candidateBlob": "5392b01eabaf8be8a5c2d0967857230cc9474cab",
+  "governanceBlob": "265fd9fabd6100f628ccb214df9de984d018d59d",
+  "originalPlugin": {
+    "id": "plugin_asdk_app_6b08c6cae0348191a9d796cecb409a45",
+    "version": "1.0.5",
+    "release": "pluginrel_6b10622ddcfc8191842de7c37b8ae06b"
+  },
+  "reported": {
+    "status": "SCOPED_PATCH_VERIFIED_HOST_ACCEPTANCE_OPEN",
+    "originalSkillsRead": "4/4",
+    "structuralCounterprobes": "22/22 PASS",
+    "method": "Direct creator task, actual original skill readbacks and technical counterprobes; isolated original plugin agent execution not verified",
+    "decision": "PATCH_FIRST_APPROVED_FOR_SCOPED_ASSEMBLY",
+    "independentHost": "OPEN",
+    "privateKaironCurrent": "READBACK_PENDING",
+    "separateSpecialistInvocation": "NOT_VERIFIED",
+    "publicationAuthorization": "NOT_GRANTED",
+    "dependentPublication": "WRITE_BLOCKED",
+    "foreignWrites": 0,
+    "pluginMutations": 0,
+    "publications": 0,
+    "productionPromotions": 0,
+    "sunoCredits": 0,
+    "newPaidServices": 0
+  },
+  "receiverVerification": {
+    "revisionBindings": "MATCH",
+    "externalTestsNotIndependentlyRepeated": true,
+    "originalTextsAndManifests": "FRESH_READBACK_MATCH",
+    "kaironPublicHead": "3a084cd3945786b7edce521920916f070343c1c6",
+    "newPublicChangesSinceCandidate": 0
+  },
+  "backup": "backup/lyvra-pre-lyvkai-assembly-20261211-e47f7e1"
+}
