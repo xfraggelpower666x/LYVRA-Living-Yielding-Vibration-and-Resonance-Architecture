@@ -320,7 +320,8 @@
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/DUAL_RELEASE_RECEIPT_20261205.json": "7fb05532ce5be6d7ef142a9774f44d52c1d33d33",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/NATIVE_SOURCE_BACKUP_HANDOFF.json": "dd4a0bb3e5a3e35d7a2cf7f7bed784c62ddb52c9",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_106_SCOPED_RELEASE_BINDING_20261211.json": "1435a8940149365c31b5a4306e43382309431915",
-    "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049"
+    "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049",
+    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451"
   },
   "validation_rule": "DIRECT_READ_SHA_MUST_MATCH_REGISTRY_AND_POINTER_EPOCH",
   "stale_policy": "MISMATCH_NE_CURRENT",
@@ -2904,5 +2905,19 @@
     "source_commit": "5af1f1c8c494d092f3aa1ab4e28e86577d4a55b7",
     "production_runtime_promotion": false,
     "independent_host": "OPEN"
+  },
+  "lyvkai_107_scoped_release_binding_20261216": {
+    "status": "SCOPED_RELEASE_EVIDENCE_VERIFIED",
+    "version": "1.0.7",
+    "release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451"
+    },
+    "source_commit": "291813748187e28d8687edd4ec9585f05cfcfa35",
+    "host": "OPEN",
+    "workspace_runtime": "PENDING",
+    "production_runtime_promotion": false,
+    "registered_carrier_count": 316,
+    "other_carriers_not_rehashed": true
   }
 }
