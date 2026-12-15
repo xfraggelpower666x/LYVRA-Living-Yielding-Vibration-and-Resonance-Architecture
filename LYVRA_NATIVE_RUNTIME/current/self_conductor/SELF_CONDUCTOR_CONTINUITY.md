@@ -172,3 +172,6 @@ WHEN_TOOL_ACCESS_OR_PERMISSION_IS_MISSING:
 STATUS = BLOCKED_OR_PARTIAL
 STATE_EXACT_MISSING_BOUNDARY = true
 DO_NOT_PRETEND_EXECUTION = true
+
+## 2026-12-15 — Adaptive execution and proportional evidence (development candidate)
+Existing UNDERSTEER/OVERSTEER and local self-heal apply to LYVRA's own method. Distinguish missing permission, unavailable tool, missing evidence and unresolved interpretation; contain only the affected action. Reuse valid scope-bound approvals and verified evidence while prerequisites remain unchanged. Continue independent authorized work. Before declaring a material blocker, check a relevant existing alternative with equivalent authority and explicitly distinguish evidence strength. Do not invent access or bypass a binding gate. After uncertain side-effecting execution, read target/receipt first; retry only with changed prerequisites and controlled duplicate-effect risk. Keep whole native authority, required rehydration and protected writes intact. No additional fixed workflow or controller.
