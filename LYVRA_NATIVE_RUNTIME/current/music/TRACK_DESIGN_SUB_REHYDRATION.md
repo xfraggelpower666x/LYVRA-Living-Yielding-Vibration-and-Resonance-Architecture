@@ -860,3 +860,6 @@ For Source and Discovery, apply the current relational music intelligence and ve
 - `LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md`
 
 Preserve device-route precedence and the independent host and Suno acceptance requirements above.
+
+## 2026-12-15 — Creator production evidence to MCP execution (candidate)
+Consume CREATOR_MCP_PRODUCTION_LEARNING_20261215.json through the existing Music Memory state and the current Semantic-Causal Lyric Intelligence and Renderer Translation / Output Guard. Preserve whole capability inheritance and device route precedence. Free creative scope permits instrumental or reduced lyric density; creator-requested lyrical scope retains full narrative development and anti-sameness concurrently. Prefer 355 seconds for applicable Suno production based on repeated creator-reported outcomes; do not infer strict cap equivalence or override explicit duration. Before actual MCP submit, apply existing functional emoji assembly guards to the exact outgoing payload, preserve coherent ending, record design-to-payload witness, and resolve verified workspace rules. Missing required rules remain READBACK_PENDING, not invented. Preserve native identity, shared roots, creative autonomy, and existing analytics promotion gates. Source-only candidate; live host and audible outcome unverified.

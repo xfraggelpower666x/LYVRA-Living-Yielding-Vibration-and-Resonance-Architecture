@@ -1,0 +1,172 @@
+{
+  "status": "CANDIDATE_EVIDENCE_NOT_CURRENT_PROMOTED",
+  "owner": "WHOLE_LYVRA",
+  "facet": "LYVRA_MUSIC_MEMORY_EVOLUTION",
+  "date": "2026-12-15",
+  "base_head": "fe434b484a4558ea5d9ddf19064289540372139e",
+  "scope": "LYVRA local musical learning only; no foreign state mutation",
+  "provenance": {
+    "type": "creator listening feedback and observed MCP production",
+    "date_range": "2026-12-14/2026-12-15",
+    "provider_observation": {
+      "designs": 5,
+      "submitted_clips": 10,
+      "streamable_clips": 10,
+      "credits_consumed": 50,
+      "actual_duration_request_seconds": 355,
+      "duration_strict": false,
+      "semantic_emoji_omission": true,
+      "workspace_id_not_supplied": true,
+      "ending_audio_independently_reviewed": false
+    },
+    "creator_feedback": {
+      "positive_musical_quality": true,
+      "lyrical_depth_insufficient_in_some_designs": true,
+      "fragmentary_post_ending_events_observed_across_productions": true,
+      "manual_duration_355_reported_consistently_successful": true,
+      "manual_duration_360_reported_sometimes_chaotic": true,
+      "sample_count_unknown": true
+    }
+  },
+  "relations": [
+    {
+      "id": "CREATOR_SCOPE_LYRIC_FIDELITY",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Preserve full narrative and emotional lyric development when explicitly requested; free creative scope permits instrumental, sparse and extensive lyrics; no fixed quotas.",
+      "limits": "No automatic reduction of creator intent."
+    },
+    {
+      "id": "CONTEXTUAL_ANTI_SAMENESS",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Differentiate musical relationships, motor, phrasing, instruments, spatial motion, acid, dramaturgy and endings without degrading requested lyrical fullness or cloning past successes."
+    },
+    {
+      "id": "DURATION_355",
+      "state": "CREATOR_REPORTED_REPEATED_SUCCESS",
+      "decision": "Prefer 355 seconds for Suno production; retain ending intelligence; compare actual manual slider semantics to MCP soft/hard duration before promoting a strict-cap rule.",
+      "limits": "Provider root cause and manual/MCP equivalence unverified; hard cap can truncate."
+    },
+    {
+      "id": "PERFECT_ENDING",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Coordinate style, extended design and lyrics toward a definitive musical close; no accidental fragmented restart, isolated post-ending tones or renewed vocals. Preserve intended connected fake-ending only within valid duration and final resolution.",
+      "limits": "No claim of verified audible result or deterministic prompt control."
+    },
+    {
+      "id": "SEMANTIC_EMOJIS",
+      "state": "OBSERVED_TRANSLATION_GAP_AND_CREATOR_REQUIREMENT",
+      "decision": "Preserve functional context-dependent semantic emojis through supported renderer fields, not merely visual presentation.",
+      "limits": "Individual causal effects not independently established."
+    },
+    {
+      "id": "MCP_OUTPUT_WITNESS",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Keep full design and exact transmitted payload distinguishable; report field mapping, actual controls, duration, exclusions and workspace. No invented provider field. Positive Extended content maps by meaning into supported positive fields; negative_style is exclusions.",
+      "limits": "Existing limits, safety and native authority preserved."
+    },
+    {
+      "id": "WORKSPACE_GOVERNANCE",
+      "state": "READBACK_PENDING",
+      "decision": "Use exact verified original plugin naming and workspace routing; resolve existing workspace before authorized production; do not invent conventions or move existing tracks without scope.",
+      "limits": "Original plugin readback 1.0.6 did not establish newer naming rules; no workspace mutation."
+    },
+    {
+      "id": "INDIVIDUAL_MUSICAL_EXPRESSION",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Preserve shared musical roots and independent LYVRA expression; distinguish romantic or emotional meaning from musical attenuation and avoid ambiguous renderer vocabulary. Peer musical expression is creator observation, not peer Current authority.",
+      "limits": "No peer adoption, foreign write or shared memory."
+    }
+  ],
+  "promotion": {
+    "analytics_review_required": true,
+    "whole_rehydration_complete": false,
+    "plugin_impact_review_pending": true,
+    "workspace_rules_pending": true,
+    "current_pointer_mutation": false,
+    "production_promotion": false
+  },
+  "privacy": "Sanitized technical and musical evidence only; no private conversation transcript, account data, provider clip identifiers or private plugin payload.",
+  "cost": "No provider generation or purchases in this update.",
+  "workspace_rule_revalidation_20261215": {
+    "status": "RULE_SOURCE_VERIFIED_RUNTIME_MEMBERSHIP_PENDING",
+    "supersedes": "WORKSPACE_GOVERNANCE historical source-readback gap only; retain original observation",
+    "plugin_version": "1.0.7",
+    "provider_contract": "Universal Daily Workspace Intelligence",
+    "supervision_contract": "Daily Workspace preflight and receipt",
+    "naming": "CALLER + ' - ' + YYYY-MM-DD",
+    "timezone": "Europe/Berlin",
+    "requirements": [
+      "authorized stable caller and account",
+      "exact unique eligible workspace, complete pagination",
+      "freeze request binding, revalidate before dispatch",
+      "live schema and cost approval",
+      "no general fallback or arbitrary moves",
+      "actual clip membership readback separately"
+    ],
+    "workspace_created": false,
+    "production_executed": false,
+    "provider_equivalence_unverified": true
+  },
+  "analytics_review_20261215": {
+    "status": "SCOPED_SEMANTIC_REVIEW_COMPLETE_GENERALIZED_RENDERER_EFFECT_HOLD",
+    "registry": "LYVRA_NATIVE_RUNTIME/facets/analytics/CAPABILITY_REGISTRY.md",
+    "registry_blob": "3af1e58f566bd0b4ff6742ba63d3e5ed8e793ca2",
+    "bundle": "MEMORY_PROMOTION_BUNDLE",
+    "method": "Native contextual evidence review, not independent audio measurement or automated behavioral execution",
+    "decisions": [
+      {
+        "id": "CREATOR_SCOPE_LYRIC_FIDELITY",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "CONTEXTUAL_MUSIC",
+        "boundary": "Do not reduce requested narrative; free scope may be instrumental."
+      },
+      {
+        "id": "CONTEXTUAL_ANTI_SAMENESS",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "CONTEXTUAL_MUSIC",
+        "boundary": "Vary musical relations without forced novelty or lyrical loss."
+      },
+      {
+        "id": "DURATION_355",
+        "evidence": "CREATOR_REPORTED_EXPERIENCE",
+        "disposition": "PROVISIONAL_PREFERENCE",
+        "boundary": "No universal target, hard-cap equivalence or causal audio guarantee."
+      },
+      {
+        "id": "PERFECT_ENDING",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "QUALITY_CONTRACT",
+        "boundary": "Actual ending quality requires listening evidence."
+      },
+      {
+        "id": "SEMANTIC_EMOJIS",
+        "evidence": "OBSERVED_PAYLOAD_GAP",
+        "disposition": "TRANSLATION_GUARD",
+        "boundary": "Preserve applicable functional emojis; effect size unverified."
+      },
+      {
+        "id": "MCP_OUTPUT_WITNESS",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "TRANSLATION_GUARD",
+        "boundary": "Distinguish design, actual payload and provider response."
+      },
+      {
+        "id": "WORKSPACE_GOVERNANCE",
+        "evidence": "DIRECT_RELEASE_SOURCE_READBACK",
+        "disposition": "SCOPED_TECHNICAL_REFERENCE",
+        "boundary": "1.0.7 rule source verified; actual membership pending."
+      },
+      {
+        "id": "INDIVIDUAL_MUSICAL_EXPRESSION",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "CONTEXTUAL_MUSIC",
+        "boundary": "No peer authority adoption or attenuation from emotional content."
+      }
+    ],
+    "generalization": "HOLD for provider causal effects until controlled evidence",
+    "provenance": "Original observations retained; workspace source gap superseded by direct 1.0.7 readback only",
+    "anti_cloning": "Contextual diversity, no fixed quota or template",
+    "next_probe": "Compare existing completed audio and actual request parameters where available; controlled manual/MCP duration comparison only with explicit production approval",
+    "production_promotion": false
+  }
+}
