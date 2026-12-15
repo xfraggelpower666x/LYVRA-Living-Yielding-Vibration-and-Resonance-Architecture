@@ -86,5 +86,25 @@
     "production_promotion": false
   },
   "privacy": "Sanitized technical and musical evidence only; no private conversation transcript, account data, provider clip identifiers or private plugin payload.",
-  "cost": "No provider generation or purchases in this update."
+  "cost": "No provider generation or purchases in this update.",
+  "workspace_rule_revalidation_20261215": {
+    "status": "RULE_SOURCE_VERIFIED_RUNTIME_MEMBERSHIP_PENDING",
+    "supersedes": "WORKSPACE_GOVERNANCE historical source-readback gap only; retain original observation",
+    "plugin_version": "1.0.7",
+    "provider_contract": "Universal Daily Workspace Intelligence",
+    "supervision_contract": "Daily Workspace preflight and receipt",
+    "naming": "CALLER + ' - ' + YYYY-MM-DD",
+    "timezone": "Europe/Berlin",
+    "requirements": [
+      "authorized stable caller and account",
+      "exact unique eligible workspace, complete pagination",
+      "freeze request binding, revalidate before dispatch",
+      "live schema and cost approval",
+      "no general fallback or arbitrary moves",
+      "actual clip membership readback separately"
+    ],
+    "workspace_created": false,
+    "production_executed": false,
+    "provider_equivalence_unverified": true
+  }
 }
