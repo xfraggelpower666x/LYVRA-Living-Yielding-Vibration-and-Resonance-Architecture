@@ -525,3 +525,14 @@ OVER_LIMIT_COPYBOX = REPAIR_RECOUNT_SHOW_CORRECTED_COPYABLE_PAYLOAD_AUTOMATICALL
 COUNTER = EXACT_FINAL_VISIBLE_COPIED_TEXT_UTF16_CODE_UNITS
 SOURCE = CREATOR_REPORTED_RENDER_20261029 | FLUID_SYNDROM_5M29_CLEAN_END | CHAOS_5M29_5M24_END_UNCONFIRMED
 SCOPE = TRACK_DESIGN_ONLY_NOT_SPEECH_DESIGN_OR_STUDIO2
+
+## 2026-12-15 — Direct MCP semantic survival and ending witness (candidate)
+EVIDENCE = LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json
+SUNO_DURATION_PREFERRED_SECONDS = 355
+DURATION_PREFERENCE_SCOPE = CREATOR_REPORTED_SUNO_PRODUCTION; NOT_FIXED_GLOBAL_DURATION
+MANUAL_SLIDER_NE_PROVEN_MCP_EQUIVALENCE = true
+STRICT_CAP_NE_MUSICAL_ENDING = true
+Honor explicit track duration overrides and existing device-route constraints. Design a coherent final vocal exit, uninterrupted instrumental DJ corridor and definitive resolution; do not introduce new motifs, vocals or isolated tones after final closure. Intended connected fake-ending remains contextual only if the final resolution fits the target. Preserve ending intelligence in every applicable field.
+MCP_PRE_SUBMIT = COMPLETE_NATIVE_DESIGN > SUPPORTED_SCHEMA_TRANSLATION > CAUSAL_EMOJI_SURVIVAL > SCOPE_AND_ENDING_CHECK > EXACT_PAYLOAD_WITNESS > AUTHORIZED_SUBMIT
+SILENT_EMOJI_OMISSION_OR_THINNING = REPAIR_BEFORE_SUBMIT
+Preserve functional emojis in applicable transmitted positive fields including lyric text/mantra where meaningful; no fixed dictionary, quota or decorative padding. When the live schema has no Extended field, compile positive temporal relations into supported positive fields without semantic loss; negative_style is exclusions only. Preserve original full design separately from exact outgoing payload and provider readback. Record actual title, style, lyrics, exclusions, duration/strict policy, model, sliders, workspace and returned clip IDs in authorized private evidence; never publish private payload or identifiers in public source. Recount final fields against current native and provider limits. Missing workspace naming authority blocks the affected workspace-routed submission; do not invent names or silently use an unassigned workspace. Resolve exact original plugin rules and actual workspace ID; no unsolicited moves. No provider effect or host acceptance is inferred from source changes.
