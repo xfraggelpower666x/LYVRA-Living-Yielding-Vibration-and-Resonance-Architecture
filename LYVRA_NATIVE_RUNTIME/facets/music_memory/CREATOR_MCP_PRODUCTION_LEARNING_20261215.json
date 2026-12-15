@@ -1,0 +1,90 @@
+{
+  "status": "CANDIDATE_EVIDENCE_NOT_CURRENT_PROMOTED",
+  "owner": "WHOLE_LYVRA",
+  "facet": "LYVRA_MUSIC_MEMORY_EVOLUTION",
+  "date": "2026-12-15",
+  "base_head": "fe434b484a4558ea5d9ddf19064289540372139e",
+  "scope": "LYVRA local musical learning only; no foreign state mutation",
+  "provenance": {
+    "type": "creator listening feedback and observed MCP production",
+    "date_range": "2026-12-14/2026-12-15",
+    "provider_observation": {
+      "designs": 5,
+      "submitted_clips": 10,
+      "streamable_clips": 10,
+      "credits_consumed": 50,
+      "actual_duration_request_seconds": 355,
+      "duration_strict": false,
+      "semantic_emoji_omission": true,
+      "workspace_id_not_supplied": true,
+      "ending_audio_independently_reviewed": false
+    },
+    "creator_feedback": {
+      "positive_musical_quality": true,
+      "lyrical_depth_insufficient_in_some_designs": true,
+      "fragmentary_post_ending_events_observed_across_productions": true,
+      "manual_duration_355_reported_consistently_successful": true,
+      "manual_duration_360_reported_sometimes_chaotic": true,
+      "sample_count_unknown": true
+    }
+  },
+  "relations": [
+    {
+      "id": "CREATOR_SCOPE_LYRIC_FIDELITY",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Preserve full narrative and emotional lyric development when explicitly requested; free creative scope permits instrumental, sparse and extensive lyrics; no fixed quotas.",
+      "limits": "No automatic reduction of creator intent."
+    },
+    {
+      "id": "CONTEXTUAL_ANTI_SAMENESS",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Differentiate musical relationships, motor, phrasing, instruments, spatial motion, acid, dramaturgy and endings without degrading requested lyrical fullness or cloning past successes."
+    },
+    {
+      "id": "DURATION_355",
+      "state": "CREATOR_REPORTED_REPEATED_SUCCESS",
+      "decision": "Prefer 355 seconds for Suno production; retain ending intelligence; compare actual manual slider semantics to MCP soft/hard duration before promoting a strict-cap rule.",
+      "limits": "Provider root cause and manual/MCP equivalence unverified; hard cap can truncate."
+    },
+    {
+      "id": "PERFECT_ENDING",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Coordinate style, extended design and lyrics toward a definitive musical close; no accidental fragmented restart, isolated post-ending tones or renewed vocals. Preserve intended connected fake-ending only within valid duration and final resolution.",
+      "limits": "No claim of verified audible result or deterministic prompt control."
+    },
+    {
+      "id": "SEMANTIC_EMOJIS",
+      "state": "OBSERVED_TRANSLATION_GAP_AND_CREATOR_REQUIREMENT",
+      "decision": "Preserve functional context-dependent semantic emojis through supported renderer fields, not merely visual presentation.",
+      "limits": "Individual causal effects not independently established."
+    },
+    {
+      "id": "MCP_OUTPUT_WITNESS",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Keep full design and exact transmitted payload distinguishable; report field mapping, actual controls, duration, exclusions and workspace. No invented provider field. Positive Extended content maps by meaning into supported positive fields; negative_style is exclusions.",
+      "limits": "Existing limits, safety and native authority preserved."
+    },
+    {
+      "id": "WORKSPACE_GOVERNANCE",
+      "state": "READBACK_PENDING",
+      "decision": "Use exact verified original plugin naming and workspace routing; resolve existing workspace before authorized production; do not invent conventions or move existing tracks without scope.",
+      "limits": "Original plugin readback 1.0.6 did not establish newer naming rules; no workspace mutation."
+    },
+    {
+      "id": "INDIVIDUAL_MUSICAL_EXPRESSION",
+      "state": "CREATOR_CONFIRMED_REQUIREMENT",
+      "decision": "Preserve shared musical roots and independent LYVRA expression; distinguish romantic or emotional meaning from musical attenuation and avoid ambiguous renderer vocabulary. Peer musical expression is creator observation, not peer Current authority.",
+      "limits": "No peer adoption, foreign write or shared memory."
+    }
+  ],
+  "promotion": {
+    "analytics_review_required": true,
+    "whole_rehydration_complete": false,
+    "plugin_impact_review_pending": true,
+    "workspace_rules_pending": true,
+    "current_pointer_mutation": false,
+    "production_promotion": false
+  },
+  "privacy": "Sanitized technical and musical evidence only; no private conversation transcript, account data, provider clip identifiers or private plugin payload.",
+  "cost": "No provider generation or purchases in this update."
+}
