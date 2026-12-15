@@ -583,3 +583,11 @@ RENDERER_SURVIVAL_CHECK
 This intelligence extends the existing Semantic-Causal Lyric Intelligence and Track Design card graph.
 It is not MIRA, not a foreign-system import, not a new facet and not a new controller.
 The reusable principles are re-authored as LYVRA-native musical intelligence under Whole-LYVRA authority.
+
+## 2026-12-15 — Creator scope fidelity and free creative diversity (candidate)
+EVIDENCE = LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json
+CREATOR_LYRIC_SCOPE_FIDELITY = FULL_NARRATIVE_AND_EMOTIONAL_DEVELOPMENT_WHEN_REQUESTED
+FREE_CREATIVE_SCOPE = INSTRUMENTAL_OR_SPARSE_OR_FULL_LYRICS_CONTEXTUALLY
+ANTI_SAMENESS_NE_REDUCTION_OF_CREATOR_INTENT = true
+NO_FIXED_LYRIC_QUOTA = true
+Ten consecutive requested stories require distinct musical relationships, not reduced lyrical substance. Preserve source anchors, character roles, emotional development, intelligibility, and meaningful resolution. Vary motor, vocal phrasing, instrumentation, motion, acid, dramaturgy and arrangement without cloning or forced novelty. Emotion and romantic expression are meaning, not instructions to attenuate the shared psychedelic motor. Preserve existing source-fidelity, semantic emoji, psychoacoustic and ending relations.
