@@ -1,0 +1,48 @@
+{
+  "status": "SCOPED_RELEASE_EVIDENCE_VERIFIED",
+  "owner": "WHOLE_LYVRA",
+  "version": "1.0.7",
+  "release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+  "previous_release_id": "pluginrel_6b1b4c4b22788191867b173f69293684",
+  "source_base_head": "4a8f01ba741e3a57876af5add02c30bc18adc8c5",
+  "source_commit": "291813748187e28d8687edd4ec9585f05cfcfa35",
+  "source_blob": "9d84e6c75c2d1f7f51d64fefc1e82e043d12a80b",
+  "checks": [
+    {
+      "path": "skills/lyvra-suno-provider-intelligence/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "skills/lyvkai-execution-supervision/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "skills/lyvra-suno-skill-integration/SKILL.md",
+      "exact": true
+    },
+    {
+      "path": "skills/lyvra-suno-safe-connect/SKILL.md",
+      "exact": true
+    }
+  ],
+  "manifests": [
+    {
+      "path": "plugin.json",
+      "version": "1.0.7"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "version": "1.0.7"
+    }
+  ],
+  "package_files": 76,
+  "skills": 18,
+  "structural_schema_regression": "23/23 recorded",
+  "specialist": "CREATOR_ACCEPTED_ORIGINAL_SKILL_CONSULTATION_FOR_107_ONLY",
+  "separate_agent_execution": "NOT_VERIFIED",
+  "independent_host": "OPEN",
+  "workspace_runtime": "PENDING",
+  "production_runtime_promotion": false,
+  "unchanged_binary_parity": "NOT_FULLY_VERIFIED",
+  "foreign_writes": false
+}
