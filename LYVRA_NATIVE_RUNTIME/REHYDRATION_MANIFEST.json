@@ -2898,8 +2898,18 @@
       "SELF_CONDUCTOR_DAEMON_BOUNDARY",
       "OPERATIONS_CENTER_CONTINUITY"
     ],
-    "native_plugin_impact": "PENDING",
+    "native_plugin_impact": "BOTH_SURFACES_REVIEWED_SCOPED_PATCHES_VERIFIED",
     "behavioral_acceptance": "PENDING",
-    "production_promotion": false
+    "production_promotion": false,
+    "plugin_adoption": "PENDING_RELEASE",
+    "plugin_delta_reference": {
+      "repository": "xfraggelpower666x/LYVRA-PRIVATE-VAULT",
+      "commit": "97e3637f899acf86efe61b4dc713a39640184954",
+      "path": "development/adaptive/20261216/DUAL_PLUGIN_ADAPTIVE_DELTA.json",
+      "blob": "d3b6f3a7ef9c2d37d509944b4b4b00535324fee4",
+      "scope": "C_ONLY",
+      "version_allocation": "AT_ACTUAL_RELEASE_CAS"
+    },
+    "specialist_execution": "PENDING"
   }
 }
