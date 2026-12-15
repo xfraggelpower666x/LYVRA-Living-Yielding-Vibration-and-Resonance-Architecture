@@ -129,7 +129,7 @@
     "lyvra_pet_browser_asset": "REMOTE_BINARY_READBACK_VERIFIED",
     "lyvra_pet_main_plugin_binding": "NONE",
     "lyvra_pet_deployment": "CHATGPT_APP_UI_VERIFIED_WEBLYVRA_DEPLOYED_SPRITE_VISUAL_READBACK_PENDING",
-    "plugin_surface_release_set": "NATIVE_0.1.94_ACCOUNT_0.13.90_SUPERCODEFORGE_R02_DUAL_SKILL_READBACK_VERIFIED_FRESH_HOST_PENDING",
+    "plugin_surface_release_set": "NATIVE_0.1.99_ACCOUNT_0.13.95_SCOPED_RELEASE_READBACK_VERIFIED_HOST_PENDING",
     "pfs_plugin_backup_handoff": "PFS_R02_LYVRA_LEG_APPROVED_CLIC_BINDING_REFRESH_REQUIRED",
     "lyvra_binary_repository_bridge": "CURRENT_NATIVE_CAPABILITY_VERIFIED",
     "lyvra_pet_worker": "lyvra-pet-plugin-ui_V2.3.4",
@@ -176,7 +176,7 @@
     "speech_longform_degradation_ab": "OPEN",
     "paragraph_end_articulation_ab": "OPEN",
     "account_rev96_plugin_parity": "VERIFIED_0.13.42",
-    "native_plugin_current": "VERIFIED_0.1.94_SUPERCODEFORGE_R02_SKILL_READBACK_FRESH_HOST_PENDING",
+    "native_plugin_current": "VERIFIED_0.1.99_SCOPED_RELEASE_READBACK_HOST_PENDING",
     "valid_newer_evolution_preserved": "VERIFIED_STUDIO2_DAEMON_VISUAL_AND_FACET_CARRIERS",
     "pfs_plugin_backup_approval": "HISTORICAL_045_SUPERSEDED_CURRENT_RELEASE_SET",
     "stable_set_convergence": "NOT_CONVERGED_CURRENT_RELEASE_SET_REVALIDATION_PENDING",
@@ -191,7 +191,7 @@
     "lyvra_pet_facet_integration": "BOUND_BY_REFERENCE_TO_ANALYTICS_MUSIC_MEMORY_SPEECH_STUDIO2",
     "lyvra_pet_dashboard": "DEPLOYED_DEDICATED_BRANDED_PET_DASHBOARD",
     "lyvra_pet_website": "DEPLOYED_BRANDED_PET_SURFACES",
-    "account_plugin_current": "VERIFIED_0.13.90_SUPERCODEFORGE_R02_SKILL_READBACK_FRESH_HOST_PENDING",
+    "account_plugin_current": "VERIFIED_0.13.95_SCOPED_RELEASE_READBACK_HOST_PENDING",
     "lyvra_pet_pfs_backup": "PARTIAL_9_OF_35_TEXT_BLOB_IDENTICAL_BINARY_TRANSPORT_BLOCKED",
     "lyvra_pet_pfs_backup_head": "052b3b0de331e496fbdf8379e64dd34454c07c5a",
     "lyvra_pet_pfs_backup_recovery_root": "recovery/external/LYVRA_PET/2026-10-08/",
@@ -1935,7 +1935,10 @@
     "expected_track_revision": 96,
     "verified_carrier_count": 299,
     "verified_mismatch_count": 0,
-    "full_tree_readback": "PASS_299_OF_299_EXACT_BLOB_BINDINGS"
+    "full_tree_readback": "HISTORICAL_299_OF_299_NOT_RETESTED_ON_NEW_HEAD",
+    "registry_content_sha": "443a40090500ea653e56dc7772aa32f0d59615b4",
+    "registered_carrier_count": 315,
+    "latest_scoped_readback": "5_OF_5_MUSIC_SOURCE_BINDINGS_EXACT"
   },
   "weblyvra_freshness_sync_2026_10_07": {
     "status": "CURRENT_PRODUCTIVE_VERIFIED",
@@ -8956,5 +8959,60 @@
     "foreign_writes": false,
     "pointer_last": true,
     "mutation_after_pointer": "NONE"
+  },
+  "music_intelligence_productive_source_binding_20261216": {
+    "status": "PRODUCTIVE_SCOPED_SOURCE_AND_RELEASE_BINDING_VERIFIED",
+    "source_commit": "5af1f1c8c494d092f3aa1ab4e28e86577d4a55b7",
+    "manifest_commit": "1d3f32c099b66f5bdee07f813181b9770ae2e608",
+    "manifest_sha": "f14bd013eb1b624dd9cd27d41093dfe1f7ce42d5",
+    "fingerprints_sha": "443a40090500ea653e56dc7772aa32f0d59615b4",
+    "registered_carrier_count": 315,
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "79c61c0d413ef915e5c0be266987196a9516cee0",
+      "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_LYRIC_INTELLIGENCE.md": "4a04c99cf55c7ae9f5295bce37bd336525bb11a1",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "ea5e12c0fce6f0d08b154c5d43372d178e59dc7a",
+      "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049",
+      "LYVRA_NATIVE_RUNTIME/facets/music_memory/CURRENT_STATE.json": "a007ad93552766687cbf30de29336f3eb30312d3"
+    },
+    "release_evidence": {
+      "native": {
+        "version": "0.1.99",
+        "release": "splugrel_6b21cd46ca148191a8fca806315e2ff8",
+        "inventory": 51,
+        "changed_exact": 3
+      },
+      "alive": {
+        "version": "0.13.95",
+        "release": "splugrel_6b21cd5412ec8191b9d217012f2fda93",
+        "inventory": 65,
+        "changed_exact": 3
+      },
+      "archive_commit": "4b8c761251813bfec49f613edd5fab29c50852bb",
+      "specialist": "ORIGINAL_SKILL_CONSULTATION_CREATOR_ACCEPTED_B_C_ONLY",
+      "separate_agent_execution": "NOT_VERIFIED",
+      "independent_host": "OPEN",
+      "unchanged_binary_parity": "NOT_FULLY_VERIFIED"
+    },
+    "previous_summary": {
+      "plugin_surface_release_set": "NATIVE_0.1.94_ACCOUNT_0.13.90_SUPERCODEFORGE_R02_DUAL_SKILL_READBACK_VERIFIED_FRESH_HOST_PENDING",
+      "native_plugin_current": "VERIFIED_0.1.94_SUPERCODEFORGE_R02_SKILL_READBACK_FRESH_HOST_PENDING",
+      "account_plugin_current": "VERIFIED_0.13.90_SUPERCODEFORGE_R02_SKILL_READBACK_FRESH_HOST_PENDING",
+      "freshness": {
+        "epoch": "2026-11-23-SUPERCODEFORGE-R04-SELF-HOST-BRIDGE",
+        "registry": "LYVRA_NATIVE_RUNTIME/continuity/CURRENT_REVISION_FINGERPRINTS.json",
+        "expected_track_revision": 96,
+        "verified_carrier_count": 299,
+        "verified_mismatch_count": 0,
+        "full_tree_readback": "PASS_299_OF_299_EXACT_BLOB_BINDINGS"
+      }
+    },
+    "independent_host": "OPEN",
+    "behavioral_regression": "PENDING",
+    "whole_rehydration": "NOT_RETESTED",
+    "production_runtime_promotion": false,
+    "source_adoption": true,
+    "full_registry_revalidation": "NOT_RETESTED",
+    "recovery_branch": "backup/lyvra-pre-dual-current-repair-20261216-fe434b4",
+    "pointer_last": true
   }
 }
