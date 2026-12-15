@@ -1936,9 +1936,9 @@
     "verified_carrier_count": 299,
     "verified_mismatch_count": 0,
     "full_tree_readback": "HISTORICAL_299_OF_299_NOT_RETESTED_ON_NEW_HEAD",
-    "registry_content_sha": "443a40090500ea653e56dc7772aa32f0d59615b4",
-    "registered_carrier_count": 315,
-    "latest_scoped_readback": "5_OF_5_MUSIC_SOURCE_BINDINGS_EXACT"
+    "registry_content_sha": "3165c1cec422c740b15481e941dad01a3dc93a80",
+    "registered_carrier_count": 316,
+    "latest_scoped_readback": "A_RELEASE_RECEIPT_EXACT_AND_B_5_OF_5_SOURCE_BINDINGS_EXACT"
   },
   "weblyvra_freshness_sync_2026_10_07": {
     "status": "CURRENT_PRODUCTIVE_VERIFIED",
@@ -9013,6 +9013,32 @@
     "source_adoption": true,
     "full_registry_revalidation": "NOT_RETESTED",
     "recovery_branch": "backup/lyvra-pre-dual-current-repair-20261216-fe434b4",
+    "pointer_last": true
+  },
+  "lyvkai_107_scoped_release_binding_20261216": {
+    "status": "PRODUCTIVE_SCOPED_RELEASE_BINDING_VERIFIED",
+    "version": "1.0.7",
+    "release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451"
+    },
+    "source_commit": "291813748187e28d8687edd4ec9585f05cfcfa35",
+    "host": "OPEN",
+    "workspace_runtime": "PENDING",
+    "production_runtime_promotion": false,
+    "fingerprint_registry_blob": "3165c1cec422c740b15481e941dad01a3dc93a80",
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true,
+    "manifest_sha": "32fcef9ed6ce862d49d5c4d0706de8df93fde21f",
+    "fingerprints_sha": "3165c1cec422c740b15481e941dad01a3dc93a80",
+    "registered_carrier_count": 316,
+    "release_content_readback": "4/4 EXACT SKILLS; 2/2 MANIFEST VERSIONS VERIFIED",
+    "package_files": 76,
+    "skills": 18,
+    "independent_host": "OPEN",
+    "whole_rehydration": "NOT_RETESTED",
+    "separate_agent_execution": "NOT_VERIFIED",
+    "recovery_branch": "backup/lyvra-pre-107-current-binding-20261216-4a8f01b",
     "pointer_last": true
   }
 }
