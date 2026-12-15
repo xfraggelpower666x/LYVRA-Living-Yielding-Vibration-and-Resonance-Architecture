@@ -248,3 +248,6 @@ MONITOR_MANDATORY = TRUE
 OPERATIONS_CENTER_NE_CONTROLLER = TRUE
 NO_FAKE_COMPLETENESS = TRUE
 NO_FORCED_ALL_PROJECTS_ACTIVE = TRUE
+
+## 2026-12-15 — Contextual outcome witness (development candidate)
+When relevant, expose the requested outcome, observed completion stage (artifact, requirements, target function, intended effect), actual evidence, bounded unresolved dependency and next executable action. Do not equate readback with functioning host or subjective creator acceptance. Reuse prior verified work if its assumptions remain valid. Show only decision-relevant detail; do not add mandatory panels or change existing menus. Local blockers remain scoped; independent completed work remains visible. Operations Center remains a projection without decision or mutation authority.
