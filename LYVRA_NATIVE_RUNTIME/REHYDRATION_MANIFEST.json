@@ -2898,9 +2898,28 @@
     "analytics": "SCOPED_REVIEW_COMPLETE_GENERALIZED_RENDERER_EFFECT_HOLD",
     "workspace_rule_source": "MCP_1_0_7_VERIFIED",
     "workspace_runtime": "PENDING",
-    "dual_plugin_impact_review": "COMPLETE_ALIGNMENT_PENDING",
+    "dual_plugin_impact_review": "COMPLETE_BOTH_RELEASES_PUBLISHED_AND_SCOPED_READBACK_VERIFIED",
     "behavioral_regression": "PENDING",
     "whole_rehydration": "NOT_RETESTED",
-    "production_promotion": false
+    "production_promotion": false,
+    "release_evidence": {
+      "native": {
+        "version": "0.1.99",
+        "release": "splugrel_6b21cd46ca148191a8fca806315e2ff8",
+        "inventory": 51,
+        "changed_exact": 3
+      },
+      "alive": {
+        "version": "0.13.95",
+        "release": "splugrel_6b21cd5412ec8191b9d217012f2fda93",
+        "inventory": 65,
+        "changed_exact": 3
+      },
+      "archive_commit": "4b8c761251813bfec49f613edd5fab29c50852bb",
+      "specialist": "ORIGINAL_SKILL_CONSULTATION_CREATOR_ACCEPTED_B_C_ONLY",
+      "separate_agent_execution": "NOT_VERIFIED",
+      "independent_host": "OPEN",
+      "unchanged_binary_parity": "NOT_FULLY_VERIFIED"
+    }
   }
 }
