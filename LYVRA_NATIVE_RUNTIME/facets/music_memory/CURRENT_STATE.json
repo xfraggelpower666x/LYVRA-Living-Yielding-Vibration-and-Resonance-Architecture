@@ -50,5 +50,14 @@
       "TRACK_MYCEL"
     ],
     "learning": "RELATIONAL_STATE_CHANGE"
+  },
+  "creator_mcp_production_learning_20261215": {
+    "status": "CANDIDATE_LINKED_NOT_PROMOTED",
+    "carrier": "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json",
+    "blob": "3d5909b563a5915bd888a558f0de71c1c3900370",
+    "relations": 8,
+    "analytics_review_pending": true,
+    "workspace_rules_pending": true,
+    "provider_equivalence_unverified": true
   }
 }
