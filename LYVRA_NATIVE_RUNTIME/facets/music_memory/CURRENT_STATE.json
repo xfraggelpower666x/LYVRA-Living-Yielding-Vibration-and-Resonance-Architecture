@@ -54,12 +54,15 @@
   "creator_mcp_production_learning_20261215": {
     "status": "CANDIDATE_LINKED_NOT_PROMOTED",
     "carrier": "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json",
-    "blob": "fb44f54310dce0901e549a8af2976fb7a6262234",
+    "blob": "b8fbe8eeae7307004da733db211e4400e977b049",
     "relations": 8,
-    "analytics_review_pending": true,
+    "analytics_review_pending": false,
     "workspace_rules_pending": false,
     "provider_equivalence_unverified": true,
     "workspace_rule_source_status": "VERIFIED_MCP_1_0_7",
-    "workspace_runtime_membership_pending": true
+    "workspace_runtime_membership_pending": true,
+    "analytics_review_status": "SCOPED_SEMANTIC_REVIEW_COMPLETE",
+    "generalized_renderer_effect_promotion": "HOLD",
+    "independent_audio_review_pending": true
   }
 }
