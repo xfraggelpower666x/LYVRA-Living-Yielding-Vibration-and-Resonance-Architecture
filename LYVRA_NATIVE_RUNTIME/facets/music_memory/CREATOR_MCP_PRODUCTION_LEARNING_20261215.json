@@ -106,5 +106,67 @@
     "workspace_created": false,
     "production_executed": false,
     "provider_equivalence_unverified": true
+  },
+  "analytics_review_20261215": {
+    "status": "SCOPED_SEMANTIC_REVIEW_COMPLETE_GENERALIZED_RENDERER_EFFECT_HOLD",
+    "registry": "LYVRA_NATIVE_RUNTIME/facets/analytics/CAPABILITY_REGISTRY.md",
+    "registry_blob": "3af1e58f566bd0b4ff6742ba63d3e5ed8e793ca2",
+    "bundle": "MEMORY_PROMOTION_BUNDLE",
+    "method": "Native contextual evidence review, not independent audio measurement or automated behavioral execution",
+    "decisions": [
+      {
+        "id": "CREATOR_SCOPE_LYRIC_FIDELITY",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "CONTEXTUAL_MUSIC",
+        "boundary": "Do not reduce requested narrative; free scope may be instrumental."
+      },
+      {
+        "id": "CONTEXTUAL_ANTI_SAMENESS",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "CONTEXTUAL_MUSIC",
+        "boundary": "Vary musical relations without forced novelty or lyrical loss."
+      },
+      {
+        "id": "DURATION_355",
+        "evidence": "CREATOR_REPORTED_EXPERIENCE",
+        "disposition": "PROVISIONAL_PREFERENCE",
+        "boundary": "No universal target, hard-cap equivalence or causal audio guarantee."
+      },
+      {
+        "id": "PERFECT_ENDING",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "QUALITY_CONTRACT",
+        "boundary": "Actual ending quality requires listening evidence."
+      },
+      {
+        "id": "SEMANTIC_EMOJIS",
+        "evidence": "OBSERVED_PAYLOAD_GAP",
+        "disposition": "TRANSLATION_GUARD",
+        "boundary": "Preserve applicable functional emojis; effect size unverified."
+      },
+      {
+        "id": "MCP_OUTPUT_WITNESS",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "TRANSLATION_GUARD",
+        "boundary": "Distinguish design, actual payload and provider response."
+      },
+      {
+        "id": "WORKSPACE_GOVERNANCE",
+        "evidence": "DIRECT_RELEASE_SOURCE_READBACK",
+        "disposition": "SCOPED_TECHNICAL_REFERENCE",
+        "boundary": "1.0.7 rule source verified; actual membership pending."
+      },
+      {
+        "id": "INDIVIDUAL_MUSICAL_EXPRESSION",
+        "evidence": "CREATOR_REQUIREMENT",
+        "disposition": "CONTEXTUAL_MUSIC",
+        "boundary": "No peer authority adoption or attenuation from emotional content."
+      }
+    ],
+    "generalization": "HOLD for provider causal effects until controlled evidence",
+    "provenance": "Original observations retained; workspace source gap superseded by direct 1.0.7 readback only",
+    "anti_cloning": "Contextual diversity, no fixed quota or template",
+    "next_probe": "Compare existing completed audio and actual request parameters where available; controlled manual/MCP duration comparison only with explicit production approval",
+    "production_promotion": false
   }
 }
