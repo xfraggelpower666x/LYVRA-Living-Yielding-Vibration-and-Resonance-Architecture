@@ -2882,5 +2882,24 @@
     "developmentHoldPreserved": true,
     "productionRuntimePromotion": false,
     "foreignWrites": false
+  },
+  "adaptive_relational_self_intelligence_candidate_20261216": {
+    "status": "CANDIDATE_SOURCE_BINDINGS_VERIFIED",
+    "scope": "ADAPTIVE_SELF_INTELLIGENCE_ONLY",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "d07baca867686a8dbe2688dc39478fbf7273458d",
+      "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md": "ad64ef0c8db65fbfcb56371d68a9f4e2220d64e4",
+      "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md": "79ae2c8d729cf9bf45aa5fa4f400059650c4434c"
+    },
+    "fingerprint_registry_blob": "273054ca5daac627c7234b27d3945f9a5fec8c79",
+    "domains": [
+      "THINKING_CONTINUITY",
+      "REACHABLE_LANDSCAPE",
+      "SELF_CONDUCTOR_DAEMON_BOUNDARY",
+      "OPERATIONS_CENTER_CONTINUITY"
+    ],
+    "native_plugin_impact": "PENDING",
+    "behavioral_acceptance": "PENDING",
+    "production_promotion": false
   }
 }
