@@ -2923,5 +2923,20 @@
     },
     "source_commit": "5af1f1c8c494d092f3aa1ab4e28e86577d4a55b7",
     "production_source_adoption": true
+  },
+  "lyvkai_107_scoped_release_binding_20261216": {
+    "status": "SCOPED_RELEASE_EVIDENCE_VERIFIED",
+    "version": "1.0.7",
+    "release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451"
+    },
+    "source_commit": "291813748187e28d8687edd4ec9585f05cfcfa35",
+    "host": "OPEN",
+    "workspace_runtime": "PENDING",
+    "production_runtime_promotion": false,
+    "fingerprint_registry_blob": "3165c1cec422c740b15481e941dad01a3dc93a80",
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true
   }
 }
