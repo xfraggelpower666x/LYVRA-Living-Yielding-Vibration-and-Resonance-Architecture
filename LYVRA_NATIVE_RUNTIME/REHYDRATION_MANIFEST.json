@@ -160,7 +160,8 @@
       "LYVRA_NATIVE_RUNTIME/facets/studio2/CREATOR_UI_EVIDENCE.md",
       "LYVRA_NATIVE_RUNTIME/facets/speech_design/SUB_REHYDRATION.md",
       "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_LYRIC_INTELLIGENCE.md",
-      "LYVRA_NATIVE_RUNTIME/current/music/LYRIC_SOURCE_INTELLIGENCE_EVOLUTION_REV96_2026-10-07.md"
+      "LYVRA_NATIVE_RUNTIME/current/music/LYRIC_SOURCE_INTELLIGENCE_EVOLUTION_REV96_2026-10-07.md",
+      "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json"
     ],
     "NATIVE_SKILLS_AND_ADAPTERS": [
       "LYVRA_NATIVE_RUNTIME/current/skills/intelligent-ui/SKILL.md",
@@ -2882,5 +2883,24 @@
     "developmentHoldPreserved": true,
     "productionRuntimePromotion": false,
     "foreignWrites": false
+  },
+  "music_intelligence_candidate_20261215": {
+    "status": "CANDIDATE_SOURCE_BINDINGS_VERIFIED_PROMOTION_HOLD",
+    "scope": "MUSIC_INTELLIGENCE_ONLY",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "79c61c0d413ef915e5c0be266987196a9516cee0",
+      "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_LYRIC_INTELLIGENCE.md": "4a04c99cf55c7ae9f5295bce37bd336525bb11a1",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "ea5e12c0fce6f0d08b154c5d43372d178e59dc7a",
+      "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049",
+      "LYVRA_NATIVE_RUNTIME/facets/music_memory/CURRENT_STATE.json": "a007ad93552766687cbf30de29336f3eb30312d3"
+    },
+    "fingerprint_registry_blob": "1e2dac8bc9d91e3d5bbf76f275e1d92f43fc6aa9",
+    "analytics": "SCOPED_REVIEW_COMPLETE_GENERALIZED_RENDERER_EFFECT_HOLD",
+    "workspace_rule_source": "MCP_1_0_7_VERIFIED",
+    "workspace_runtime": "PENDING",
+    "dual_plugin_impact_review": "COMPLETE_ALIGNMENT_PENDING",
+    "behavioral_regression": "PENDING",
+    "whole_rehydration": "NOT_RETESTED",
+    "production_promotion": false
   }
 }
