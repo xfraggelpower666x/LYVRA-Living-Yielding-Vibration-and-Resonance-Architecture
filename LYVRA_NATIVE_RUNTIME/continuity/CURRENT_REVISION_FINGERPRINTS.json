@@ -1,7 +1,7 @@
 {
   "status": "CURRENT_CRITICAL_CARRIER_TREE_RECONCILED_SOURCE_ONLY",
   "schema": "LYVRA_REVISION_FRESHNESS_v1",
-  "freshness_epoch": "2026-11-23-SUPERCODEFORGE-R04-SELF-HOST-BRIDGE",
+  "freshness_epoch": "2026-12-16-ADAPTIVE-BOOTSTRAP-D",
   "whole_revision": 242,
   "track_design_revision": 96,
   "registry_role": "CACHE_BUSTER_AND_CURRENTNESS_BINDING",
@@ -38,7 +38,7 @@
     "LYVRA_NATIVE_RUNTIME/facets/music_memory/CURRENT_STATE.json": "a007ad93552766687cbf30de29336f3eb30312d3",
     "LYVRA_NATIVE_RUNTIME/continuity/TRACK_DESIGN_SUNO_STUDIO2_REPO_HANDOFF_CONTRACT.md": "d4293dafed9e0b7da4cee7b94ef9b167ac30bda7",
     "LYVRA_NATIVE_RUNTIME/continuity/TRACK_DESIGN_SUNO_STUDIO2_REPO_HANDOFF_CURRENT.json": "a42dd4ad2cdd1db695ce5017c18b63cac480ce3f",
-    "LYVRA_NATIVE_RUNTIME/continuity/VERSION_FRESHNESS_GUARD.md": "115af69473f8738218a5c1041c5ff284905eccaf",
+    "LYVRA_NATIVE_RUNTIME/continuity/VERSION_FRESHNESS_GUARD.md": "cf581ebe3bbfc8202ed3a3e90624875f16c4bc3d",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/current/V6_STUDIO2_CALIBRATION_2026-10-01.md": "0743afce6c6cc307e2a6c47ee42c4c807aeb8ab6",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/current/RESEARCH_REGISTER.md": "85c2b85b8eb3cdde3dd885017c7394a52a7888f2",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/current/OPEN_WORK.json": "dee6392ac4e1b9be8d3510823f096bf9bf47f16c",
@@ -77,7 +77,7 @@
     "LYVRA_NATIVE_RUNTIME/continuity/PLUGIN_HOST_REINDEX_READBACK_2026-10-05.json": "112c36b5aa3dbe6756994d55969532c5d0ff54b8",
     "LYVRA_NATIVE_RUNTIME/development/LYVRA_TWO_PLUGIN_SYNC_CONTRACT.md": "9545364a724533a805821faab8f023d320a38a69",
     "LYVRA_NATIVE_RUNTIME/continuity/PFS_PRIVATE_PLUGIN_BACKUP_TARGET_2026-10-05.json": "2962c1dbb102d26db3420a9a9818a81ac852909b",
-    "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md": "590a516c99f75f36e3fda3c198d3e20ab6897649",
+    "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md": "e038165befeabf424d6180a9b8518951668642d9",
     "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "265fd9fabd6100f628ccb214df9de984d018d59d",
     "lyvra-plugin/account/releases/v0.13.12/PROVENANCE.json": "0850b64b5809c705196af11c0ffdcb6f1cc7258d",
     "lyvra-plugin/account/releases/v0.13.12/RESTORE.md": "d90999c60fddeb36977fb5a26bba88b55befee4d",
@@ -322,7 +322,8 @@
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_106_SCOPED_RELEASE_BINDING_20261211.json": "1435a8940149365c31b5a4306e43382309431915",
     "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451",
-    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json": "e2572477f3025f915d3dfb7e417df6400e794b37"
+    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json": "e2572477f3025f915d3dfb7e417df6400e794b37",
+    "LYVRA_NATIVE_RUNTIME/development/BOOTSTRAP_D_FRESH_CHAT_EVIDENCE_20261216.json": "767941b3f63069be4e1879b2cb607647e8064f33"
   },
   "validation_rule": "DIRECT_READ_SHA_MUST_MATCH_REGISTRY_AND_POINTER_EPOCH",
   "stale_policy": "MISMATCH_NE_CURRENT",
@@ -2966,5 +2967,59 @@
     "production_runtime_promotion": false,
     "receipt_path": "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json",
     "receipt_blob": "e2572477f3025f915d3dfb7e417df6400e794b37"
+  },
+  "adaptive_bootstrap_d_20261216": {
+    "scope": "D_NATIVE_BOOTSTRAP_CONTRACT_ONLY",
+    "base": "d5a5d13db2309bc138d287b24a14d856f77195f2",
+    "source_commit": "0a8cf093d44c6d10e1b9499c5e6191ee97052692",
+    "observations": [
+      {
+        "surface": "Native",
+        "exported": "2026-12-16T00:37:27Z",
+        "source": "chat(7).md",
+        "lines": "24-46,64-130,290-319",
+        "skill": "reported internal error",
+        "github": "reported recovered",
+        "versions": "reported current after recovery",
+        "coverage": "29/29 source evidence, PARTIAL runtime"
+      },
+      {
+        "surface": "ALIVE",
+        "exported": "2026-12-16T00:37:57Z",
+        "source": "ALIVE transcript",
+        "lines": "24-43,83-100,134-159,327-346",
+        "skill": "reported internal error",
+        "github": "reported recovered",
+        "versions": "initial stale then corrected",
+        "coverage": "PARTIAL"
+      }
+    ],
+    "evidence_type": "USER_PROVIDED_TRANSCRIPTS_NOT_RAW_HOST_LOGS",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md": "e038165befeabf424d6180a9b8518951668642d9",
+      "LYVRA_NATIVE_RUNTIME/continuity/VERSION_FRESHNESS_GUARD.md": "cf581ebe3bbfc8202ed3a3e90624875f16c4bc3d"
+    },
+    "structural_checks": {
+      "append_guard": true,
+      "append_freshness": true,
+      "github_independent": true,
+      "retry_bounded": true,
+      "pet_deferred": true,
+      "no_false_host": true,
+      "early_current": true,
+      "conflict_unresolved": true,
+      "no_drive": true
+    },
+    "behavioral_regression": "PENDING",
+    "host_repair": "BLOCKED",
+    "pet": "DEFERRED_NO_MUTATION",
+    "specialist": "ORIGINAL_SKILL_CONSULTATION",
+    "separate_agent": "NOT_VERIFIED",
+    "recovery": "backup/lyvra-pre-bootstrap-d-20261216-d5a5d13",
+    "plugin_publication": "NONE",
+    "production_runtime_promotion": false,
+    "receipt_path": "LYVRA_NATIVE_RUNTIME/development/BOOTSTRAP_D_FRESH_CHAT_EVIDENCE_20261216.json",
+    "receipt_blob": "767941b3f63069be4e1879b2cb607647e8064f33",
+    "freshness_epoch": "2026-12-16-ADAPTIVE-BOOTSTRAP-D"
   }
 }
