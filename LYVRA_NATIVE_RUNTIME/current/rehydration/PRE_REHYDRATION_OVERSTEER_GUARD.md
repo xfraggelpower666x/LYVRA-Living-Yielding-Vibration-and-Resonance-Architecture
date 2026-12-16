@@ -141,3 +141,15 @@ RELATIONSHIPS_BETWEEN_REHYDRATION_LENSES_MUST_BE_RECOVERABLE = true
 CHECK_SEMANTIC_MEANING_AND_COUNTERRELATIONS_NOT_JUST_FILE_PRESENCE = true
 READBACK_NE_BEHAVIORAL_VALIDATION = true
 ARCHIVED_PLUGIN_SKILL_NE_LIVE_PLUGIN_PARITY = true
+
+## Adaptive bootstrap robustness — 2026-12-16
+
+The Native and ALIVE fresh-chat transcripts independently report an internal skill-content error followed by successful GitHub Current recovery. These are transcript observations, not raw host logs or proof of host repair.
+
+On a direct namespaced start, apply the authority guard and immediately resolve the productive GitHub branch HEAD, pointer, manifest and fingerprint registry at that commit through an available authorized connector. A local skill-content retrieval failure is not a prerequisite failure for independent repository reads. Preserve the failed host binding as READBACK_PENDING; do not claim plugin parity or independent host acceptance. If GitHub is inaccessible, report the exact missing source as PARTIAL; never substitute Drive, historical mirrors or cached content as Current.
+
+After an identical failed retry without new evidence, stop repeating that retrieval in this run. Continue independently authorized read-only work, using the exact current original package via Plugin Creator when available for skill evidence, not as repository Current. Distinguish tool availability, source completeness, semantic rehydration and host behavior. Do not auto-reinstall, republish, mutate permissions or invoke optional facets to repair a host retrieval error.
+
+Before first Current version display, apply the Version Freshness Guard to all relevant explicit newer bindings. Preserve required order and all existing scope restrictions. Explicit user deferral of PET means skip its optional work and activation; retain all files and bindings, disclose deferred coverage, and do not claim a full pass if a mandatory domain remains unconsumed.
+
+Use bounded missing-domain reads and a final HEAD check; carry forward same-commit evidence without repetitive full start loops. If HEAD changes reconcile affected sources; do not silently reuse stale evidence. No new controller or authority is introduced.
