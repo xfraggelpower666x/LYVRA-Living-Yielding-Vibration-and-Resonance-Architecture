@@ -1,0 +1,44 @@
+{
+  "system": "LYVRA",
+  "date": "2026-12-16",
+  "scope": "READ_ONLY_DIAGNOSIS_EVIDENCE_PERSISTENCE_ONLY",
+  "base_commit": "e1244d861d0d5a494d06b2b8e1a9646c71f3ae58",
+  "development_round": "CLOSED_PRESERVED",
+  "recovery_branch": "backup/lyvra-pre-host-incident-e1244d8",
+  "official_incident": {
+    "title": "Some private plugin skills may not load in ChatGPT",
+    "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+    "status_page": "https://status.openai.com/",
+    "published_date": "2026-12-15",
+    "observed_status": "Identified; fix rolling out",
+    "component": "ChatGPT Plugins",
+    "evidence": "Official status search results returned incident description and matching status page/history; direct page open failed; no claim of direct complete page read.",
+    "claim": "Provider acknowledges instruction-loading failures for some installed private plugins and reports root cause identified and fix rollout underway.",
+    "exact_provider_root_cause": "UNDISCLOSED",
+    "resolved": false
+  },
+  "local_evidence": {
+    "native_plugin": {
+      "version": "0.1.100",
+      "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f"
+    },
+    "alive_plugin": {
+      "version": "0.13.96",
+      "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
+    },
+    "release_transition": "Direct Creator history: both moved from ScopedPluginRelease_ to splugrel_ at B releases on 2026-12-15 23:29 UTC; correlation only, not confirmed cause.",
+    "skill_content": "Earlier internal tool errors; original package contents available via Creator; Coding Profi skill reads successful.",
+    "github_recovery": "Previously verified repository access and transcript-reported manual recovery; current pointer/manifest/registry directly read at base."
+  },
+  "assessment": {
+    "provider_incident_match": "STRONG_CORROBORATION_NOT_PROOF_OF_IDENTICAL_ACCOUNT_CAUSE",
+    "native_repository": "PRESERVED",
+    "permanent_capability_loss": "NO_EVIDENCE_IN_CHECKED_SOURCES",
+    "normal_project_chat": "May use authorized GitHub Current without plugin-specific skill retrieval; complete capability parity not verified; scope requires actual source evidence.",
+    "host_acceptance": "OPEN",
+    "D5": "HOLD",
+    "PET": "HOLD",
+    "next_action": "No automatic repair, audit, republish or rollback. Resume productive scoped work. Recheck host only upon new evidence or explicit request."
+  },
+  "cost": "ZERO-ZERO-ZERO"
+}
