@@ -101,3 +101,11 @@ LYVRA_DECISION_AUTHORITY = LYVRA_ONLY
 NO_NEW_ROUTER = true
 NO_NEW_CONTROLLER = true
 NO_BACKGROUND_EXECUTION = true
+
+## Entry presentation and scoped evolution resolution — 2026-12-16
+
+Before displaying any Current version or readiness claim, resolve the freshest valid explicit scoped release and source bindings from the productive pointer, manifest and registry at one pinned HEAD. Validate provenance, scope, supersession and referenced receipts; historical summary fields remain provenance even when stored in a fresh pointer. Do not choose a binding merely because its key occurs last, its date is newer, or its version number is larger. If valid bindings conflict or evidence is incomplete, report the affected field as unresolved rather than displaying an older version as Current.
+
+The ALIVE fresh-chat transcript reported an initial obsolete Native/ALIVE version display followed by correction; the Native transcript reported correct newer versions after repository recovery. Preserve both observations separately. A verified source binding does not imply host execution or full semantic rehydration.
+
+This is a clarification of existing currentness semantics, not an additional router. The existing required order, native authority and scoped release evidence are preserved.
