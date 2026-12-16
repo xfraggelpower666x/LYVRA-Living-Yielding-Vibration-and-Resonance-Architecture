@@ -1936,9 +1936,9 @@
     "verified_carrier_count": 299,
     "verified_mismatch_count": 0,
     "full_tree_readback": "HISTORICAL_299_OF_299_NOT_RETESTED_ON_NEW_HEAD",
-    "registry_content_sha": "3165c1cec422c740b15481e941dad01a3dc93a80",
-    "registered_carrier_count": 316,
-    "latest_scoped_readback": "A_RELEASE_RECEIPT_EXACT_AND_B_5_OF_5_SOURCE_BINDINGS_EXACT"
+    "registry_content_sha": "66a58ade907b7ee49379ed2be4bd3f03115b5e4d",
+    "registered_carrier_count": 317,
+    "latest_scoped_readback": "A_B_PRESERVED_C_3_OF_3_SOURCE_AND_DUAL_RELEASE_RECEIPT_EXACT"
   },
   "weblyvra_freshness_sync_2026_10_07": {
     "status": "CURRENT_PRODUCTIVE_VERIFIED",
@@ -9039,6 +9039,60 @@
     "whole_rehydration": "NOT_RETESTED",
     "separate_agent_execution": "NOT_VERIFIED",
     "recovery_branch": "backup/lyvra-pre-107-current-binding-20261216-4a8f01b",
+    "pointer_last": true
+  },
+  "adaptive_relational_self_intelligence_productive_binding_20261216": {
+    "status": "PRODUCTIVE_SCOPED_SOURCE_AND_RELEASE_BINDING_VERIFIED",
+    "scope": "C_ONLY",
+    "source_commit": "7bc028fda8a0ebb4d24be23259ffccfb52a15963",
+    "candidate": "3862e521c950877b4e8fbde8763e50b81b699743",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "d07baca867686a8dbe2688dc39478fbf7273458d",
+      "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md": "ad64ef0c8db65fbfcb56371d68a9f4e2220d64e4",
+      "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md": "79ae2c8d729cf9bf45aa5fa4f400059650c4434c"
+    },
+    "release_evidence": {
+      "native": {
+        "version": "0.1.100",
+        "release": "splugrel_6b21d9ff95c8819194d5d4a620b2028f",
+        "inventory_count": 51,
+        "skill_exact": true,
+        "manifest_versions_verified": 2
+      },
+      "alive": {
+        "version": "0.13.96",
+        "release": "splugrel_6b21da1326048191824522b9b98ec6b1",
+        "inventory_count": 65,
+        "skill_exact": true,
+        "manifest_versions_verified": 2
+      }
+    },
+    "private_backup": {
+      "repository": "xfraggelpower666x/LYVRA-PRIVATE-VAULT",
+      "branch": "backup/adaptive-c-dual-release-20261216",
+      "commit": "26ab263869d1a352ca7cdf5925b44a1ee0558f91",
+      "path": "development/adaptive/20261216/C_DUAL_RELEASE_SOURCE_BACKUP.json",
+      "blob": "f52dd7115768fdd04383b9138c1f7f424b555d13",
+      "scope": "CHANGED_TEXT_FILES_ONLY",
+      "exact": true
+    },
+    "recovery_branch": "backup/lyvra-pre-adaptive-c-20261216-e72daa3",
+    "specialist": "ORIGINAL_SKILL_CONSULTATION_CREATOR_ACCEPTED",
+    "separate_agent_execution": "NOT_VERIFIED",
+    "independent_host": "OPEN",
+    "behavioral_acceptance": "PENDING",
+    "whole_rehydration": "NOT_RETESTED",
+    "unchanged_binary_parity": "NOT_RETESTED",
+    "production_runtime_promotion": false,
+    "receipt_path": "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json",
+    "receipt_blob": "e2572477f3025f915d3dfb7e417df6400e794b37",
+    "manifest_commit": "ac98cc90a7771b3f6b34313438ad5efc8703e5eb",
+    "manifest_sha": "50305084de107634a685265f52ed42d4ec513e78",
+    "fingerprints_sha": "66a58ade907b7ee49379ed2be4bd3f03115b5e4d",
+    "registered_carrier_count": 317,
+    "source_adoption": true,
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true,
     "pointer_last": true
   }
 }
