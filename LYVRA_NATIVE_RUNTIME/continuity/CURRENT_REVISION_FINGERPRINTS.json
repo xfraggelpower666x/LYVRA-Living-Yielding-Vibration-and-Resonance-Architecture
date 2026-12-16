@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "93e6971982f196c50f12bee4b630a8ff271a209a",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "40b9b42e0dc5e70cc392f075fd050bf9fcde23d3",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -3021,5 +3021,29 @@
     "receipt_path": "LYVRA_NATIVE_RUNTIME/development/BOOTSTRAP_D_FRESH_CHAT_EVIDENCE_20261216.json",
     "receipt_blob": "767941b3f63069be4e1879b2cb607647e8064f33",
     "freshness_epoch": "2026-12-16-ADAPTIVE-BOOTSTRAP-D"
+  },
+  "d5_d9_current_binding_20261216": {
+    "manifest_blob": "40b9b42e0dc5e70cc392f075fd050bf9fcde23d3",
+    "manifest_path": "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json",
+    "previous_manifest_blob": "93e6971982f196c50f12bee4b630a8ff271a209a",
+    "previous_registry_blob": "5b1a0f85b6816d83919b432bace4cf00ac96a6c6",
+    "previous_hashes_role": "HISTORICAL_PROVENANCE",
+    "current_authority": "CURRENT_POINTER.json",
+    "manifest_embedded_registry_hashes": "HISTORICAL_SCOPED_RECEIPTS",
+    "publication_order": "MANIFEST_THEN_REGISTRY_THEN_POINTER",
+    "source_commit": "a4d2f26b28acb105b097fe0163386bdb232b33de",
+    "host_acceptance": "OPEN",
+    "original_plugins": {
+      "native": {
+        "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+        "version": "0.1.100",
+        "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f"
+      },
+      "alive": {
+        "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+        "version": "0.13.96",
+        "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
+      }
+    }
   }
 }
