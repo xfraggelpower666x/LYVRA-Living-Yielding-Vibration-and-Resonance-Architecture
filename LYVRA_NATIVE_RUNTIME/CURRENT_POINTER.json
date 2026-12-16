@@ -1158,6 +1158,21 @@
       "native_fresh_host": "NOT_VERIFIED",
       "alive_fresh_host": "NOT_VERIFIED",
       "archive_binary_parity": "NOT_VERIFIED"
+    },
+    "current_original_release_binding_20261216": {
+      "native": {
+        "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+        "version": "0.1.100",
+        "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f"
+      },
+      "alive": {
+        "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+        "version": "0.13.96",
+        "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
+      },
+      "status": "DIRECT_CREATOR_METADATA_VERIFIED_HOST_OPEN",
+      "historical_fields": "Older plugin_surfaces release summaries retained as provenance",
+      "source": "d5_d9_productive_binding_20261216"
     }
   },
   "music_additive_evolution_2026_10_05": {
@@ -1935,10 +1950,10 @@
     "expected_track_revision": 96,
     "verified_carrier_count": 299,
     "verified_mismatch_count": 0,
-    "full_tree_readback": "HISTORICAL_299_OF_299_NOT_RETESTED_ON_NEW_HEAD",
-    "registry_content_sha": "5b1a0f85b6816d83919b432bace4cf00ac96a6c6",
+    "full_tree_readback": "PRIOR_TRANSCRIPT_317_OF_318_PLUS_DIRECT_MANIFEST_REPAIR_NOT_FRESH_FULL_TREE_TEST",
+    "registry_content_sha": "a76df15a7375db5614014554e62f1b6cdc144dc7",
     "registered_carrier_count": 318,
-    "latest_scoped_readback": "D_TWO_BOOTSTRAP_CONTRACTS_AND_TRANSCRIPT_EVIDENCE_EXACT"
+    "latest_scoped_readback": "D5_D9_MANIFEST_REGISTRY_BINDING_EXACT_317_OTHER_ENTRIES_PRESERVED"
   },
   "weblyvra_freshness_sync_2026_10_07": {
     "status": "CURRENT_PRODUCTIVE_VERIFIED",
@@ -9156,5 +9171,93 @@
     "requiredOrderUnchanged": true,
     "developmentHoldPreserved": true,
     "pointer_last": true
+  },
+  "d5_d9_productive_binding_20261216": {
+    "scope": "NATIVE_CONTRACT_AND_BINDING_REPAIR",
+    "base": "e3bf00646a030315b9a650a7e0ea382a177c5c62",
+    "observations": [
+      {
+        "surface": "ALIVE",
+        "exported": "2026-12-16T00:49:56Z",
+        "source": "chat(8)",
+        "first_start": "FAIL_SKILL_CONTENT",
+        "manual_recovery": "REPORTED_PASS",
+        "plugin_discovery": "FAILED",
+        "oversized_batch": "REPORTED_TOOL_LIMIT"
+      },
+      {
+        "surface": "Native",
+        "exported": "2026-12-16T00:49:19Z",
+        "source": "chat(9)",
+        "first_start": "FAIL_SKILL_CONTENT",
+        "manual_recovery": "REPORTED_PASS",
+        "tree_parity": "REPORTED_317_OF_318",
+        "missing_domain_mappings": [
+          "VALID_NEWER_EVOLUTION",
+          "CURRENT_WORK_SCOPE"
+        ]
+      }
+    ],
+    "evidence_type": "TRANSCRIPTS_NOT_RAW_HOST_LOGS",
+    "original_plugins": {
+      "native": {
+        "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+        "version": "0.1.100",
+        "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f"
+      },
+      "alive": {
+        "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+        "version": "0.13.96",
+        "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
+      }
+    },
+    "identity_provenance": "DIRECT_CREATOR_CURRENT_METADATA_AND_EXISTING_POINTER_IDENTITIES",
+    "current_hash_authority": {
+      "manifest": "CURRENT_POINTER.json final binding",
+      "registry": "CURRENT_POINTER.json final binding",
+      "prior_registry_hash_fields": "HISTORICAL_SCOPED_RECEIPTS_NOT_LIVE_HASH_REQUIREMENTS",
+      "manifest_registry_order": "MANIFEST_THEN_REGISTRY_THEN_POINTER",
+      "prior_manifest_registry_blob": "5b1a0f85b6816d83919b432bace4cf00ac96a6c6"
+    },
+    "domain_resolution": {
+      "VALID_NEWER_EVOLUTION": "Resolve verified current scoped receipts, not latest key order; full receipt reads as needed",
+      "CURRENT_WORK_SCOPE": "LAST; direct user scope, verified workspace lineage and matching handoff only; no global last workspace"
+    },
+    "coverage": "Use complete bounded reads, split on truncation or limits, record path/commit/blob and complete ranges, reuse unchanged evidence; no mandatory full pass on partial content",
+    "entry": "GitHub HEAD before blocking skill access; existing project entry contract supports independent path; standalone host invocation not yet repaired",
+    "pet": "DEFERRED",
+    "host": "BLOCKED",
+    "behavioral": "PENDING",
+    "specialist": "ORIGINAL_SKILL_CONSULTATION_3_OF_3",
+    "separate_agent": "NOT_VERIFIED",
+    "recovery": "backup/lyvra-pre-d5-d9-e3bf006",
+    "status": "SCOPED_REPOSITORY_BINDINGS_VERIFIED_HOST_ENTRY_OPEN",
+    "manifest_sha": "40b9b42e0dc5e70cc392f075fd050bf9fcde23d3",
+    "fingerprints_sha": "a76df15a7375db5614014554e62f1b6cdc144dc7",
+    "manifest_commit": "a4d2f26b28acb105b097fe0163386bdb232b33de",
+    "registry_commit": "48c99974ee9627857c0dc5cd560c1147886ec7f7",
+    "registered_carrier_count": 318,
+    "structural_checks": {
+      "manifestExact": true,
+      "registryExact": true,
+      "manifestBound": true,
+      "other317": true,
+      "count": true,
+      "order": true,
+      "domains": true,
+      "manifestOldFields": true,
+      "domainOldFields": true,
+      "historicalHashPolicy": true,
+      "pointerOld": true
+    },
+    "prior_current_hashes": {
+      "manifest": "176b18b7259c7bc244778a48ef2502f8d5096b32",
+      "registry": "5b1a0f85b6816d83919b432bace4cf00ac96a6c6",
+      "role": "HISTORICAL_PROVENANCE"
+    },
+    "current_hash_resolution": "Use this final pointer binding for manifest and registry; historical scoped receipts are not live SHA requirements",
+    "pointer_last": true,
+    "host_acceptance": "OPEN",
+    "production_runtime_promotion": false
   }
 }
