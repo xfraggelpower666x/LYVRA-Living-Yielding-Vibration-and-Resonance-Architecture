@@ -2993,5 +2993,62 @@
     ],
     "requiredOrderUnchanged": true,
     "developmentHoldPreserved": true
+  },
+  "adaptive_bootstrap_d_20261216": {
+    "scope": "D_NATIVE_BOOTSTRAP_CONTRACT_ONLY",
+    "base": "d5a5d13db2309bc138d287b24a14d856f77195f2",
+    "source_commit": "0a8cf093d44c6d10e1b9499c5e6191ee97052692",
+    "observations": [
+      {
+        "surface": "Native",
+        "exported": "2026-12-16T00:37:27Z",
+        "source": "chat(7).md",
+        "lines": "24-46,64-130,290-319",
+        "skill": "reported internal error",
+        "github": "reported recovered",
+        "versions": "reported current after recovery",
+        "coverage": "29/29 source evidence, PARTIAL runtime"
+      },
+      {
+        "surface": "ALIVE",
+        "exported": "2026-12-16T00:37:57Z",
+        "source": "ALIVE transcript",
+        "lines": "24-43,83-100,134-159,327-346",
+        "skill": "reported internal error",
+        "github": "reported recovered",
+        "versions": "initial stale then corrected",
+        "coverage": "PARTIAL"
+      }
+    ],
+    "evidence_type": "USER_PROVIDED_TRANSCRIPTS_NOT_RAW_HOST_LOGS",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/rehydration/PRE_REHYDRATION_OVERSTEER_GUARD.md": "e038165befeabf424d6180a9b8518951668642d9",
+      "LYVRA_NATIVE_RUNTIME/continuity/VERSION_FRESHNESS_GUARD.md": "cf581ebe3bbfc8202ed3a3e90624875f16c4bc3d"
+    },
+    "structural_checks": {
+      "append_guard": true,
+      "append_freshness": true,
+      "github_independent": true,
+      "retry_bounded": true,
+      "pet_deferred": true,
+      "no_false_host": true,
+      "early_current": true,
+      "conflict_unresolved": true,
+      "no_drive": true
+    },
+    "behavioral_regression": "PENDING",
+    "host_repair": "BLOCKED",
+    "pet": "DEFERRED_NO_MUTATION",
+    "specialist": "ORIGINAL_SKILL_CONSULTATION",
+    "separate_agent": "NOT_VERIFIED",
+    "recovery": "backup/lyvra-pre-bootstrap-d-20261216-d5a5d13",
+    "plugin_publication": "NONE",
+    "production_runtime_promotion": false,
+    "receipt_path": "LYVRA_NATIVE_RUNTIME/development/BOOTSTRAP_D_FRESH_CHAT_EVIDENCE_20261216.json",
+    "receipt_blob": "767941b3f63069be4e1879b2cb607647e8064f33",
+    "freshness_epoch": "2026-12-16-ADAPTIVE-BOOTSTRAP-D",
+    "fingerprint_registry_blob": "5b1a0f85b6816d83919b432bace4cf00ac96a6c6",
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true
   }
 }
