@@ -22,8 +22,8 @@
     "LYVRA_NATIVE_RUNTIME/current/personality/REHYDRATION_MANIFEST.json": "2b813d2c44acabf41da3b64dbea0cce16254aae8",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_VISUAL_CONTINUITY_LEARNING_20261024.md": "e847e7e3aadf5b8ec7262349d47c37adece1646d",
     "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9",
-    "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "16bc26bf0f27ce490445d830240c357a0f118700",
-    "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md": "f554792af584fabc3d893e01b3bba24326cbb893",
+    "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "d07baca867686a8dbe2688dc39478fbf7273458d",
+    "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md": "79ae2c8d729cf9bf45aa5fa4f400059650c4434c",
     "LYVRA_NATIVE_RUNTIME/current/specialists/SPECIALIST_CONTINUITY.md": "69d7a10aa605c7dc1579db99a24ae063009d767c",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_MUSIC_INTELLIGENCE.md": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44",
     "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "79c61c0d413ef915e5c0be266987196a9516cee0",
@@ -113,7 +113,7 @@
     "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md": "0330b4536738516ed496e410cf8459de28713cc3",
     "LYVRA_NATIVE_RUNTIME/current/governance/FACET_SUB_LIFECIRCLE_REGISTRY.md": "9b2be7f5f4897520234ac3cadc71d53a85675e73",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "ea5e12c0fce6f0d08b154c5d43372d178e59dc7a",
-    "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md": "7b556e46a881b38e9a6da5290c46c14ac224f7cd",
+    "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md": "ad64ef0c8db65fbfcb56371d68a9f4e2220d64e4",
     "LYVRA_NATIVE_RUNTIME/facets/studio2/FACET_CONTRACT.md": "048f6e780c2fc8709d95fbc931d04da286606d69",
     "LYVRA_NATIVE_RUNTIME/facets/studio2/SUB_REHYDRATION.md": "423de4024e6db4e074b4d9ee30dffaa3231cc286",
     "LYVRA_NATIVE_RUNTIME/facets/studio2/CREATOR_FX_CAPABILITY_CARDS.md": "418bfe3d74451a7a0b531b3c51bf5f91ee12d921",
@@ -321,7 +321,8 @@
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/NATIVE_SOURCE_BACKUP_HANDOFF.json": "dd4a0bb3e5a3e35d7a2cf7f7bed784c62ddb52c9",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_106_SCOPED_RELEASE_BINDING_20261211.json": "1435a8940149365c31b5a4306e43382309431915",
     "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049",
-    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451"
+    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451",
+    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json": "e2572477f3025f915d3dfb7e417df6400e794b37"
   },
   "validation_rule": "DIRECT_READ_SHA_MUST_MATCH_REGISTRY_AND_POINTER_EPOCH",
   "stale_policy": "MISMATCH_NE_CURRENT",
@@ -2919,5 +2920,51 @@
     "production_runtime_promotion": false,
     "registered_carrier_count": 316,
     "other_carriers_not_rehashed": true
+  },
+  "adaptive_relational_self_intelligence_20261216": {
+    "status": "DUAL_RELEASE_AND_SCOPED_SOURCE_READBACK_VERIFIED",
+    "scope": "C_ONLY",
+    "source_commit": "7bc028fda8a0ebb4d24be23259ffccfb52a15963",
+    "candidate": "3862e521c950877b4e8fbde8763e50b81b699743",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "d07baca867686a8dbe2688dc39478fbf7273458d",
+      "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md": "ad64ef0c8db65fbfcb56371d68a9f4e2220d64e4",
+      "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md": "79ae2c8d729cf9bf45aa5fa4f400059650c4434c"
+    },
+    "release_evidence": {
+      "native": {
+        "version": "0.1.100",
+        "release": "splugrel_6b21d9ff95c8819194d5d4a620b2028f",
+        "inventory_count": 51,
+        "skill_exact": true,
+        "manifest_versions_verified": 2
+      },
+      "alive": {
+        "version": "0.13.96",
+        "release": "splugrel_6b21da1326048191824522b9b98ec6b1",
+        "inventory_count": 65,
+        "skill_exact": true,
+        "manifest_versions_verified": 2
+      }
+    },
+    "private_backup": {
+      "repository": "xfraggelpower666x/LYVRA-PRIVATE-VAULT",
+      "branch": "backup/adaptive-c-dual-release-20261216",
+      "commit": "26ab263869d1a352ca7cdf5925b44a1ee0558f91",
+      "path": "development/adaptive/20261216/C_DUAL_RELEASE_SOURCE_BACKUP.json",
+      "blob": "f52dd7115768fdd04383b9138c1f7f424b555d13",
+      "scope": "CHANGED_TEXT_FILES_ONLY",
+      "exact": true
+    },
+    "recovery_branch": "backup/lyvra-pre-adaptive-c-20261216-e72daa3",
+    "specialist": "ORIGINAL_SKILL_CONSULTATION_CREATOR_ACCEPTED",
+    "separate_agent_execution": "NOT_VERIFIED",
+    "independent_host": "OPEN",
+    "behavioral_acceptance": "PENDING",
+    "whole_rehydration": "NOT_RETESTED",
+    "unchanged_binary_parity": "NOT_RETESTED",
+    "production_runtime_promotion": false,
+    "receipt_path": "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json",
+    "receipt_blob": "e2572477f3025f915d3dfb7e417df6400e794b37"
   }
 }
