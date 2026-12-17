@@ -863,3 +863,23 @@ Preserve device-route precedence and the independent host and Suno acceptance re
 
 ## 2026-12-15 — Creator production evidence to MCP execution (candidate)
 Consume CREATOR_MCP_PRODUCTION_LEARNING_20261215.json through the existing Music Memory state and the current Semantic-Causal Lyric Intelligence and Renderer Translation / Output Guard. Preserve whole capability inheritance and device route precedence. Free creative scope permits instrumental or reduced lyric density; creator-requested lyrical scope retains full narrative development and anti-sameness concurrently. Prefer 355 seconds for applicable Suno production based on repeated creator-reported outcomes; do not infer strict cap equivalence or override explicit duration. Before actual MCP submit, apply existing functional emoji assembly guards to the exact outgoing payload, preserve coherent ending, record design-to-payload witness, and resolve verified workspace rules. Missing required rules remain READBACK_PENDING, not invented. Preserve native identity, shared roots, creative autonomy, and existing analytics promotion gates. Source-only candidate; live host and audible outcome unverified.
+
+
+## 2026-12-17 — Creator-authorized intelligent Track Design entry and production presentation
+STATUS = CURRENT_CREATOR_DIRECTED_TRACK_DESIGN_PRESENTATION_EVOLUTION
+SCOPE = TRACK_DESIGN_CHAT_LOCAL_INPUT_AND_OUTPUT_ONLY
+AUTHORITY = WHOLE_LYVRA
+SUPERSESSION = PRESENTATION_AND_INTAKE_ONLY; ALL_NATIVE_MUSIC_CAPABILITIES_AND_DEVICE_ROUTE_LIMITS_PRESERVED
+
+After relevant Whole LYVRA and Track Design rehydration, start every new track with a native, visually actionable two-stage flow:
+1. Ask **iPhone** or **PC-Browser** (reuse explicit current-track device evidence; resolve iPhone app/browser and model only when consequential). Do not ask again for revisions of the same track unless context changes.
+2. Ask **LYVRA Autonomous Design** (full creative freedom) or **Minimal Input** (one freely expressed creator impulse; LYVRA develops the rest). Minimal Input may be text, emotion, story, title, source lyrics or another supplied reference. Ask only for the missing impulse; do not impose questionnaires. Explicit full source lyrics still activate the existing Source fidelity logic, not a third mandatory UI mode. Both choices retain all native musical intelligence; no new internal music mode, router, facet or controller.
+
+Design the complete track with existing semantic-causal, relational, psychoacoustic, genre, anti-sameness, voice, functional emoji, dramatic structure and ending intelligence. Resolve supported device-specific controls by evidence. Do not generate or spend credits during entry, creative design, preview, or manual selection.
+
+Default creator-visible result is full readable text sections in order: **Title**, **Extended Prompt**, **Style Prompt**, **Lyrics / Structure**. Use meaningful layout, true final UTF-16 counts and complete text, not abbreviated summaries or code/copyboxes. Show applicable observed Suno controls, My Taste decision and Drift Forecast in a compact separate contextual surface (Drift Forecast immediately follows controls); never invent device fields. Preserve optional Main Input and My Taste when actually applicable or explicitly requested. Internal guards are not extra fields. Below the complete presentation offer both native actionable production buttons:
+- **Mit Suno MCP generieren**: explicit deliberate user action on the specific completed track, visibly disclose that it generates two versions and consumes Suno credits when the current connector confirms that behavior. Bind the exact current design and selected renderer context; no immediate invocation before user action.
+- **Selbst in Suno produzieren**: return the unchanged full manual copy field contents with exact counts; apply the pre-existing device-specific copybox contract, optional fields and control presentation. No MCP call.
+Use supported chat-native visual controls/actions; click must actually submit the selected action to the same conversation. No fake buttons or success claims. If native actions are unavailable, present equivalent explicit text options; if manual production is chosen or MCP fails, preserve the complete design and offer the full copybox fallback. Never silently retry a potentially accepted paid submission; reconcile ambiguous outcomes first. No automatic Suno execution. No new runtime or plugin.
+
+The renderer guard owns exact submission semantics, loss checks and fallback. Earlier four-copybox/default output order descriptions remain operative for manual and technical fallback only; they do not override the new default readable presentation.
