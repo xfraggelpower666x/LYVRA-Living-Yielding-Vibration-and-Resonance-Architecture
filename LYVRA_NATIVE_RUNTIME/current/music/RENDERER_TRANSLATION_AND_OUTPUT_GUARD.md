@@ -553,3 +553,22 @@ Retain the complete approved design separately from the exact outgoing payload. 
 MCP_RELEASE_UNCHANGED = TRUE
 MANUAL_FALLBACK_NE_AUTOMATIC_MCP_RETRY = TRUE
 SOURCE_CONTRACT_NE_FRESH_HOST_OR_AUDIO_ACCEPTANCE = TRUE
+
+
+## 2026-12-17 — Creator Extended/Exclude mapping and renderer-specific duration
+STATUS = CURRENT_CREATOR_AUTHORIZED_SCOPED_RENDERER_EVOLUTION
+SUPERSESSION = ONLY_EARLIER_NEGATIVE_STYLE_EXCLUSIONS_ONLY_LOCAL_POLICY_AND_DURATION_DEFAULT_CLARIFICATION
+EVIDENCE_CREATOR = Creator reports repeated personal use of the full Extended Prompt in Suno Excluded and community practice; this is creator production experience, not independently isolated positive-command semantics.
+EVIDENCE_PROVIDER = https://help.suno.com/en/articles/3161921 (documented Exclude purpose is unwanted elements; not proof of positive Extended interpretation).
+EVIDENCE_CONNECTOR = Current Lyv.Kai audio_create schema exposes negative_style, duration, duration_guidance, duration_strict; no independent extended field. No audio call performed.
+MCP_EXTENDED_MAPPING = FULL_APPROVED_EXTENDED_PROMPT_TO_NEGATIVE_STYLE
+MANUAL_EXTENDED_MAPPING = EXCLUDE_WHEN_ACTUALLY_AVAILABLE_IN_CREATOR_ROUTE
+MCP_DURATION_DEFAULT_SECONDS = 355
+PC_BROWSER_DURATION_DEFAULT_SECONDS = 355
+EXPLICIT_TRACK_DURATION_OVERRIDE_GT_DEFAULT = TRUE
+
+Preserve the complete approved Extended Prompt as its own visible design field. For the creator-authorized MCP route, send that complete exact Extended string in negative_style, not solely a summary or substitute. This explicitly supersedes earlier statements in this file that negative_style is exclusions-only as a LYVRA routing policy, not the provider's documented negative semantics. Preserve existing explicit exclusions where needed and supported (separately identifiable in the witness if appended); never silently remove or invent content. Positive causal musical intent, particularly temporal progression, voice/instrument relations, functional semantic emojis and terminal ending, must also survive in the supported positive style and lyrics fields with correct final UTF-16 limits and causal density. Check for actual contradictions with exclusions, loss or unsupported length; if the mapping cannot safely preserve the agreed design, stop and request a scoped creator decision or offer manual fallback rather than silently changing, truncating or submitting. The exact outgoing negative_style and positive fields are recorded in the existing private pre-submit witness. No public private payload; no promise that Suno interprets positive language in Exclude as positive conditioning. Evaluate future renders in the existing evidence loop, not an automatic experiment or credit spend.
+
+For PC-browser manual production use Duration 5:55 (355 seconds) when that actual control is available; for direct MCP use duration=355 in the currently supported schema irrespective of initial device selection. Respect explicitly requested track exceptions; do not silently set duration_strict or assume manual-slider equivalence, duration guarantee, or new fields. Determine duration_guidance/strict from actual schema, evidence and explicit instructions. If changing the production route materially conflicts with the approved arrangement or explicit duration, reconcile and review the affected revision before submission. The selected production route controls duration handling, not a second composition identity. Manual iPhone routes without a verified Duration control use the adaptive musical time and terminal corridor contract in Track Design sub-rehydration, not a pretend slider. Current direct creator UI clarification supersedes older Exclude-absent reports only for contexts with an actually available Exclude field; do not fabricate one.
+
+The existing default readable four-section presentation, exact revision binding, both production actions, fallback copyboxes, credit disclosure, workspace and account checks, no automatic submission/retry, and actual response evidence remain unchanged.
