@@ -9384,5 +9384,33 @@
     "receipt_commit": "a858327369afeae78e59d4eb4a95838cc47056ff",
     "status": "PROVIDER_INCIDENT_CORROBORATED_DEVELOPMENT_CLOSED_HOST_HOLD",
     "pointer_last": true
+  },
+  "lyvkai_108_scoped_release_binding_20261217": {
+    "status": "PRODUCTIVE_SCOPED_RELEASE_BINDING_VERIFIED",
+    "version": "1.0.8",
+    "release_id": "splugrel_6b233210a52081919b0d1e73954c40b2",
+    "previous_release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_108_SCOPED_RELEASE_BINDING_20261217.json": "1df6dff07a95197f959a6092e4ccdf8d1dcd66ee"
+    },
+    "source_commit": "08e1e84cdfd6d29e7890dd8413401819ca31ce40",
+    "host": "READ_ONLY_CONNECTOR_3_OF_3; INDEPENDENT_FRESH_HOST_OPEN",
+    "workspace_runtime": "ASSIGNMENT_PENDING",
+    "production_runtime_promotion": false,
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true,
+    "supersedes_for_release_only": "lyvkai_107_scoped_release_binding_20261216",
+    "manifest_sha": "ca03947bc6ede2f9685c6402289859d4d60a6856",
+    "fingerprints_sha": "9ad572587e6e1c39975b42c70a99fa0ba3155225",
+    "registered_carrier_count": 319,
+    "release_content_readback": "9/9 exact; full archive 76/76 exact",
+    "package_files": 76,
+    "skills": 18,
+    "independent_host": "OPEN",
+    "whole_rehydration": "NOT_RETESTED",
+    "separate_agent_execution": "NOT_VERIFIED",
+    "recovery_branch": "backup/lyvra-pre-108-release-binding-20261217-d6b8494",
+    "body_commit": "af6116240cedb14885b9b75c56d891499bd0e5d2",
+    "pointer_last": true
   }
 }
