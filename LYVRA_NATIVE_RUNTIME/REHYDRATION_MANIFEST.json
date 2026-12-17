@@ -3305,5 +3305,74 @@
     "generalized_effect_promotion": false,
     "credits_this_update": 0,
     "development_hold_preserved": true
+  },
+  "track_design_production_route_before_output_20261217": {
+    "status": "PRODUCTIVE_SCOPED_SOURCE_EVOLUTION",
+    "scope": "TRACK_DESIGN_CHAT_LOCAL_ROUTE_SELECTION_AND_OUTPUT_ONLY",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "1d5af7937269fdafd3a962339873bb6a1a16cf00",
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "eed65cff48507549cd20e16d15b50c8fbdbe1f7e",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "51edda6234ac9c24a4727ce91b53efa68242c195"
+    },
+    "previous_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "f23c23b2d68172aea862f87fe765025441d7455e",
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "0e6eccb38c928a13a560deb50c9f5729b754b527",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "d0daa3c61365c2a151601331a956fe2644dc1f5a"
+    },
+    "base_commit": "c849142241985b530e9fba021b6f69fe6e971acd",
+    "body_commit": "ef92a4e4091b3028c9b45fe2202fc88b48cdb0c3",
+    "recovery_branch": "backup/lyvra-pre-production-route-before-output-20261217-c849142",
+    "supersession": "Prior two-stage intake and unconditional readable-default only; manual copyboxes become regular manual output plus technical fallback; MCP readable output retains separate scoped generation approval.",
+    "intake": [
+      "DEVICE",
+      "CREATIVE_PERMISSION",
+      "PRODUCTION_ROUTE"
+    ],
+    "manual": "four immediate exact copyboxes with applicable contextual extras; no MCP call",
+    "mcp": "complete readable fields; separate explicit generation approval",
+    "route_switch": "same approved creative design; presentation-only conversion preserves field strings; material translation changes reviewed; no automatic retry",
+    "duration_and_music_intelligence_unchanged": true,
+    "required_order_unchanged": true,
+    "registered_carrier_count": 319,
+    "checks": {
+      "pass": 22,
+      "checks": [
+        "three contextual questions",
+        "explicit choices reused",
+        "route before output",
+        "manual copyboxes immediate",
+        "manual no redundant plaintext",
+        "MCP readable",
+        "separate scoped authorization",
+        "workspace consent preserved",
+        "no repeat send",
+        "route switch both ways",
+        "same exact track",
+        "review material change",
+        "all creative capacities",
+        "functional semantic emojis",
+        "technical fallback",
+        "real supported action",
+        "route missing sample",
+        "iPhone manual sample",
+        "iPhone MCP sample",
+        "PC manual sample",
+        "explicit override sample",
+        "previous source byte-prefix preserved"
+      ],
+      "method": "V8 source assertions and separate route scenario model, not fresh host execution or actual copy behavior"
+    },
+    "plugin_impact": {
+      "native": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "alive": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "lyvkai": "No schema or release change; provider authorization unchanged",
+      "publication": "NOT_PERFORMED; protected closure preserved"
+    },
+    "whole_rehydration": "NOT_RETESTED",
+    "independent_host": "OPEN",
+    "credits": 0,
+    "suno_generation": "NOT_PERFORMED",
+    "peer_scope": "No peer proposal adopted; no foreign activation or writes",
+    "development_hold_preserved": true
   }
 }
