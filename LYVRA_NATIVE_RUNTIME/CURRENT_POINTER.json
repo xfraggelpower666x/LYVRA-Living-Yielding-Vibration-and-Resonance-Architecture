@@ -9478,5 +9478,22 @@
     "fallback": "EXISTING_COPYBOXES",
     "release_binding_preserved": "lyvkai_108_scoped_release_binding_20261217",
     "status_priority": "This binding supersedes earlier default copybox presentation only; historical source and release bindings retained as provenance."
+  },
+  "track_design_manifest_fingerprint_repair_20261217": {
+    "status": "SCOPED_MANIFEST_FINGERPRINT_RECONCILIATION",
+    "base_commit": "1261fecdca7a359557d2c2397a3e385e3d9aed79",
+    "recovery_branch": "backup/lyvra-pre-track-fingerprint-repair-1261fec",
+    "source_commit": "ee6114500fe971d97812aa527cb1faec9b17c087",
+    "scope": "ONE_STALE_MANIFEST_CARRIER_ONLY",
+    "previous_manifest_fingerprint": "ca03947bc6ede2f9685c6402289859d4d60a6856",
+    "manifest_sha": "ab63bce6520c226d6dced16f3c56fe0620f9aed9",
+    "previous_registry_sha": "9909097b5b9e6a232f65a18bf56a2671da0a2171",
+    "fingerprints_sha": "21617d05070f8ad1f63e7445df68b200a02803e7",
+    "registered_carrier_parity": "319/319",
+    "original_track_design_source_unchanged": true,
+    "supersedes": "track_design_intelligent_output_20261217 fingerprints_sha and metadata_commit for freshness only; all native source and other authority preserved",
+    "host_acceptance": "OPEN",
+    "credits": 0,
+    "production_runtime_promotion": false
   }
 }
