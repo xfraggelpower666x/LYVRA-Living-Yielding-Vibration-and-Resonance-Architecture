@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "86f2ac0e1299ee2693b83302365ea806a1ee90fb",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "58a5a6f3ed5058e2724ef1330206b963d50181b9",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -320,7 +320,7 @@
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/DUAL_RELEASE_RECEIPT_20261205.json": "7fb05532ce5be6d7ef142a9774f44d52c1d33d33",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/universal-plugin-engineering/NATIVE_SOURCE_BACKUP_HANDOFF.json": "dd4a0bb3e5a3e35d7a2cf7f7bed784c62ddb52c9",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_106_SCOPED_RELEASE_BINDING_20261211.json": "1435a8940149365c31b5a4306e43382309431915",
-    "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049",
+    "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "f6a4c3ad67c5d4c9573e9e64b8eb70430ffc61d3",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json": "e2572477f3025f915d3dfb7e417df6400e794b37",
     "LYVRA_NATIVE_RUNTIME/development/BOOTSTRAP_D_FRESH_CHAT_EVIDENCE_20261216.json": "767941b3f63069be4e1879b2cb607647e8064f33",
@@ -3192,5 +3192,41 @@
     "peer_scope": "No peer proposal adopted; existing peer handoffs unrelated; no foreign activation or write",
     "manifest_sha": "86f2ac0e1299ee2693b83302365ea806a1ee90fb",
     "manifest_commit": "773c2ddaa77dbb46ae9fce2440e59bc5e089844f"
+  },
+  "track_design_iphone_mcp_observed_production_20261217": {
+    "status": "PRODUCTIVE_SCOPED_EVIDENCE_BINDING_ONLY",
+    "scope": "TRACK_DESIGN_IPHONE_TO_MCP_OBSERVATION_AND_CREATOR_CLARIFICATION",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "f6a4c3ad67c5d4c9573e9e64b8eb70430ffc61d3"
+    },
+    "previous_source_blob": "b8fbe8eeae7307004da733db211e4400e977b049",
+    "renderer_guard_unchanged": "0e6eccb38c928a13a560deb50c9f5729b754b527",
+    "base_commit": "1d0f628c92c1760a5d76ba391075e24b09f6eafe",
+    "body_commit": "3126223d6341cf9684c8d5b62f5a177d5bbf14dc",
+    "recovery_branch": "backup/lyvra-pre-iphone-mcp-production-evidence-20261217-1d0f628",
+    "duration_route": "MCP uses 355 independent of initial device; no renderer change required",
+    "observed": {
+      "generation_calls": 1,
+      "completed_clips": 2,
+      "exact_field_readbacks": 2,
+      "workspace_membership_readbacks": 2,
+      "actual_duration_seconds": [
+        353.56,
+        353.92
+      ],
+      "audio_ending": "OPEN"
+    },
+    "historical_handoff": "CONTINUITY_EVIDENCE_ONLY; archive completion partial",
+    "privacy": "aggregate only, no private provider identifiers or payload",
+    "registered_carrier_count": 319,
+    "required_order_unchanged": true,
+    "plugin_release_mutation": false,
+    "host_acceptance": "INDEPENDENT_FRESH_HOST_OPEN",
+    "whole_rehydration": "PARTIAL_NOT_RETESTED",
+    "generalized_effect_promotion": false,
+    "credits_this_update": 0,
+    "development_hold_preserved": true,
+    "manifest_sha": "58a5a6f3ed5058e2724ef1330206b963d50181b9",
+    "manifest_commit": "0e086ae01a7d0da061822fef650e17b6edc9edf6"
   }
 }
