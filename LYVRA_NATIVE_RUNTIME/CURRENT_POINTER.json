@@ -9495,5 +9495,86 @@
     "host_acceptance": "OPEN",
     "credits": 0,
     "production_runtime_promotion": false
+  },
+  "track_design_renderer_full_music_intelligence_20261217": {
+    "status": "PRODUCTIVE_SCOPED_SOURCE_EVOLUTION",
+    "scope": "TRACK_DESIGN_RENDERER_AND_FULL_CAPABILITY_EXECUTION_ONLY",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "0e6eccb38c928a13a560deb50c9f5729b754b527",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "f23c23b2d68172aea862f87fe765025441d7455e",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "d0daa3c61365c2a151601331a956fe2644dc1f5a"
+    },
+    "previous_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "89d6bde6d84d1716b984db4fdfbf211120064af6",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "13331ccac5935ee34597a5a1fa236a3e74baaad7",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "ab4db40214edaa29e57a03f50edcf40a49d89613"
+    },
+    "unchanged_authority_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_RELATIONAL_CARD_INTELLIGENCE.md": "636a35c826aed598ad63ac06dfa9aaa7896d32c1",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_MUSIC_INTELLIGENCE.md": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44"
+    },
+    "base_commit": "34ca3bd4adbd6b333b37cb7eeaab610ece9a5482",
+    "body_commit": "884f50e93247db3260b0edc32422c59653c44d88",
+    "recovery_branch": "backup/lyvra-pre-track-renderer-full-intelligence-20261217-34ca3bd",
+    "reconciled_concurrent_revision": "34ca3bd4adbd6b333b37cb7eeaab610ece9a5482; only manifest fingerprint correction; direct target readbacks unchanged; new recovery anchor",
+    "extended_mapping": "Full approved Extended -> negative_style; creator-reported experience; documented provider negative purpose preserved as evidence; positive causal intent secured in supported positive fields",
+    "provider_reference": "https://help.suno.com/en/articles/3161921",
+    "connector_schema": "audio_create exposes negative_style and duration; no dedicated Extended; no generation",
+    "duration_defaults": {
+      "pc_browser_manual": 355,
+      "mcp_direct": 355,
+      "iphone_manual_no_duration_control": "adaptive tempo/meter/phrase/ending calculation; no promised fixed duration"
+    },
+    "supersession": "Only earlier exclusions-only LYVRA routing policy and duration default clarification; older device UI observations remain scoped; current presentation and fallback unchanged",
+    "required_order_unchanged": true,
+    "registered_carrier_count": 319,
+    "checks": {
+      "pass": 21,
+      "checks": [
+        "exact Extended route",
+        "scoped supersession",
+        "provider evidence separation",
+        "positive survival",
+        "no truncation or paid fallback",
+        "PC 355",
+        "MCP 355",
+        "explicit track override",
+        "no invented strict policy",
+        "iPhone adaptive",
+        "4/4 calculation 148 BPM",
+        "4/4 calculation 150 BPM",
+        "multiple meter and tempo calculation",
+        "end planned before lyric assembly",
+        "card original verified binding",
+        "music core original verified binding",
+        "emergent relevant not fixed cards",
+        "both creative choices",
+        "semantic emojis actual payload",
+        "UI and manual fallback",
+        "all original source exact prefix"
+      ],
+      "method": "V8 source assertions and arithmetic examples; not host behavior or audio render"
+    },
+    "plugin_impact": {
+      "native": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "alive": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "lyvkai": "1.0.8 binding and live schema unchanged; no release mutation",
+      "publication": "NOT_PERFORMED; protected development closure retained"
+    },
+    "whole_rehydration": "NOT_RETESTED",
+    "independent_host": "OPEN",
+    "credits": 0,
+    "suno_generation": "NOT_PERFORMED",
+    "peer_scope": "No peer proposal adopted; existing peer handoffs unrelated; no foreign activation or write",
+    "manifest_sha": "86f2ac0e1299ee2693b83302365ea806a1ee90fb",
+    "manifest_commit": "773c2ddaa77dbb46ae9fce2440e59bc5e089844f",
+    "fingerprints_sha": "35c711dd9e008f7c0d555aa255321041398aa2fa",
+    "metadata_commit": "d597ba350be709514287ffec7ece78801f5988e1",
+    "pointer_last": true,
+    "source_adoption": true,
+    "production_runtime_promotion": false,
+    "development_hold_preserved": true,
+    "release_binding_preserved": "lyvkai_108_scoped_release_binding_20261217",
+    "prior_fingerprint_repair_preserved": true
   }
 }
