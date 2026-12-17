@@ -3271,5 +3271,39 @@
       "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md",
       "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md"
     ]
+  },
+  "track_design_iphone_mcp_observed_production_20261217": {
+    "status": "PRODUCTIVE_SCOPED_EVIDENCE_BINDING_ONLY",
+    "scope": "TRACK_DESIGN_IPHONE_TO_MCP_OBSERVATION_AND_CREATOR_CLARIFICATION",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "f6a4c3ad67c5d4c9573e9e64b8eb70430ffc61d3"
+    },
+    "previous_source_blob": "b8fbe8eeae7307004da733db211e4400e977b049",
+    "renderer_guard_unchanged": "0e6eccb38c928a13a560deb50c9f5729b754b527",
+    "base_commit": "1d0f628c92c1760a5d76ba391075e24b09f6eafe",
+    "body_commit": "3126223d6341cf9684c8d5b62f5a177d5bbf14dc",
+    "recovery_branch": "backup/lyvra-pre-iphone-mcp-production-evidence-20261217-1d0f628",
+    "duration_route": "MCP uses 355 independent of initial device; no renderer change required",
+    "observed": {
+      "generation_calls": 1,
+      "completed_clips": 2,
+      "exact_field_readbacks": 2,
+      "workspace_membership_readbacks": 2,
+      "actual_duration_seconds": [
+        353.56,
+        353.92
+      ],
+      "audio_ending": "OPEN"
+    },
+    "historical_handoff": "CONTINUITY_EVIDENCE_ONLY; archive completion partial",
+    "privacy": "aggregate only, no private provider identifiers or payload",
+    "registered_carrier_count": 319,
+    "required_order_unchanged": true,
+    "plugin_release_mutation": false,
+    "host_acceptance": "INDEPENDENT_FRESH_HOST_OPEN",
+    "whole_rehydration": "PARTIAL_NOT_RETESTED",
+    "generalized_effect_promotion": false,
+    "credits_this_update": 0,
+    "development_hold_preserved": true
   }
 }
