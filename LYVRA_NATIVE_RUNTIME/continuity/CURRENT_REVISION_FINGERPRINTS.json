@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "40b9b42e0dc5e70cc392f075fd050bf9fcde23d3",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "ca03947bc6ede2f9685c6402289859d4d60a6856",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -323,7 +323,8 @@
     "LYVRA_NATIVE_RUNTIME/facets/music_memory/CREATOR_MCP_PRODUCTION_LEARNING_20261215.json": "b8fbe8eeae7307004da733db211e4400e977b049",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_107_SCOPED_RELEASE_BINDING_20261216.json": "ea5035dc5725149cbd7e11f131d2d2681141c451",
     "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/ADAPTIVE_C_DUAL_RELEASE_BINDING_20261216.json": "e2572477f3025f915d3dfb7e417df6400e794b37",
-    "LYVRA_NATIVE_RUNTIME/development/BOOTSTRAP_D_FRESH_CHAT_EVIDENCE_20261216.json": "767941b3f63069be4e1879b2cb607647e8064f33"
+    "LYVRA_NATIVE_RUNTIME/development/BOOTSTRAP_D_FRESH_CHAT_EVIDENCE_20261216.json": "767941b3f63069be4e1879b2cb607647e8064f33",
+    "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_108_SCOPED_RELEASE_BINDING_20261217.json": "1df6dff07a95197f959a6092e4ccdf8d1dcd66ee"
   },
   "validation_rule": "DIRECT_READ_SHA_MUST_MATCH_REGISTRY_AND_POINTER_EPOCH",
   "stale_policy": "MISMATCH_NE_CURRENT",
@@ -3045,5 +3046,23 @@
         "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
       }
     }
+  },
+  "lyvkai_108_scoped_release_binding_20261217": {
+    "status": "SCOPED_RELEASE_EVIDENCE_VERIFIED",
+    "version": "1.0.8",
+    "release_id": "splugrel_6b233210a52081919b0d1e73954c40b2",
+    "previous_release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_108_SCOPED_RELEASE_BINDING_20261217.json": "1df6dff07a95197f959a6092e4ccdf8d1dcd66ee"
+    },
+    "source_commit": "08e1e84cdfd6d29e7890dd8413401819ca31ce40",
+    "host": "READ_ONLY_CONNECTOR_3_OF_3; INDEPENDENT_FRESH_HOST_OPEN",
+    "workspace_runtime": "ASSIGNMENT_PENDING",
+    "production_runtime_promotion": false,
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true,
+    "supersedes_for_release_only": "lyvkai_107_scoped_release_binding_20261216",
+    "registered_carrier_count": 319,
+    "other_carriers_reused_same_base": true
   }
 }

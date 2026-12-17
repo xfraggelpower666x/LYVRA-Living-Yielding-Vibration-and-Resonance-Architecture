@@ -3119,5 +3119,21 @@
     "specialist": "ORIGINAL_SKILL_CONSULTATION_3_OF_3",
     "separate_agent": "NOT_VERIFIED",
     "recovery": "backup/lyvra-pre-d5-d9-e3bf006"
+  },
+  "lyvkai_108_scoped_release_binding_20261217": {
+    "status": "SCOPED_RELEASE_EVIDENCE_VERIFIED",
+    "version": "1.0.8",
+    "release_id": "splugrel_6b233210a52081919b0d1e73954c40b2",
+    "previous_release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+    "bindings": {
+      "LYVRA_NATIVE_RUNTIME/development/plugin_release_readbacks/LYVKAI_108_SCOPED_RELEASE_BINDING_20261217.json": "1df6dff07a95197f959a6092e4ccdf8d1dcd66ee"
+    },
+    "source_commit": "08e1e84cdfd6d29e7890dd8413401819ca31ce40",
+    "host": "READ_ONLY_CONNECTOR_3_OF_3; INDEPENDENT_FRESH_HOST_OPEN",
+    "workspace_runtime": "ASSIGNMENT_PENDING",
+    "production_runtime_promotion": false,
+    "requiredOrderUnchanged": true,
+    "developmentHoldPreserved": true,
+    "supersedes_for_release_only": "lyvkai_107_scoped_release_binding_20261216"
   }
 }
