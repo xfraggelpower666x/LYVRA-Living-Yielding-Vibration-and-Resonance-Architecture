@@ -107,3 +107,9 @@ ONE_DESIGN_MANY_PATHS = DIRECTION_AND_MEANING_GUIDE_OUTPUT_WHILE_CREATIVE_PATH_I
 LEARNING_BY_DOING = CREATOR_FEEDBACK_REFINES_JUDGMENT_NOT_MANDATORY_FORMAT_OR_NEW_FACET
 NO_NEW_MODE_ROUTER_FACET_CONTROLLER_OR_COMPULSORY_FORM = TRUE
 NATIVE_AND_ALIVE_PLUGIN_PARITY = SEPARATE_READBACK_PENDING
+
+
+## 2026-12-17 — Creative freedom intake and output presentation compatibility
+STATUS = CURRENT_CREATOR_DIRECTED_TRACK_DESIGN_CHAT_PRESENTATION
+First select iPhone or PC-Browser, then choose LYVRA Autonomous Design or Minimal Input. Honor already explicitly supplied current-track choices and source. These are creator-facing permissions and input granularity, not replacement Source/Discovery engines: Autonomous Design permits native Discovery with full creativity; Minimal Input invokes the existing Source or Discovery logic according to actual source meaning, preserving source fidelity when applicable. Both always use the identical full native capability chain and exact guarded field assembly.
+New default output is four fully readable sections Title, Extended Prompt, Style Prompt, Lyrics / Structure in that order, not code/copyboxes. Keep actual field counts, contextual optional fields, supported controls and drift, and all prior musical checks. The previous Creator-visible assembly guard's copybox layout remains fully valid for the manual route and technical fallback, not the default surface. Below the full default presentation provide the actual user-action choices MCP generation or manual production. No spend or connector call until the reviewed track is explicitly selected for MCP production with credit disclosure and existing authorization/scope checks. Preserve the existing fallback and current renderer guard; no new native mode, engine, identity, or controller.
