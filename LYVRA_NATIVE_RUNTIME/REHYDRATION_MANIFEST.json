@@ -3135,5 +3135,65 @@
     "requiredOrderUnchanged": true,
     "developmentHoldPreserved": true,
     "supersedes_for_release_only": "lyvkai_107_scoped_release_binding_20261216"
+  },
+  "track_design_intelligent_output_20261217": {
+    "status": "PRODUCTIVE_SCOPED_SOURCE_EVOLUTION",
+    "scope": "TRACK_DESIGN_CHAT_LOCAL_INPUT_OUTPUT_ONLY",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "13331ccac5935ee34597a5a1fa236a3e74baaad7",
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "89d6bde6d84d1716b984db4fdfbf211120064af6",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "ab4db40214edaa29e57a03f50edcf40a49d89613"
+    },
+    "previous_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "ea5e12c0fce6f0d08b154c5d43372d178e59dc7a",
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "79c61c0d413ef915e5c0be266987196a9516cee0",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "cc3504fd97f193d3581181bdc197fa0369ca75be"
+    },
+    "body_commit": "4b3e4505802d2d8d34df3d5c68e147e4da97aadd",
+    "base_commit": "0de10d8193f450699e607a73aa4021d38443b482",
+    "recovery_branch": "backup/lyvra-pre-track-intelligent-output-20261217-0de10d8",
+    "supersession": "Default copybox presentation only; full manual and technical copybox fallback preserved; source/discovery and music intelligence unchanged.",
+    "required_order_unchanged": true,
+    "registered_carrier_count": 319,
+    "static_changed_contract_checks": {
+      "pass": 17,
+      "checks": [
+        "two device choices",
+        "two creative permissions",
+        "reuse current context",
+        "source preservation",
+        "four ordered full sections",
+        "legacy fallback",
+        "exact UTF16",
+        "contextual controls and drift",
+        "real action",
+        "no spending before choice",
+        "manual no connector",
+        "stale design protection",
+        "MCP schema preservation",
+        "no blind retry",
+        "workspace scope",
+        "no new identity",
+        "all originals retained"
+      ],
+      "method": "V8 source assertions, original text prefix checks, exact direct source readbacks; not runtime tests"
+    },
+    "plugin_impact": {
+      "native": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "alive": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "lyvkai": "Existing 1.0.8 binding unchanged; no schema or release mutation",
+      "publication": "NOT_PERFORMED; protected development closure retained"
+    },
+    "independent_host": "OPEN",
+    "whole_rehydration": "NOT_RETESTED",
+    "suno_generation": "NOT_PERFORMED",
+    "credits": 0,
+    "other_carriers_reused_same_base": true,
+    "peer_scope": "No peer proposal adopted; existing CLIC handoff unrelated to track presentation; no foreign activation or write",
+    "required_track_contracts": [
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md",
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md"
+    ]
   }
 }
