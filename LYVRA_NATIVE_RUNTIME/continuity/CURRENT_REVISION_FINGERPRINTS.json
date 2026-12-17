@@ -26,7 +26,7 @@
     "LYVRA_NATIVE_RUNTIME/current/operations/OPERATIONS_CENTER.md": "79ae2c8d729cf9bf45aa5fa4f400059650c4434c",
     "LYVRA_NATIVE_RUNTIME/current/specialists/SPECIALIST_CONTINUITY.md": "69d7a10aa605c7dc1579db99a24ae063009d767c",
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_MUSIC_INTELLIGENCE.md": "db8a09aacfd29a837d07f7bc8e3a21049f2adc44",
-    "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "0e6eccb38c928a13a560deb50c9f5729b754b527",
+    "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "eed65cff48507549cd20e16d15b50c8fbdbe1f7e",
     "LYVRA_NATIVE_RUNTIME/current/music/SEMANTIC_CAUSAL_MUSIC_ANALYTICS.md": "e6c51293d72b56ebc24b8a1e217804da285695de",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/FACET_CONTRACT.md": "783860c266e92cfc65bd613b7eb23a5026f44353",
     "LYVRA_NATIVE_RUNTIME/facets/analytics/CURRENT_STATE.json": "8e94e0f93db9bb882bbe953f0d5318870fcd5aed",
@@ -50,7 +50,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "58a5a6f3ed5058e2724ef1330206b963d50181b9",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "bac6fa9090707ad26c40b4a71ad20ebb9cca580f",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -112,7 +112,7 @@
     "lyvra-plugin/account/releases/v0.13.16/PROVENANCE.json": "0987e1af78c2a00ce4aa650102841df807f27e56",
     "LYVRA_NATIVE_RUNTIME/current/governance/FACET_LIFECIRCLE_REHYDRATION.md": "0330b4536738516ed496e410cf8459de28713cc3",
     "LYVRA_NATIVE_RUNTIME/current/governance/FACET_SUB_LIFECIRCLE_REGISTRY.md": "9b2be7f5f4897520234ac3cadc71d53a85675e73",
-    "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "f23c23b2d68172aea862f87fe765025441d7455e",
+    "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "1d5af7937269fdafd3a962339873bb6a1a16cf00",
     "LYVRA_NATIVE_RUNTIME/current/self_conductor/SELF_CONDUCTOR_CONTINUITY.md": "ad64ef0c8db65fbfcb56371d68a9f4e2220d64e4",
     "LYVRA_NATIVE_RUNTIME/facets/studio2/FACET_CONTRACT.md": "048f6e780c2fc8709d95fbc931d04da286606d69",
     "LYVRA_NATIVE_RUNTIME/facets/studio2/SUB_REHYDRATION.md": "423de4024e6db4e074b4d9ee30dffaa3231cc286",
@@ -254,7 +254,7 @@
     "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/FACET_CONTRACT.md": "c36b0cb242a1db9882cd75ba37d5e3f332678223",
     "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/SUB_LIFECIRCLE.md": "a13376283683cd78ec498b11c17162ef19ba6d8f",
     "LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv/SUB_REHYDRATION.md": "47419b7063a31d3c6ffab498c185fa024d02c92c",
-    "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "d0daa3c61365c2a151601331a956fe2644dc1f5a",
+    "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "51edda6234ac9c24a4727ce91b53efa68242c195",
     "LYVRA_NATIVE_RUNTIME/current/thinking/DUAL_CODEFORGE_SEMANTIC_CAUSAL_RELATIONAL_LEARNING_20261024.md": "9a66168358d3885e8ed7c7face7f213433f5f727",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/relational-learning-core.mjs": "1243de0429a7e63118533351385827c861273d2b",
     "LYVRA_NATIVE_RUNTIME/facets/super_codeforge/relational-learning-core.test.mjs": "741256ee2234d896bd0739ef6478434b86118887",
@@ -3228,5 +3228,76 @@
     "development_hold_preserved": true,
     "manifest_sha": "58a5a6f3ed5058e2724ef1330206b963d50181b9",
     "manifest_commit": "0e086ae01a7d0da061822fef650e17b6edc9edf6"
+  },
+  "track_design_production_route_before_output_20261217": {
+    "status": "PRODUCTIVE_SCOPED_SOURCE_EVOLUTION",
+    "scope": "TRACK_DESIGN_CHAT_LOCAL_ROUTE_SELECTION_AND_OUTPUT_ONLY",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "1d5af7937269fdafd3a962339873bb6a1a16cf00",
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "eed65cff48507549cd20e16d15b50c8fbdbe1f7e",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "51edda6234ac9c24a4727ce91b53efa68242c195"
+    },
+    "previous_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_SUB_REHYDRATION.md": "f23c23b2d68172aea862f87fe765025441d7455e",
+      "LYVRA_NATIVE_RUNTIME/current/music/RENDERER_TRANSLATION_AND_OUTPUT_GUARD.md": "0e6eccb38c928a13a560deb50c9f5729b754b527",
+      "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_FULL_CAPABILITY_MODE_BRIDGE.md": "d0daa3c61365c2a151601331a956fe2644dc1f5a"
+    },
+    "base_commit": "c849142241985b530e9fba021b6f69fe6e971acd",
+    "body_commit": "ef92a4e4091b3028c9b45fe2202fc88b48cdb0c3",
+    "recovery_branch": "backup/lyvra-pre-production-route-before-output-20261217-c849142",
+    "supersession": "Prior two-stage intake and unconditional readable-default only; manual copyboxes become regular manual output plus technical fallback; MCP readable output retains separate scoped generation approval.",
+    "intake": [
+      "DEVICE",
+      "CREATIVE_PERMISSION",
+      "PRODUCTION_ROUTE"
+    ],
+    "manual": "four immediate exact copyboxes with applicable contextual extras; no MCP call",
+    "mcp": "complete readable fields; separate explicit generation approval",
+    "route_switch": "same approved creative design; presentation-only conversion preserves field strings; material translation changes reviewed; no automatic retry",
+    "duration_and_music_intelligence_unchanged": true,
+    "required_order_unchanged": true,
+    "registered_carrier_count": 319,
+    "checks": {
+      "pass": 22,
+      "checks": [
+        "three contextual questions",
+        "explicit choices reused",
+        "route before output",
+        "manual copyboxes immediate",
+        "manual no redundant plaintext",
+        "MCP readable",
+        "separate scoped authorization",
+        "workspace consent preserved",
+        "no repeat send",
+        "route switch both ways",
+        "same exact track",
+        "review material change",
+        "all creative capacities",
+        "functional semantic emojis",
+        "technical fallback",
+        "real supported action",
+        "route missing sample",
+        "iPhone manual sample",
+        "iPhone MCP sample",
+        "PC manual sample",
+        "explicit override sample",
+        "previous source byte-prefix preserved"
+      ],
+      "method": "V8 source assertions and separate route scenario model, not fresh host execution or actual copy behavior"
+    },
+    "plugin_impact": {
+      "native": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "alive": "Repo-driven entrypoint must honor latest current; fresh host adoption OPEN",
+      "lyvkai": "No schema or release change; provider authorization unchanged",
+      "publication": "NOT_PERFORMED; protected closure preserved"
+    },
+    "whole_rehydration": "NOT_RETESTED",
+    "independent_host": "OPEN",
+    "credits": 0,
+    "suno_generation": "NOT_PERFORMED",
+    "peer_scope": "No peer proposal adopted; no foreign activation or writes",
+    "development_hold_preserved": true,
+    "manifest_sha": "bac6fa9090707ad26c40b4a71ad20ebb9cca580f",
+    "manifest_commit": "88ecaf5ddf8766acf9dfbdfb0c827a1ce18911c2"
   }
 }
