@@ -168,5 +168,70 @@
     "anti_cloning": "Contextual diversity, no fixed quota or template",
     "next_probe": "Compare existing completed audio and actual request parameters where available; controlled manual/MCP duration comparison only with explicit production approval",
     "production_promotion": false
+  },
+  "iphone_to_mcp_route_observation_20261217": {
+    "status": "SCOPED_OBSERVED_PRODUCTION_EVIDENCE_NOT_GENERALIZED_RENDERER_EFFECT",
+    "date": "2026-12-17",
+    "source_commit": "1d0f628c92c1760a5d76ba391075e24b09f6eafe",
+    "renderer_guard_blob": "0e6eccb38c928a13a560deb50c9f5729b754b527",
+    "creator_clarification": "Initial device selection is not the final production route. iPhone manual remains adaptive when no verified Duration control; a subsequent explicitly authorized MCP submission uses 355 seconds by default regardless of initial device. Explicit track exceptions take precedence.",
+    "case": {
+      "device_selected": "IPHONE",
+      "creative_permission": "AUTONOMOUS_DESIGN",
+      "final_route": "MCP_DIRECT",
+      "duration_request_seconds": 355,
+      "duration_strict": false,
+      "authorized_generation_calls": 1,
+      "observed_generation_calls": 1,
+      "retry_calls": 0,
+      "clip_count": 2,
+      "completed_clips": 2,
+      "actual_duration_seconds": [
+        353.56,
+        353.92
+      ],
+      "absolute_deviation_seconds": [
+        1.44,
+        1.08
+      ],
+      "exact_title_extended_style_lyrics_readback": "2/2",
+      "extended_mapping": "full approved Extended into negative_style; supported positive intent retained in style and lyrics",
+      "semantic_emoji_survival": "exact field readback, not acoustic causal effect",
+      "controls_request_and_readback": {
+        "weirdness": 0.8,
+        "style_influence": 0.72,
+        "variety": 0,
+        "max_mode": true
+      },
+      "custom_model": "requested verified usable creator custom model; model ID not echoed in completion metadata",
+      "workspace_rule": "stable caller + local Europe/Berlin date; exact named unique workspace created on explicit additional approval",
+      "workspace_creation_observed_credit_delta": 0,
+      "workspace_membership_readback": "2/2 direct finished-library membership",
+      "observed_account_credit_balance_delta": 20,
+      "individual_credit_price": "not isolated from account delta",
+      "provider_connector_release": "1.0.9 direct metadata and selected original skill readback; native pointer 1.0.8 publication binding remains historical until separate governed integration",
+      "audio_ending": "NOT_LISTENED_OR_INDEPENDENTLY_ASSESSED",
+      "independent_fresh_host": "OPEN",
+      "whole_rehydration": "PARTIAL"
+    },
+    "interpretation": "Observed completion supports correct route parameter transmission, exact text survival and scoped membership only. Near-target duration does not establish exact duration guarantee, strict policy equivalence, musical ending quality, or positive interpretation of negative_style. Preserve existing current route rule; no code or renderer contract rewrite needed.",
+    "handoff_continuity": {
+      "audit_date": "2026-12-17",
+      "audit_base_commit": "1d0f628c92c1760a5d76ba391075e24b09f6eafe",
+      "archive_completeness": "PARTIAL",
+      "historical_zip_completion": "UNVERIFIED",
+      "d5": "HOLD",
+      "pet": "HOLD",
+      "d7_behavioral": "OPEN",
+      "no_foreign_activation": true
+    },
+    "promotion": {
+      "scoped_observation_recorded": true,
+      "generalized_effect_promotion": false,
+      "release_publication": false,
+      "full_host_acceptance": false
+    },
+    "privacy": "Sanitized aggregate provider evidence only; no account identifier, workspace or clip ID, exact prompt text, title, private receipt or private content.",
+    "update_cost": "No new production or provider credit spend for this update."
   }
 }
