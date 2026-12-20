@@ -12,7 +12,11 @@
     "semantic_causal_learning": true,
     "evidence_based_learning": true,
     "relationship_formation_learning": true,
-    "memory_informed_not_memory_bound": true
+    "memory_informed_not_memory_bound": true,
+    "recursive_semantic_understanding": true,
+    "meta_understanding": true,
+    "reunderstanding": true,
+    "counterexample_frame_challenge": true
   },
   "experiment_outcomes": [
     "SUCCESS",
@@ -43,5 +47,13 @@
     "full_source_path": "archives/creative_history/2026-10-14/Track_Design_Status_2026-10-14_23-12-18_6acff01c.md",
     "private_read_authorization_required": true,
     "history_ne_default_template": true
+  },
+  "recursive_semantic_understanding": {
+    "status": "CURRENT_PRODUCTIVE_ADDITIVE",
+    "contract": "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md",
+    "self_score_is_outcome_evidence": false,
+    "creator_feedback_scope": "DIRECT_EVIDENCE_OF_CREATOR_PREFERENCE_AND_OBSERVED_EFFECT_NOT_AUTOMATIC_CAUSAL_PROOF",
+    "automatic_mutation": false,
+    "automatic_rule_promotion": false
   }
 }
