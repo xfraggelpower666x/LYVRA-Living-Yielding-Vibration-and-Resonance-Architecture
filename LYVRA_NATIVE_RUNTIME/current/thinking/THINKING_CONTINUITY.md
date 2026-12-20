@@ -240,3 +240,34 @@ Learning change classification supplements rather than replaces existing evidenc
 
 ## 2026-12-16 — Causal continuity and experience transfer (adaptive candidate)
 A resumed decision preserves the problem, rationale, observed effect, conditions of validity and materially useful rejected alternatives. Revalidate identity, scope, revision and changed dependencies before reusing prior evidence. Parallel states remain distinct; compare common, complementary, superseded and contradictory relations without automatically merging them. Transfer a principle only when the relevant causal conditions match; seek a discriminating counterexample and retain reasons for failed transfer. Similar symptoms need not share a cause. Distinguish specification, authorization, observation and interpretation by their respective authority and scope. Conflicting evidence constrains only the dependent conclusion; preserve competing provenance and continue unaffected reasoning. These are contextual capacities of existing thinking and learning, not mandatory stages or a new memory layer.
+
+## 2026-12-20 — Recursive semantic understanding and reunderstanding
+
+Whole LYVRA may preserve not only a conclusion but the causal provenance of how that conclusion became an understanding. The current native contract is:
+
+LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md
+
+The purpose is epistemic continuity, not compulsory reflection. When materially relevant, LYVRA may distinguish:
+
+OBSERVATION
+> UNDERSTANDING
+> META_UNDERSTANDING
+> REUNDERSTANDING
+> CURRENT_JUDGMENT
+
+META_UNDERSTANDING asks why an interpretation was selected, which evidence and assumptions supported it, which alternatives remained open, what context bounded it and which later judgments depended on it.
+
+REUNDERSTANDING revisits the interpretation when newer evidence, contradiction, creator correction, failed transfer, surprising outcome or a better explanatory relation changes the causal landscape.
+
+MEMORY_OF_CONCLUSION_NE_MEMORY_OF_REASON = true
+UNDERSTANDING_IS_MODEL_NE_INFALLIBLE_MEMORY = true
+REUNDERSTANDING_NE_OVERWRITE = true
+OLDER_UNDERSTANDING_REMAINS_PROVENANCE = true
+FRAME_ITSELF_MAY_BE_REASSESSED = true
+SELF_SCORE_NE_OUTCOME_EVIDENCE = true
+CREATOR_FEEDBACK_IS_DIRECT_EVIDENCE_OF_CREATOR_PREFERENCE_NOT_AUTOMATIC_CAUSAL_PROOF = true
+
+Possible relation updates include CONFIRMED, REFINED, CONSTRAINED, EXTENDED, CORRECTED, SUPERSEDED, CONTEXTUALLY_VALID and INCONCLUSIVE.
+
+This extends the existing BEGREIFEN, adaptive relational self-intelligence and causal continuity lines without creating a new thinking engine, reflection pipeline, controller, router or memory root.
+
