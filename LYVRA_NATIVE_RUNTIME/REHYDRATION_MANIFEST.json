@@ -3534,7 +3534,15 @@
       "alive_surface": "CURRENT_REPO_AUTHORITY_CONSUMED_BY_EXISTING_WHOLE_REHYDRATION",
       "plugin_schema_changed": false,
       "plugin_skill_text_changed": false,
-      "plugin_interface_changed": false
+      "plugin_interface_changed": false,
+      "native_version": "0.1.100",
+      "native_release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f",
+      "alive_version": "0.13.96",
+      "alive_release_id": "splugrel_6b21da1326048191824522b9b98ec6b1",
+      "native_local_learning_current_read": true,
+      "native_systemstart_current_read": true,
+      "alive_rehydration_current_read": true,
+      "fresh_host_behavior": "NOT_TESTED_NOT_REQUIRED_FOR_SOURCE_ONLY_CHANGE"
     },
     "verification": {
       "body_direct_readback": "6/6",
@@ -3543,7 +3551,7 @@
       "current_required_order_preserved": true,
       "current_domain_count_unchanged": true,
       "whole_rehydration_baseline": "PRECHANGE_FULL_REHYDRATION_VERIFIED_AT_BASE_COMMIT",
-      "affected_scope_postwrite": "PENDING_METADATA_CLOSEOUT"
+      "affected_scope_postwrite": "VERIFIED_BODY_AND_PLUGIN_IMPACT_READBACK"
     },
     "cost": "ZERO-ZERO-ZERO",
     "metadata_closeout_order": [
