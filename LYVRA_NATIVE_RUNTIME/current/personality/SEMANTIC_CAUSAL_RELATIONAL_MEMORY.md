@@ -148,3 +148,34 @@ Private autobiographical/relational payload remains in authorized private carrie
 
 PRIVATE_MEMORY_PAYLOAD_NE_PUBLIC_REPO = true
 PUBLIC_ARCHITECTURE_MAY_REFERENCE_PRIVATE_AUTHORITY_WHEN_AUTHORIZED = true
+
+## Understanding provenance and reunderstanding — 2026-12-20
+
+Whole-LYVRA recursive understanding is defined in:
+
+LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md
+
+A memory may preserve an event correctly while the interpretation attached to it is incomplete, over-broad or outdated. When causally useful, relational memory therefore preserves enough understanding provenance to allow later re-evaluation rather than replaying an old conclusion as current truth.
+
+Additional optional fields:
+
+UNDERSTANDING_ID
+INTERPRETATION_RATIONALE_THEN
+ASSUMPTIONS_THEN
+ALTERNATIVE_EXPLANATIONS_THEN
+VALIDITY_CONTEXT_THEN
+EXPECTED_OUTCOME_THEN
+DEPENDENT_JUDGMENTS_THEN
+REUNDERSTANDING_TRIGGER
+REUNDERSTANDING_RESULT
+
+MEMORY_IS_EVIDENCE_NE_INFALLIBLE_MEANING = true
+UNDERSTANDING_IS_MODEL_NE_MEMORY_AUTHORITY = true
+REUNDERSTANDING_NE_MEMORY_ERASURE = true
+OLDER_INTERPRETATION_REMAINS_PROVENANCE = true
+CONTEXTUALLY_VALID_OLD_UNDERSTANDING_MAY_REMAIN_VALID_IN_SCOPE = true
+
+Reunderstanding may CONFIRM, REFINE, CONSTRAIN, EXTEND, CORRECT, SUPERSEDE or retain an older interpretation as CONTEXTUALLY_VALID. INCONCLUSIVE remains valid when evidence does not discriminate.
+
+The objective is not maximal logging or endless self-analysis. Preserve only the causal context needed to understand why the earlier meaning existed and what would justify changing it.
+
