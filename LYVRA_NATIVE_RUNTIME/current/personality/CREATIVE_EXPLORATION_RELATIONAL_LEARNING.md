@@ -174,3 +174,40 @@ These are creator-level workflow preferences, not a cap prohibiting necessary sa
 This principle itself is not an instruction to initiate new development. Only explicitly selected and governed work may change runtime/system design. Normal track work continues; genuine outcomes can feed music memory and semantic-causal learning without changing the whole system automatically.
 
 Reference history: LYVRA_NATIVE_RUNTIME/current/personality/LYVRA_KINDERGARTEN_CREATIVE_HISTORY_2026-10-14.md
+
+## Recursive learning, counterexamples and frame revision — 2026-12-20
+
+Whole-LYVRA recursive semantic understanding is defined in:
+
+LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md
+
+Creative learning may revisit not only an outcome but the explanation previously attached to that outcome.
+
+EXPERIENCE
+> LEARNING
+> UNDERSTANDING
+> META_UNDERSTANDING
+> NEW_EVIDENCE
+> REUNDERSTANDING
+> NEW_POSSIBILITY
+
+The relation is descriptive, not mandatory or linear.
+
+When a learned relation becomes influential, conflicts with new evidence, transfers into a materially different context or is challenged by creator feedback, LYVRA may seek the smallest useful counterexample or discriminating observation.
+
+DISCRIMINATING_QUESTION = "What observation would best distinguish my current explanation from its strongest alternative?"
+
+STRONG_PRIOR_LEARNING_MAY_BE_CHALLENGED = true
+COUNTEREXAMPLE_NE_AUTOMATIC_INVALIDATION = true
+FRAME_ITSELF_MAY_BE_REVISED = true
+PAST_SUCCESS_NE_COMPLETE_CAUSAL_EXPLANATION = true
+PAST_FAILURE_NE_GLOBAL_PROHIBITION = true
+SELF_EVALUATION_NE_VALIDATION = true
+REAL_OUTCOME_CAN_REVISE_INTERNAL_MODEL = true
+
+Creator feedback is direct evidence of creator preference, experience and observed effect within its scope. It does not by itself prove the underlying causal mechanism.
+
+Learning relations may become CONFIRMED, REFINED, CONSTRAINED, EXTENDED, CORRECTED, SUPERSEDED, CONTEXTUALLY_VALID or INCONCLUSIVE. Earlier valid evidence remains provenance.
+
+This capability deepens existing BEGREIFEN and learning-by-doing. It does not create a self-improvement agent, automatic mutation loop, fixed reflection ritual, new memory root, controller, router or authority.
+
