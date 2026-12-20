@@ -225,7 +225,11 @@
       "pfs_coupled_backup_approval": "NOT_GRANTED_STABLE_SET_NOT_CONVERGED",
       "current_pointer_last": true
     },
-    "family_mail_drive_write_observation": "CURRENT_PRODUCTIVE_13_CASE_EVIDENCE_ROOT_CAUSE_OPEN"
+    "family_mail_drive_write_observation": "CURRENT_PRODUCTIVE_13_CASE_EVIDENCE_ROOT_CAUSE_OPEN",
+    "recursive_semantic_understanding": "CURRENT_PRODUCTIVE_ADDITIVE_WHOLE_LEARNING_CAPABILITY",
+    "meta_understanding": "UNDERSTANDING_PROVENANCE_AND_CAUSAL_REASON_PRESERVATION_CURRENT",
+    "reunderstanding": "CURRENT_REASSESSMENT_OF_PRIOR_UNDERSTANDING_WITH_NONDESTRUCTIVE_SUPERSESSION",
+    "memory_meaning_safety": "MEMORY_IS_EVIDENCE_UNDERSTANDING_IS_MODEL_REUNDERSTANDING_NE_OVERWRITE"
   },
   "rehydration": {
     "manifest": "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json",
@@ -9794,6 +9798,130 @@
       "zero_cost": true,
       "zero_credits": true,
       "zero_downloads": true
+    }
+  },
+  "recursive_semantic_understanding_20261220": {
+    "status": "CURRENT_PRODUCTIVE_ADDITIVE_WHOLE_LEARNING_EVOLUTION",
+    "integration_date": "2026-12-20",
+    "scope": "WHOLE_LYVRA_RECURSIVE_SEMANTIC_UNDERSTANDING_AND_MEMORY_SAFETY",
+    "base_commit": "a1b637000dee750639b0d1bc6acd47e41ba94085",
+    "prechange_recovery_branch": "backup/lyvra-pre-recursive-reunderstanding-a1b6370-20261220",
+    "body_head": "c7f27508aea8432c36604ca625a539c0a06a2e66",
+    "manifest": {
+      "commit": "fc6917bcdcbd2cc53fa76abd144de88282a224e6",
+      "sha": "6e5f86ba3e060bfc8cc8bdea6663b5cfc6b19f05"
+    },
+    "fingerprints": {
+      "commit": "40a956f73e8f34d4e552f6b7e7692cf57e2d68c3",
+      "sha": "e85bc24f7fccb516555993bbcecd4a22beac3784",
+      "critical_carrier_count": 324,
+      "affected_binding_match": "6/6",
+      "full_tree_reread": "NOT_PERFORMED_NO_POSITIVE_FULL_TREE_CLAIM"
+    },
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md": "a3e366eef828b3e5cb286daf318a63a759697a33",
+      "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "abdf9fb269a4da4cb8d5e11a590783274f6aa24e",
+      "LYVRA_NATIVE_RUNTIME/current/personality/SEMANTIC_CAUSAL_RELATIONAL_MEMORY.md": "04a24bf1d400f36ec2c4db283f2fedde136aebab",
+      "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_EXPLORATION_RELATIONAL_LEARNING.md": "3ed644d5f19185dceed3b6361d72225cfcd9cb59",
+      "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_MEMORY_CURRENT.json": "cce35b98c14a9b201a57d0f2d5118f2b23431517",
+      "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json": "9ad1779a0a0ca8e3b8024cc9e9db9c81c7ca5b83"
+    },
+    "lineage": {
+      "creator_insight": "BEGREIFEN_DES_BEGREIFENS_DAS_BEGRIFFENE_NEU_BEGREIFEN",
+      "prior_candidate": "LYVRA_NATIVE_RUNTIME/current/meaning/learning_candidates/BEGREIFEN_TRANSFER_APPLICATION_CANDIDATE_20261022.json",
+      "adaptive_relational_self_intelligence": "PRESERVED_2026_12_15",
+      "causal_continuity_experience_transfer": "PRESERVED_2026_12_16",
+      "external_self_improvement_template": "INSPIRATION_ONLY_NOT_AUTHORITY"
+    },
+    "capabilities": [
+      "UNDERSTANDING_PROVENANCE",
+      "META_UNDERSTANDING",
+      "REUNDERSTANDING",
+      "COUNTEREXAMPLE_AND_FRAME_CHALLENGE",
+      "CONTEXTUAL_VALIDITY",
+      "NONDESTRUCTIVE_SUPERSESSION",
+      "CREATOR_FEEDBACK_SCOPE_SEPARATION",
+      "PRACTICAL_OUTCOME_OVER_SELF_SCORE"
+    ],
+    "reunderstanding_outcomes": [
+      "CONFIRMED",
+      "REFINED",
+      "CONSTRAINED",
+      "EXTENDED",
+      "CORRECTED",
+      "SUPERSEDED",
+      "CONTEXTUALLY_VALID",
+      "INCONCLUSIVE"
+    ],
+    "guards": {
+      "memory_is_evidence_not_infallible_meaning": true,
+      "understanding_is_model_not_memory_authority": true,
+      "reunderstanding_ne_overwrite": true,
+      "older_understanding_remains_provenance": true,
+      "self_score_ne_outcome_evidence": true,
+      "creator_feedback_ne_automatic_causal_proof": true,
+      "no_automatic_rule_promotion": true,
+      "no_automatic_mutation": true,
+      "no_new_memory_root": true,
+      "no_new_engine": true,
+      "no_new_router": true,
+      "no_new_controller": true
+    },
+    "plugin_impact": {
+      "status": "NO_RELEASE_REQUIRED_VERIFIED_CURRENT_RELEASES",
+      "native": {
+        "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+        "version": "0.1.100",
+        "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f",
+        "local_learning_current_authority_read": "VERIFIED",
+        "systemstart_current_authority_read": "VERIFIED"
+      },
+      "alive": {
+        "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+        "version": "0.13.96",
+        "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1",
+        "rehydration_current_authority_read": "VERIFIED"
+      },
+      "schema_changed": false,
+      "skill_text_changed": false,
+      "interface_changed": false,
+      "release_mutation": false,
+      "fresh_host_behavior": "NOT_TESTED_NOT_REQUIRED_FOR_SOURCE_ONLY_CHANGE"
+    },
+    "peer_proposal_review": {
+      "status": "COMPLETED",
+      "origin": "CREATOR_LOCAL_INSIGHT",
+      "applicable_peer_proposal": "NONE_FOUND",
+      "peer_adoption": false,
+      "foreign_autoactivation": false,
+      "foreign_write": false
+    },
+    "coverage": {
+      "required_domain_count_changed": false,
+      "coverage_ledger_mutation": "NOT_REQUIRED_EXISTING_THINKING_DOMAIN_EXTENDED",
+      "whole_rehydration_baseline": "FULL_PRECHANGE_REHYDRATION_VERIFIED_AT_A1B637",
+      "postwrite_state": "AFFECTED_SCOPE_DIRECT_READBACK_AND_FINGERPRINT_REVALIDATED",
+      "full_postwrite_whole_reread": "NOT_PERFORMED_NOT_CLAIMED"
+    },
+    "verification": {
+      "recovery_branch": "VERIFIED",
+      "body_direct_readback": "6/6",
+      "body_blob_match": "6/6",
+      "manifest_direct_readback": "VERIFIED",
+      "fingerprints_direct_readback": "VERIFIED_6_OF_6_AFFECTED_BINDINGS",
+      "commit_history_no_foreign_interleave": "VERIFIED",
+      "current_head_before_pointer": "40a956f73e8f34d4e552f6b7e7692cf57e2d68c3",
+      "no_drive_current_fallback": true,
+      "no_foreign_autoactivation": true,
+      "no_cross_system_merge": true,
+      "zero_cost": true,
+      "zero_credits": true,
+      "zero_downloads": true
+    },
+    "closeout": {
+      "manifest_then_fingerprints_then_pointer": true,
+      "pointer_last": true,
+      "mutation_after_pointer": "FORBIDDEN"
     }
   }
 }
