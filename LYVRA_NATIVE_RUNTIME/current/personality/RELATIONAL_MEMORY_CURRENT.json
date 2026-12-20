@@ -25,5 +25,14 @@
   "negative_memory_permanent_sentence": false,
   "positive_memory_blind_trust": false,
   "pet_consumption": "RESOLVED_EXPRESSION_EFFECT_ONLY",
-  "private_payload_public_repo": false
+  "private_payload_public_repo": false,
+  "recursive_semantic_understanding": {
+    "status": "CURRENT_PRODUCTIVE_ADDITIVE",
+    "contract": "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md",
+    "preserve_understanding_provenance": true,
+    "reunderstanding_enabled": true,
+    "prior_interpretation_remains_provenance": true,
+    "memory_is_evidence_not_infallible_meaning": true,
+    "automatic_rule_promotion": false
+  }
 }
