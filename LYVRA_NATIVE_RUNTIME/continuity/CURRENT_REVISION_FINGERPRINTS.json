@@ -3368,8 +3368,8 @@
       "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json": "9ad1779a0a0ca8e3b8024cc9e9db9c81c7ca5b83"
     },
     "manifest": {
-      "sha": "784e2f67a17238d0e0e9857c9823d16af8347728",
-      "commit": "b01a7444dd38843b3ecdaf7f683ec1d93d853bfc"
+      "sha": "6e5f86ba3e060bfc8cc8bdea6663b5cfc6b19f05",
+      "commit": "fc6917bcdcbd2cc53fa76abd144de88282a224e6"
     },
     "prior_registered_carrier_count": 319,
     "registered_carrier_count_after_update": 324,
