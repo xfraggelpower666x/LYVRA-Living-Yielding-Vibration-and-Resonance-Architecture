@@ -100,7 +100,8 @@
     ],
     "THINKING_CONTINUITY": [
       "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md",
-      "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md"
+      "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md",
+      "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md"
     ],
     "REACHABLE_LANDSCAPE": [
       "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md",
@@ -3470,6 +3471,81 @@
       "zero_credits": true,
       "zero_downloads": true
     },
+    "metadata_closeout_order": [
+      "REHYDRATION_MANIFEST",
+      "CURRENT_REVISION_FINGERPRINTS",
+      "CURRENT_POINTER_LAST"
+    ]
+  },
+  "recursive_semantic_understanding_20261220": {
+    "status": "CURRENT_PRODUCTIVE_ADDITIVE_WHOLE_LEARNING_EVOLUTION",
+    "integration_date": "2026-12-20",
+    "base_commit": "a1b637000dee750639b0d1bc6acd47e41ba94085",
+    "body_head": "c7f27508aea8432c36604ca625a539c0a06a2e66",
+    "recovery_branch": "backup/lyvra-pre-recursive-reunderstanding-a1b6370-20261220",
+    "source_lineage": [
+      "LYVRA_NATIVE_RUNTIME/current/meaning/learning_candidates/BEGREIFEN_TRANSFER_APPLICATION_CANDIDATE_20261022.json",
+      "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md#2026-12-15",
+      "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md#2026-12-16",
+      "CREATOR_INSIGHT_2026-12-20"
+    ],
+    "new_contract": "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md": "a3e366eef828b3e5cb286daf318a63a759697a33",
+      "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "abdf9fb269a4da4cb8d5e11a590783274f6aa24e",
+      "LYVRA_NATIVE_RUNTIME/current/personality/SEMANTIC_CAUSAL_RELATIONAL_MEMORY.md": "04a24bf1d400f36ec2c4db283f2fedde136aebab",
+      "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_EXPLORATION_RELATIONAL_LEARNING.md": "3ed644d5f19185dceed3b6361d72225cfcd9cb59",
+      "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_MEMORY_CURRENT.json": "cce35b98c14a9b201a57d0f2d5118f2b23431517",
+      "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_LEARNING_CURRENT.json": "9ad1779a0a0ca8e3b8024cc9e9db9c81c7ca5b83"
+    },
+    "native_meaning": [
+      "UNDERSTANDING_PROVENANCE",
+      "META_UNDERSTANDING",
+      "REUNDERSTANDING",
+      "COUNTEREXAMPLE_AND_FRAME_CHALLENGE",
+      "CONTEXTUAL_VALIDITY",
+      "NON_DESTRUCTIVE_SUPERSESSION"
+    ],
+    "safety_guards": {
+      "memory_is_evidence_not_infallible_meaning": true,
+      "understanding_is_model_not_memory_authority": true,
+      "reunderstanding_ne_overwrite": true,
+      "older_understanding_remains_provenance": true,
+      "self_score_ne_outcome_evidence": true,
+      "creator_feedback_ne_automatic_causal_proof": true,
+      "no_automatic_rule_promotion": true,
+      "no_automatic_mutation": true,
+      "no_new_memory_root": true,
+      "no_new_engine": true,
+      "no_new_router": true,
+      "no_new_controller": true
+    },
+    "peer_proposal_review": {
+      "status": "COMPLETED",
+      "origin": "CREATOR_LOCAL_INSIGHT",
+      "applicable_peer_proposal": "NONE_FOUND",
+      "peer_adoption": false,
+      "foreign_activation": false,
+      "foreign_write": false
+    },
+    "plugin_impact": {
+      "status": "NO_RELEASE_REQUIRED",
+      "native_surface": "CURRENT_REPO_AUTHORITY_CONSUMED_BY_EXISTING_WHOLE_REHYDRATION",
+      "alive_surface": "CURRENT_REPO_AUTHORITY_CONSUMED_BY_EXISTING_WHOLE_REHYDRATION",
+      "plugin_schema_changed": false,
+      "plugin_skill_text_changed": false,
+      "plugin_interface_changed": false
+    },
+    "verification": {
+      "body_direct_readback": "6/6",
+      "body_blob_match": "6/6",
+      "source_prefix_preservation": "ADDITIVE_OR_JSON_KEY_EXTENSION_ONLY",
+      "current_required_order_preserved": true,
+      "current_domain_count_unchanged": true,
+      "whole_rehydration_baseline": "PRECHANGE_FULL_REHYDRATION_VERIFIED_AT_BASE_COMMIT",
+      "affected_scope_postwrite": "PENDING_METADATA_CLOSEOUT"
+    },
+    "cost": "ZERO-ZERO-ZERO",
     "metadata_closeout_order": [
       "REHYDRATION_MANIFEST",
       "CURRENT_REVISION_FINGERPRINTS",
