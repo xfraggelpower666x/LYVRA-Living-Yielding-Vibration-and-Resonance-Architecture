@@ -21,13 +21,13 @@
   "plugin_surfaces": {
     "native": {
       "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
-      "version": "0.1.54",
-      "release_id": "pluginrel_6ac89090b5f48191b647e3db5c54ea28"
+      "version": "0.1.100",
+      "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f"
     },
     "account": {
       "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
-      "version": "0.13.49",
-      "release_id": "pluginrel_6ac893be2c9481919431ad52d92f0777"
+      "version": "0.13.96",
+      "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
     }
   },
   "website_deployment": {
@@ -118,5 +118,23 @@
   },
   "browser_visual_readback": "PASS_FOUR_FACETS_YAWN_STOMP_HUMOR",
   "plugin_host_visual_readback": "UNVERIFIED",
-  "rate_limit_repair": "LYVRA_PET/verification/RATE_LIMIT_REPAIR_2_3_4_2026-10-08.json"
+  "rate_limit_repair": "LYVRA_PET/verification/RATE_LIMIT_REPAIR_2_3_4_2026-10-08.json",
+  "plugin_surfaces_previous": {
+    "native": {
+      "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+      "version": "0.1.54",
+      "release_id": "pluginrel_6ac89090b5f48191b647e3db5c54ea28"
+    },
+    "account": {
+      "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+      "version": "0.13.49",
+      "release_id": "pluginrel_6ac893be2c9481919431ad52d92f0777"
+    }
+  },
+  "plugin_surfaces_source": {
+    "pointer": "LYVRA_NATIVE_RUNTIME/CURRENT_POINTER.json (branch lyvra)",
+    "pointer_head": "c67da2fea23a10fd26a60a929909ea8365320b71",
+    "binding": "current_original_release_binding_20261216"
+  },
+  "plugin_surfaces_sync_note": "Versions refreshed 2026-12-22 from CURRENT_POINTER.json binding 20261216. Previous 0.1.54 / 0.13.49 were stale."
 }
