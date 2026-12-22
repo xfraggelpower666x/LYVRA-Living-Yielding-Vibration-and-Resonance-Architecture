@@ -1,0 +1,5 @@
+LYVRA_PET/browser/assets/spritesheet-extended.png
+sha256=f5129134e46e492bf7ef34da83c0cd4c75f9f0051553cc60880b4ab47e1d6fba
+bytes=1961745
+dimensions=1536x2288
+cells=8x11 (192x208)

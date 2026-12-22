@@ -19,7 +19,21 @@ document.addEventListener('visibilitychange',updateAnimation);reduce.addEventLis
 
 // Automatic, read-only source binding. Repository status is never treated as live emotion or host-render evidence.
 const binding=document.createElement('p');binding.className='petDashNote';binding.setAttribute('role','status');binding.setAttribute('aria-live','polite');binding.textContent='Pet startet automatisch · semantischer Live-Kontext nicht verbunden';
+
 controls.insertAdjacentElement('afterend',binding);
+// Reserve the error slot now, inside the Pet panel, so a signed-source outage
+// cannot render outside the dashboard.
+let signedNoteEl=document.createElement('p');
+signedNoteEl.className='petDashNote';
+signedNoteEl.setAttribute('role','status');
+signedNoteEl.setAttribute('aria-live','polite');
+signedNoteEl.hidden=true;
+binding.insertAdjacentElement('afterend',signedNoteEl);
+function setSignedNote(detail){
+ if(!signedNoteEl)return;
+ signedNoteEl.hidden=false;
+ signedNoteEl.textContent='Signed-Pipeline: '+detail+' · ruhige Präsenz';
+}
 const api='https://api.github.com/repos/xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture';
 const raw='https://raw.githubusercontent.com/xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture/';
 let bindingTicket=0,lastBindingAttempt=0;
@@ -71,14 +85,28 @@ async function autoBind(){
   signedCheckedAt=Date.now();const ticket=++signedTicket;
   try{
    const response=await fetch(signedEndpoint,{cache:'no-store',headers:{Accept:'application/json'}});
-   if(!response.ok)throw Error('SIGNED_SOURCE_UNAVAILABLE');
-   const data=await response.json();if(ticket!==signedTicket)return;
-   if(data?.status==='NO_APPROVED_EVENT'||data?.status==='EXPIRED'||data?.status==='NOT_CONFIGURED'){resetSigned();return;}
-   if(!(await verifySigned(data))||ticket!==signedTicket){resetSigned();return;}
+   const data=await response.json().catch(()=>null);
+   if(ticket!==signedTicket)return;
+   // Normal, non-error answers: no approved event yet / expired / not configured.
+   // The Pet stays calm, and the reason is shown so idle is not mistaken for an outage.
+   if(data?.status==='NO_APPROVED_EVENT'||data?.status==='EXPIRED'||data?.status==='NOT_CONFIGURED'){
+    if(ticket===signedTicket)setState('idle');
+    return;
+   }
+   if(!response.ok)throw Error('SIGNED_SOURCE_UNAVAILABLE_'+response.status);
+   if(!data||!(await verifySigned(data))||ticket!==signedTicket){if(ticket===signedTicket)resetSigned();return;}
    resetSigned();activeSigned=true;setState(expressionMap[data.event.kind],true);
    const remaining=Math.max(0,60000-(Date.now()-Date.parse(data.event.observed_at)));
    expireTimer=setTimeout(resetSigned,remaining);
-  }catch{if(ticket===signedTicket)resetSigned();}
+  }catch(e){
+   if(ticket!==signedTicket)return;
+   // Surface the real cause instead of silently showing "demo".
+   const msg=String(e&&e.message||'unknown');
+   const http=/SIGNED_SOURCE_UNAVAILABLE_([0-9]{3})/.exec(msg);
+   const detail=http?('HTTP '+http[1]):('Netzwerk/Fehler: '+msg);
+   setState('idle');
+   setSignedNote(detail);
+  }
  }
 
 setState('idle');setMode('mini');

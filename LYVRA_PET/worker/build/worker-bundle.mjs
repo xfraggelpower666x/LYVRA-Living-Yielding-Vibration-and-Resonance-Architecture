@@ -43,8 +43,21 @@ const FACETS=['whole','track_design','speech_design','suno_studio_2'];
 const githubReadStates=new WeakMap();
 function numericHeader(response,name){const value=response.headers.get(name);return value!==null&&/^[0-9]+$/.test(value)&&Number.isSafeInteger(Number(value))?Number(value):null;}
 function publicNativeSourceFailure(error){
- if(error?.nativeDiagnostic)return {status:'SOURCE_UNAVAILABLE',reason:error.message,diagnostic:error.nativeDiagnostic,retry_at:error.retryAt};
- return {status:'SOURCE_UNAVAILABLE',reason:/^NATIVE_SOURCE_HTTP_[0-9]{3}$/.test(error?.message||'')?error.message:'NATIVE_SOURCE_OR_APPROVAL_REJECTED'};
+ // Machine-readable cause. The browser must distinguish
+ //   NO_APPROVED_EVENT (normal idle state)
+ // from SOURCE_UNAVAILABLE (GitHub/transport outage) and from a malformed
+ // approval, instead of collapsing everything into one generic 503.
+ if(error?.nativeDiagnostic){
+  return {status:'SOURCE_UNAVAILABLE',reason:error.message,diagnostic:error.nativeDiagnostic,retry_at:error.retryAt};
+ }
+ const message=String(error?.message||'');
+ const http=/^NATIVE_SOURCE_HTTP_([0-9]{3})$/.exec(message);
+ if(http)return {status:'SOURCE_UNAVAILABLE',reason:message,diagnostic:{category:'GITHUB_HTTP_REJECTED',http_status:Number(http[1])}};
+ if(message==='Native approval missing'||message==='Invalid public expression'||message==='Dedicated native publication required'){
+  return {status:'NO_APPROVED_EVENT',reason:message,diagnostic:{category:'NO_SIGNABLE_APPROVAL'}};
+ }
+ if(message==='Invalid native HEAD')return {status:'SOURCE_UNAVAILABLE',reason:message,diagnostic:{category:'INVALID_HEAD'}};
+ return {status:'SOURCE_UNAVAILABLE',reason:message||'NATIVE_SOURCE_OR_APPROVAL_REJECTED',diagnostic:{category:'UNEXPECTED_INTERNAL_ERROR'}};
 }
 async function githubFailure(response,now){
  const remaining=numericHeader(response,'x-ratelimit-remaining'),reset=numericHeader(response,'x-ratelimit-reset'),retry=numericHeader(response,'retry-after');
@@ -400,8 +413,16 @@ export default {
 
     if(url.pathname==="/native-expression"){
       if(request.method!=="GET")return json({status:"METHOD_NOT_ALLOWED"},405);
-      try{return json(await produceRepositoryEnvelope({privateKey:env.LYVRA_PET_SIGNING_KEY,keyId:env.LYVRA_PET_KEY_ID}));}
-      catch(e){return json(publicNativeSourceFailure(e),503);}
+      try{
+        // Resolved values (APPROVED / NO_APPROVED_EVENT / EXPIRED / NOT_CONFIGURED)
+        // are normal answers and stay 200 with their machine-readable status.
+        return json(await produceRepositoryEnvelope({privateKey:env.LYVRA_PET_SIGNING_KEY,keyId:env.LYVRA_PET_KEY_ID}));
+      }catch(e){
+        const failure=publicNativeSourceFailure(e);
+        // Only genuine unavailability (GitHub/transport) is a 503.
+        const status=failure.status==="SOURCE_UNAVAILABLE"?503:200;
+        return new Response(JSON.stringify(failure),{status,headers:{...cors,"content-type":"application/json","cache-control":"no-store"}});
+      }
     }
     if(url.pathname.startsWith('/asset/poses/')){
       const name=url.pathname.slice('/asset/poses/'.length).replace(/\.png$/,'');
