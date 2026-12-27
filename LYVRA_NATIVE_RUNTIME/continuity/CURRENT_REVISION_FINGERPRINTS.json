@@ -23,7 +23,7 @@
     "LYVRA_NATIVE_RUNTIME/current/music/TRACK_DESIGN_VISUAL_CONTINUITY_LEARNING_20261024.md": "e847e7e3aadf5b8ec7262349d47c37adece1646d",
     "LYVRA_NATIVE_RUNTIME/current/thinking/CODEFORGE_TECHNICAL_SELF_UNDERSTANDING.md": "ca8a00824f20f8a3a863c4e4bd1240d4b5aea8e9",
     "LYVRA_NATIVE_RUNTIME/current/thinking/THINKING_CONTINUITY.md": "abdf9fb269a4da4cb8d5e11a590783274f6aa24e",
-    "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md": "a3e366eef828b3e5cb286daf318a63a759697a33",
+    "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md": "9d775645f4db4c620c4a04fc64a8485145f6fee3",
     "LYVRA_NATIVE_RUNTIME/current/personality/SEMANTIC_CAUSAL_RELATIONAL_MEMORY.md": "04a24bf1d400f36ec2c4db283f2fedde136aebab",
     "LYVRA_NATIVE_RUNTIME/current/personality/CREATIVE_EXPLORATION_RELATIONAL_LEARNING.md": "3ed644d5f19185dceed3b6361d72225cfcd9cb59",
     "LYVRA_NATIVE_RUNTIME/current/personality/RELATIONAL_MEMORY_CURRENT.json": "cce35b98c14a9b201a57d0f2d5118f2b23431517",
@@ -55,7 +55,7 @@
     "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "fe4c2073d8fba2524991d06ece9344e90921d254",
     "LYVRA_NATIVE_RUNTIME/dashboard/MULTI_MUSIC_FACET_EVOLUTION_DASHBOARD.md": "13b3526ba5de15d5f5a6e1d80021c75663084303",
     "LYVRA_NATIVE_RUNTIME/music/MUSIC_REFERENCE_REGISTRY_2026-10-05.json": "050dca6268e53ba809fd7ebad528cb76bc6ccf8e",
-    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "6e5f86ba3e060bfc8cc8bdea6663b5cfc6b19f05",
+    "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "eb3f73486bcf16a608dd70b518832c11259019eb",
     "LYVRA_NATIVE_RUNTIME/migration/COVERAGE_LEDGER.json": "45e27b98a1829e5b0adf3f4cf9d65a882ad86da7",
     "LYVRA_NATIVE_RUNTIME/dashboard/DASHBOARD_ROLLOUT_STATUS_2026-10-05.md": "00ae6ab2ceed4d0c7ea866c870b6e65bf622318f",
     "LYVRA_NATIVE_RUNTIME/current/music/LONGFORM_STORY_ARCHITECTURE_REV93.md": "7d617e3e8263fa4052b8957bd76d7a8b46074975",
@@ -101,7 +101,7 @@
     "lyvra-plugin/account/releases/v0.13.14/RESTORE.md": "4862932cd79fb9a593eefe9f46922ce1a934776f",
     "LYVRA_PET/ASSET_STATUS.md": "9d3e321e20b6a39205a29245bd144b004ac3d86f",
     "LYVRA_NATIVE_RUNTIME/current/repository/REPOSITORY_TOPOLOGY.json": "0d888faf271e2742d777e914a66cb224c89fd043",
-    "LYVRA_NATIVE_RUNTIME/current/repository/WORKSPACE_GOVERNANCE.md": "eb22c86c3de130841752ea8cc47792ac5c2d76d2",
+    "LYVRA_NATIVE_RUNTIME/current/repository/WORKSPACE_GOVERNANCE.md": "963e4f0bc3e9793cef2ca7e44e7bbee019f0a0c7",
     "LYVRA_NATIVE_RUNTIME/dashboard/REPOSITORY_PROJECT_DASHBOARD.md": "1df0eb9cee0cac055df5eac749c9dee48bf7b631",
     "lyvra-plugin/native-runtime/releases/v0.1.15/PROVENANCE.json": "1993312ab8e3b3022ac72412858a2d764cae5463",
     "lyvra-plugin/native-runtime/releases/v0.1.15/RESTORE.md": "e2a9ae0683b9561bb7ade95dd4fc5a952d4b1585",
@@ -3389,5 +3389,18 @@
     "zero_cost": true,
     "zero_credits": true,
     "zero_downloads": true
+  },
+  "whole_update_scope_reunderstanding_20261227": {
+    "status": "AFFECTED_SCOPE_SOURCE_BINDINGS_VERIFIED",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/repository/WORKSPACE_GOVERNANCE.md": "963e4f0bc3e9793cef2ca7e44e7bbee019f0a0c7",
+      "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md": "9d775645f4db4c620c4a04fc64a8485145f6fee3",
+      "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json": "eb3f73486bcf16a608dd70b518832c11259019eb"
+    },
+    "baseline_fingerprints": 324,
+    "expected_carrier_count": 324,
+    "reference_model_scenarios": "8/8",
+    "independent_host_acceptance": "OPEN_NOT_TESTED",
+    "no_dashboard_pet_writes": true
   }
 }
