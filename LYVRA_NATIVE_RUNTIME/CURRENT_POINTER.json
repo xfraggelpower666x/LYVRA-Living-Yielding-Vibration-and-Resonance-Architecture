@@ -9950,5 +9950,63 @@
     "zero_credits": true,
     "zero_downloads": true,
     "pointer_last": true
+  },
+  "pet_dashboard_source_fingerprint_reconciliation_20261227": {
+    "status": "PRODUCTIVE_REPOSITORY_SOURCE_METADATA_RECONCILED_LIVE_ACCEPTANCE_OPEN",
+    "scope": "FOUR_EXISTING_PET_SOURCE_FINGERPRINTS_ONLY",
+    "base_commit": "79cb4d4bb5de95722d018774b9deabbb9c79618a",
+    "recovery_branch": "backup/lyvra-pre-pet-fingerprint-reconcile-20261227-79cb4d4",
+    "prior_verified_head": "c67da2fea23a10fd26a60a929909ea8365320b71",
+    "previous_registry_sha": "c0e0f5b90c10462b5b578ca65e4ba5dfb3be78de",
+    "registry_commit": "b67644bc1c1ee38af000e6820c2b1e2e2e81d9a3",
+    "registry_sha": "ee42733124a1f4ce74784a27fb0cf9aed2984878",
+    "manifest_sha": "6e5f86ba3e060bfc8cc8bdea6663b5cfc6b19f05",
+    "registered_carrier_count": 324,
+    "previous_bindings": {
+      "LYVRA_PET/app/APP_CURRENT.json": "4b5df15fa421d53e3a376add85ff985b850f822a",
+      "LYVRA_PET/livecircle/CURRENT_STATE.json": "1f5907809dff107a7e8dc2e4ed618bacc8a23b82",
+      "LYVRA_PET/plugin-package/PLUGIN_INTEGRATION_CURRENT.json": "262dc050abe94fd35a67cd74af13a7ec04cfda46",
+      "LYVRA_PET/worker/build/worker-bundle.mjs": "9146676bf56a70ccbc29b48210f6c935cf9ece85"
+    },
+    "source_bindings": {
+      "LYVRA_PET/app/APP_CURRENT.json": "e27f9c290fa4ab33c844ab05d73ea13fbbf9db04",
+      "LYVRA_PET/livecircle/CURRENT_STATE.json": "01f0f28b7c4678dd5c3c2da1f2b3d824ac2c6c31",
+      "LYVRA_PET/plugin-package/PLUGIN_INTEGRATION_CURRENT.json": "62819ebdf4472dd4a92bb8660c27716a5e43866f",
+      "LYVRA_PET/worker/build/worker-bundle.mjs": "34a74e14735bfcecdccde54bd87891461af86a51"
+    },
+    "affected_direct_readback": "4/4",
+    "unrelated_registry_content": "BYTE_PRESERVED",
+    "manifest_content": "UNCHANGED",
+    "full_tree_revalidation": "NOT_PERFORMED_SCOPED_ONLY",
+    "source_evidence": "docs/dashboard/LYVRA_DASHBOARD_v0.3.3_HARDENING_2026-12-22.md",
+    "reported_regression_evidence": "67/67 per prior repository documentation; not rerun",
+    "plugin_impact": {
+      "native_version": "0.1.100",
+      "alive_version": "0.13.96",
+      "current_release_ids_direct_readback": true,
+      "repo_reference_skills_readback": true,
+      "release_change_required_for_fingerprint_repair": false,
+      "independent_host_acceptance": "OPEN"
+    },
+    "dashboard": {
+      "source_sha": "4105b64581f369ef00dcf68373e1bef304e90652",
+      "observed_defect": "Dashboard reads data.current_original_release_binding_20261216; verified pointer binds it inside data.plugin_surfaces. Existing fallback can show historical 0.1.94 / 0.13.90.",
+      "disposition": "REPAIR_PENDING_NOT_PROMOTED",
+      "cloudflare_project": "lyvra-dashboard",
+      "latest_deployment": "27ec1868-4b93-4480-9030-c5a059e96b7c",
+      "latest_deployment_status": "QUEUED_IDLE_DIRECT_PROVIDER_READBACK",
+      "canonical_deployment": "a3a5fa9a-a043-49bb-957b-d01fff900061",
+      "worker_deployment": "b42fa40e-fdd2-4609-bb22-844d1e35d06b",
+      "worker_live_source_equivalence": "NOT_VERIFIED",
+      "no_provider_mutation": true,
+      "source_binding_ne_live_deployment": true
+    },
+    "peer_proposal_scope": "Reachable native repository discovery reviewed; no peer adoption; foreign outbox freshness not independently verified.",
+    "no_foreign_activation": true,
+    "no_foreign_writes": true,
+    "zero_cost": true,
+    "zero_credits": true,
+    "zero_downloads": true,
+    "pointer_last": true
   }
 }
