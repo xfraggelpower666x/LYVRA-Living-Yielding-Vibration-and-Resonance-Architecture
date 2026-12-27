@@ -88,20 +88,20 @@ function resetCard(status, detail){
 function showUnavailable(why){
   setTile(el('accountPluginVersion'),el('accountPluginHint'),'OFFEN','Pointer-Readback nicht verfügbar: '+why,'unavailable');
   setTile(el('nativeRuntimeVersion'),el('nativeRuntimeHint'),'OFFEN','Pointer-Readback nicht verfügbar: '+why,'unavailable');
-  resetCard('OFFEN','<span class="muted">Pointer-Readback nicht verfügbar ('+why+'). Keine Version angezeigt.</span>');
+  resetCard('OFFEN','Pointer-Readback nicht verfügbar. Keine Version angezeigt.');
 }
 function apply(data){
   const ps=data&&data.plugin_surfaces;
   if(!ps){showUnavailable('plugin_surfaces fehlt');return}
-  const binding=data.current_original_release_binding_20261216;
-  // The binding uses the key "alive" for the account/Avatar plugin (historical naming).
-  let n=binding&&binding.native, a=binding&&(binding.account||binding.alive);
-  let note='Readback binding 2026-12-16';
-  if(!n||!a){
-    n=n||{version:ps.native_runtime_version};
-    a=a||{version:ps.account_plugin_version};
-    note='Readback plugin_surfaces (keine vollständige 2026-12-16-Bindung vorhanden)';
-  }
+  // Only explicitly current, dated native release bindings are eligible.
+  // Historical plugin_surfaces version summaries are provenance, not Current.
+  const key=Object.keys(ps).filter(k=>/^current_original_release_binding_\d{8}$/.test(k)).sort().pop();
+  const binding=key&&ps[key];
+  const n=binding&&binding.native, a=binding&&(binding.alive||binding.account);
+  if(!n||!a||!n.release_id||!a.release_id){showUnavailable('keine vollständige aktuelle Release-Bindung');return}
+  if(n.plugin_id!=='plugins_6ab3a345db308191b8ad7ef6311f8a29'||a.plugin_id!=='plugin_06a4fc64dd848191982ca4a6ebdb2619'){showUnavailable('Release-Identität stimmt nicht');return}
+  const date=key.slice(-8);
+  const note='Readback binding '+date.slice(0,4)+'-'+date.slice(4,6)+'-'+date.slice(6,8);
   const nVer=n.version, aVer=a.version;
   if(!/^0\.[0-9]+\.[0-9]+$/.test(String(nVer))||!/^0\.[0-9]+\.[0-9]+$/.test(String(aVer))){showUnavailable('unplausible versions');return}
   setTile(el('accountPluginVersion'),el('accountPluginHint'),aVer,'Account-Plugin · '+note,'verified');
