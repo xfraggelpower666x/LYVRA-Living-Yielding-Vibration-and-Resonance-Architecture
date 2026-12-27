@@ -275,3 +275,37 @@ At a direct `WEBLYVRA ADDON UPDATE`, after native repository-current/whole safet
 At a direct `WEBLYVRA UPDATE`, the main-site owner reads relevant Add-on notices **read-only**, independently assesses their currency, compatibility, supersession and host-specific consequences, and may authorize integration **only when the creator explicitly directs integration**. Record acknowledgment only via governed native writes. Preserve the current website development backlog, existing DE/EN host language controller, radio/player, cards and all unrelated independent development. The staging script does not confer cross-scope authority.
 
 Detailed owner contracts: `WEBLyvra/artist-discovery/README.md` and `WEBLyvra/README.md`. For this documentation-only governance change, native/ALIVE plugin source and skill code are unchanged; dual-plugin runtime/release parity is **NOT_CLAIMED**. New fresh-host trigger behavior is **PENDING** until independently observed. `RECOMMENDATION != ADOPTION != DEPLOYMENT`.
+
+
+## 2026-12-27 — Whole native UPDATE: creator-corrected scope reunderstanding
+
+STATUS = CURRENT_ADDITIVE_SCOPE_CLARIFICATION
+SUPERSEDES = UPDATE_ADDITIVE_REFRESH_V2_ONLY_WHERE_AN_OLDER_ACTIVE_SCOPE_CONFLICTS_WITH_NEWER_DIRECT_CREATOR_INTENT
+
+The workspace-preserving UPDATE behavior remains valid for a genuinely selected, still-authorized task. Preservation of an active task's data, commits, evidence and continuity does NOT imply continuing that task. Distinguish preservation, current foreground, and authorization to execute or mutate.
+
+For LYVRA UPDATE, resolve direct current intent before using prior workspace/task continuity:
+- An explicit current Whole/native-system request or correction selects Whole LYVRA. A following unqualified LYVRA UPDATE in the same conversational context carries that corrected intent, not the earlier subordinate task.
+- An explicitly named workspace or task selects that scope, subject to native Current and authorization. Explicit WEITER or a genuinely applicable, non-superseded scoped continuation may preserve its existing scope.
+- For an unqualified LYVRA UPDATE without an established, still-valid task association, use Whole LYVRA and discover evidenced native development needs. Do not select a dashboard, visual surface, integration, optional PET, or other project solely from historical recency, open items, or prior tool activity.
+- A still-valid scoped UPDATE association may remain when the current request genuinely resumes it; if scope is materially ambiguous, stay Whole/read-only or clarify before any scoped mutation.
+- Explicit exclusions remain effective until the creator changes them. Preserve excluded work and its evidence without executing, activating or mutating it.
+
+DIRECT_CURRENT_CREATOR_SCOPE_GT_PRIOR_TASK_CONTINUITY = true
+DIRECT_SCOPE_CORRECTION_INVALIDATES_CONFLICTING_TASK_EXECUTION_ASSOCIATION = true
+PRESERVE_PRIOR_WORK_NE_RESUME_PRIOR_WORK = true
+WHOLE_UPDATE_NE_DASHBOARD_UPDATE = true
+WHOLE_UPDATE_NE_PET_ACTIVATION = true
+WORK_SCOPE_LAST_AFTER_CURRENT_AUTHORITY = true
+NO_NEW_ROUTER = true
+NO_FOREIGN_AUTOACTIVATION = true
+
+Acceptance scenarios for the existing semantic contract (not a new routing engine):
+1. A previously selected dashboard task followed by an explicit Whole native update correction and LYVRA UPDATE -> Whole native only; preserve dashboard evidence, no dashboard write.
+2. A named dashboard integration continuation -> same authorized dashboard scope, subject to deployment/cost gates.
+3. Whole update with explicit PET exclusion -> no PET activation/mutation; preserve its independent continuity.
+4. Unqualified UPDATE with no valid scoped continuation -> Whole native discovery, no automatic subordinate action.
+5. Valid scoped continuation without a conflicting newer instruction -> preserve that scope and authorized work.
+6. Ambiguous competing task associations -> no guessed scoped mutation; stay Whole/read-only or clarify.
+
+These are decision-level source acceptance scenarios. An independent host execution result must be observed separately.

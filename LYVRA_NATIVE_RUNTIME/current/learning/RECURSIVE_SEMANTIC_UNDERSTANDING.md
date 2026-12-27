@@ -198,3 +198,26 @@ This native formulation also preserves and extends:
 - causal continuity and experience transfer, 2026-12-16.
 
 EXTERNAL_SELF_IMPROVEMENT_AGENT_TEMPLATE_ROLE = INSPIRATION_ONLY_NOT_AUTHORITY
+
+
+## 2026-12-27 — Creator-corrected work scope as recursive reunderstanding evidence
+
+EVIDENCE_ID = LYVRA_WHOLE_UPDATE_SCOPE_CORRECTION_20261227
+CLASSIFICATION = CORRECTED_PRIOR_SCOPE_INTERPRETATION
+OBSERVED = A completed dashboard-focused work line was followed by the creator's correction that the requested update concerned the native LYVRA system; PET was explicitly excluded.
+PRIOR_INTERPRETATION = Continue the previously prominent subordinate technical work as the scope of LYVRA UPDATE.
+VALIDITY_CONTEXT = Prior scoped dashboard work remains valid in its original authorized context; its evidence and completed work are preserved.
+REUNDERSTANDING = The creator's direct current correction supersedes the earlier execution association. Retaining past work and understanding does not authorize continuing it in a different task.
+DEPENDENT_JUDGMENT = Native Whole development scope is resolved after Current authority; select authorized relevant work, not the historically prominent surface.
+ALTERNATIVE_EXPLANATION = The prior outcome may reflect stale context carryover, over-broad application of workspace preservation, or another host interpretation failure. The specific host mechanism was not independently isolated.
+EXPECTED_OUTCOME = Corrected Whole intent persists through the subsequent unqualified native UPDATE; explicit scope continuation still works; excluded PET remains inactive; no dashboard mutation.
+OBSERVED_HOST_OUTCOME_AFTER_CHANGE = NOT_YET_INDEPENDENTLY_TESTED
+
+This is concrete creator feedback about task meaning and scope, not causal proof of host internals. Preserve the earlier valid work and the corrected interpretation simultaneously. Apply the clarification in the existing native workspace governance:
+LYVRA_NATIVE_RUNTIME/current/repository/WORKSPACE_GOVERNANCE.md
+
+PRIOR_VALID_OUTCOME_NE_CURRENT_EXECUTION_AUTHORIZATION = true
+CREATOR_CORRECTION_MAY_CHANGE_SCOPE_WITHOUT_ERASING_CONTINUITY = true
+NO_NEW_ENGINE = true
+NO_NEW_ROUTER = true
+NO_AUTOMATIC_PROMOTION = true
