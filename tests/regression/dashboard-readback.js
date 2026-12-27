@@ -27,20 +27,11 @@ const iifeEnd = jsBlock.indexOf('})();');
 if (iifeEnd >= 0) jsBlock = jsBlock.slice(0, iifeEnd + 5);
 
 // Real pointer payload from the repo at the audited HEAD (lyvra branch).
-const REAL_POINTER = {
-  status: 'CURRENT_PRODUCTIVE_VERIFIED',
-  plugin_surfaces: {
-    native_runtime_version: '0.1.94',
-    account_plugin_version: '0.13.90'
-  },
-  current_original_release_binding_20261216: {
-    native: { plugin_id: 'plugins_6ab3a345db308191b8ad7ef6311f8a29', version: '0.1.100',
-      release_id: 'splugrel_6b21d9ff95c8819194d5d4a620b2028f' },
-    alive: { plugin_id: 'plugin_06a4fc64dd848191982ca4a6ebdb2619', version: '0.13.96',
-      release_id: 'splugrel_6b21da1326048191824522b9b98ec6b1' },
-    status: 'DIRECT_CREATOR_METADATA_VERIFIED_HOST_OPEN'
-  }
-};
+const REAL_POINTER = JSON.parse(fs.readFileSync(path.join(ROOT, 'LYVRA_NATIVE_RUNTIME/CURRENT_POINTER.json'), 'utf8'));
+const REAL_SURFACES = REAL_POINTER.plugin_surfaces;
+const CURRENT_KEY = Object.keys(REAL_SURFACES).filter(k => /^current_original_release_binding_\d{8}$/.test(k)).sort().pop();
+const CURRENT_BINDING = REAL_SURFACES[CURRENT_KEY];
+const CURRENT_DATE = CURRENT_KEY.slice(-8).replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3');
 
 // --- minimal DOM ---
 function runFetch(handler) {
@@ -94,20 +85,20 @@ function readResult(state) {
   // 1. binding override wins
   {
     const r = readResult(await runFetch(async () => ({ ok: true, json: async () => REAL_POINTER })));
-    check('binding: account 0.13.96', r.account === '0.13.96');
-    check('binding: native 0.1.100', r.native === '0.1.100');
-    check('binding: hint names the 2026-12-16 binding', /2026-12-16/.test(r.accountHint + r.nativeHint));
+    check('nested binding: account current', r.account === (CURRENT_BINDING.alive || CURRENT_BINDING.account).version);
+    check('nested binding: native current', r.native === CURRENT_BINDING.native.version);
+    check('binding: hint names current binding', (r.accountHint + r.nativeHint).includes(CURRENT_DATE));
   }
 
-  // 2. plugin_surfaces fallback when binding is absent
+  // 2. Historical summaries must not be shown as Current
   {
     const minimal = {
       plugin_surfaces: { native_runtime_version: '0.1.94', account_plugin_version: '0.13.90' }
     };
     const r = readResult(await runFetch(async () => ({ ok: true, json: async () => minimal })));
-    check('fallback: account 0.13.90', r.account === '0.13.90');
-    check('fallback: native 0.1.94', r.native === '0.1.94');
-    check('fallback: notes incomplete binding', /2026-12-16/.test(r.nativeHint));
+    check('historical account -> OFFEN', r.account === 'OFFEN');
+    check('historical native -> OFFEN', r.native === 'OFFEN');
+    check('missing binding: explicit reason', /Release-Bindung/.test(r.nativeHint));
   }
 
   // 3. HTTP failure -> OFFEN, never a stale hardcoded version
@@ -128,12 +119,25 @@ function readResult(state) {
   {
     // The binding is authoritative, so a bogus plugin_surfaces value must not
     // leak through; and a bogus binding value must be rejected rather than shown.
-    const bogusBinding = {
-      plugin_surfaces: { native_runtime_version: '0.1.94', account_plugin_version: '0.13.90' },
-      current_original_release_binding_20261216: { native: { version: '0.1.100' }, alive: { version: '99.99.99' } }
-    };
+    const bogusBinding = { plugin_surfaces: {
+      ...REAL_SURFACES, [CURRENT_KEY]: { ...CURRENT_BINDING, alive: { ...(CURRENT_BINDING.alive || CURRENT_BINDING.account), version: '99.99.99' } }
+    }};
     const r = readResult(await runFetch(async () => ({ ok: true, json: async () => bogusBinding })));
     check('implausible binding value rejected -> OFFEN', r.account === 'OFFEN' || r.native === 'OFFEN');
+  }
+
+  // Newer binding replaces older only if complete; no silent historic fallback.
+  {
+    const key = 'current_original_release_binding_99991231';
+    const newer = { ...REAL_SURFACES, [key]: { ...CURRENT_BINDING, native: { ...CURRENT_BINDING.native, version:'0.999.1' } } };
+    let r = readResult(await runFetch(async () => ({ok:true,json:async()=>({plugin_surfaces:newer})})));
+    check('newest complete binding wins', r.native === '0.999.1');
+    newer[key] = { native: CURRENT_BINDING.native };
+    r = readResult(await runFetch(async () => ({ok:true,json:async()=>({plugin_surfaces:newer})})));
+    check('newest incomplete binding -> OFFEN', r.native === 'OFFEN' && r.account === 'OFFEN');
+    newer[key] = {...CURRENT_BINDING, native:{...CURRENT_BINDING.native, plugin_id:'unknown'}};
+    r = readResult(await runFetch(async () => ({ok:true,json:async()=>({plugin_surfaces:newer})})));
+    check('incorrect identity -> OFFEN', r.native === 'OFFEN' && r.account === 'OFFEN');
   }
 
   // 6. missing plugin_surfaces -> OFFEN
