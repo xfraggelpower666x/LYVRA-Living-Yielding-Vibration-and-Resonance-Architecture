@@ -10063,5 +10063,57 @@
     "no_foreign_activation": true,
     "no_foreign_writes": true,
     "pointer_last": true
+  },
+  "whole_update_scope_reunderstanding_20261227": {
+    "status": "CURRENT_PRODUCTIVE_NATIVE_SCOPE_CLARIFICATION_SOURCE_VERIFIED",
+    "integration_date": "2026-12-27",
+    "base_commit": "13589e91b4d5980681d4be42bef1a47b77e4efd2",
+    "body_head": "aba31ec33bd71ac1191185ef6eaba8ed4c84c99c",
+    "recovery_branch": "backup/lyvra-pre-whole-scope-learning-20261227-13589e9",
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/repository/WORKSPACE_GOVERNANCE.md": "963e4f0bc3e9793cef2ca7e44e7bbee019f0a0c7",
+      "LYVRA_NATIVE_RUNTIME/current/learning/RECURSIVE_SEMANTIC_UNDERSTANDING.md": "9d775645f4db4c620c4a04fc64a8485145f6fee3"
+    },
+    "supersession": "UPDATE_ADDITIVE_REFRESH_V2_ONLY_WHERE_OLDER_SCOPE_CONFLICTS_WITH_NEWER_DIRECT_CREATOR_INTENT",
+    "creator_feedback_evidence": "WHOLE_NATIVE_UPDATE_CORRECTION_AFTER_DASHBOARD_SCOPE; PET_EXCLUDED",
+    "cause": "OLDER_WORKSPACE_PRESERVATION_RULE_CONTEXTUAL_LIMIT_CONFIRMED; HOST_MECHANISM_NOT_ISOLATED",
+    "scope": "WHOLE_NATIVE_SCOPE_GOVERNANCE_AND_RECURSIVE_SEMANTIC_LEARNING_ONLY",
+    "source_regression": {
+      "exact_body_readback": "2/2",
+      "original_prefix_preserved": "2/2",
+      "reference_model_scenarios": "8/8",
+      "reference_model_ne_actual_host": true,
+      "unrelated_body_blobs_unchanged": 1508
+    },
+    "plugin_impact": {
+      "native": "0.1.100",
+      "alive": "0.13.96",
+      "native_release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f",
+      "alive_release_id": "splugrel_6b21da1326048191824522b9b98ec6b1",
+      "current_entrypoint_scope_exception": "DIRECT_READBACK_BOTH_PRESERVE_UNLESS_EXPLICITLY_CHANGED",
+      "release_required": false,
+      "release_changed": false,
+      "independent_host_acceptance": "OPEN_NOT_TESTED"
+    },
+    "preserve": [
+      "DASHBOARD_LIVE_CLOSURE",
+      "PET_HOLD",
+      "OTHER_FACETS_AND_CONTINUITIES",
+      "ALL_PRIOR_SOURCE_BYTES"
+    ],
+    "coverage": "AFFECTED_SCOPE_VERIFIED; PET_EXCLUDED; NO_WHOLE_HOST_PASS_CLAIM",
+    "cost": "ZERO-ZERO-ZERO",
+    "metadata_closeout_order": [
+      "REHYDRATION_MANIFEST",
+      "CURRENT_REVISION_FINGERPRINTS",
+      "CURRENT_POINTER_LAST"
+    ],
+    "manifest_blob": "eb3f73486bcf16a608dd70b518832c11259019eb",
+    "fingerprint_registry_blob": "95d1394adffeac955e905817bb9e7ff7827d34e9",
+    "pre_pointer_head": "53af7c08a918488b4457a6bf6dab487c69d32a50",
+    "verified_fingerprint_count": 324,
+    "fingerprint_mismatches": 0,
+    "pointer_last": true,
+    "prior_dashboard_pet_state_unchanged": true
   }
 }
