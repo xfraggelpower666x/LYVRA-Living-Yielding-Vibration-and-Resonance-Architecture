@@ -1,0 +1,153 @@
+{
+  "status": "SOURCE_AND_DUAL_RELEASE_READBACK_VERIFIED_HOST_AUDIO_OPEN",
+  "date": "2026-12-28",
+  "base_commit": "45545645c18126fc459000804f2862d1848f92b1",
+  "original_candidate": "3934715cea237d5f032637d5afaafa225ca81100",
+  "repair_head": "1a864ca1c032a9471d1d8797136ccce715aa55a4",
+  "patch_sha256": "d6bdb773ef93d3d1db38f8dd1b706ea7f29cf98840b64bddd5d1305dbe39c0f2",
+  "regression": "15/15 actual Node tests passed",
+  "changes": [
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.mjs",
+      "commit": "cdf0c94166c2d76289a37dbd8bf6fdc001a568e0",
+      "sha": "bec4551ae6b2de2475e25380332a394aa7418fbf",
+      "ok": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/visual/SEMANTIC_CYBER_FIELD_LOCAL_ADAPTIVE_VISUAL_CONTRACT.md",
+      "commit": "d1bea4842ec2b1de73c9b3b74437ae3b2b193506",
+      "sha": "e0eb994f3488886c6a9e05167a5582677acf04da",
+      "ok": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md",
+      "commit": "1b003fe7d64152b84df9d320905d185acbe3c276",
+      "sha": "27e497b9d2e711c0fa24209dec5265216d69b160",
+      "ok": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/current/governance/FACET_FOREGROUND_NAVIGATION.md",
+      "commit": "e0921f5c63f2a8eb93a0a5888e3a876a5af1f647",
+      "sha": "495a2f00865b3e7e7629706071546506f7023811",
+      "ok": true
+    },
+    {
+      "path": "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.test.mjs",
+      "commit": "1a864ca1c032a9471d1d8797136ccce715aa55a4",
+      "sha": "787caf58d135ca32ba9929a693a169e9dd370c9d",
+      "ok": true
+    }
+  ],
+  "original_specialist_return": "a64ddfa891bd3117d510aeab93b518c27884045c",
+  "plugin_releases": {
+    "native": {
+      "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+      "version": "0.1.101",
+      "release_id": "splugrel_6b321d4166148191a019a7314f6fc57d",
+      "readback": {
+        "version": "0.1.101",
+        "release": "splugrel_6b321d4166148191a019a7314f6fc57d",
+        "checks": [
+          {
+            "path": "skills/lyvra-facet-navigation/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/lyvra-systemstart/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/lyvra-rehydration-completion/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/666-visual-interface/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/lyvra-dashboard/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": ".codex-plugin/plugin.json",
+            "exact": true,
+            "semanticallyEqual": true
+          },
+          {
+            "path": "plugin.json",
+            "exact": true,
+            "semanticallyEqual": true
+          }
+        ],
+        "retained": 44,
+        "preserved": true,
+        "studio": true,
+        "app": true,
+        "scope": "USER",
+        "discoverability": "PRIVATE"
+      }
+    },
+    "alive": {
+      "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+      "version": "0.13.97",
+      "release_id": "splugrel_6b321d4e81088191a799e7c2216e6dc1",
+      "readback": {
+        "version": "0.13.97",
+        "release": "splugrel_6b321d4e81088191a799e7c2216e6dc1",
+        "checks": [
+          {
+            "path": "skills/facet-navigation/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/instructions/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/lyvra-rehydration-completion/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/666-visual-interface/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": "skills/lyvra-dashboard/SKILL.md",
+            "exact": true,
+            "semanticallyEqual": false
+          },
+          {
+            "path": ".codex-plugin/plugin.json",
+            "exact": true,
+            "semanticallyEqual": true
+          },
+          {
+            "path": "plugin.json",
+            "exact": true,
+            "semanticallyEqual": true
+          }
+        ],
+        "retained": 58,
+        "preserved": true,
+        "studio": true,
+        "app": true,
+        "scope": "USER",
+        "discoverability": "PRIVATE"
+      }
+    }
+  },
+  "host_acceptance": "NOT_TESTED",
+  "audio": "NOT_TESTED",
+  "binary_hash_readback": "NOT_TESTED; unchanged path/size inventory only",
+  "cost": "ZERO-ZERO-ZERO",
+  "no_autoactivation": true
+}
