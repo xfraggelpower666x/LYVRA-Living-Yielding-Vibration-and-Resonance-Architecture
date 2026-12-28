@@ -1,5 +1,5 @@
 {
-  "status": "SOURCE_CANDIDATE_NOT_CURRENT",
+  "status": "SOURCE_VERIFIED_ELIGIBLE_ONLY_AFTER_PRODUCTIVE_POINTER_PROMOTION",
   "namespace": "LYVRA RADIO TEASER",
   "parent_router": "WHOLE_LYVRA_DIRECT_TRIGGER_DISCOVERY",
   "direct_current_user_only": true,
@@ -44,5 +44,6 @@
   "update_authority": "LYVRA UPDATE",
   "no_independent_systemstart": true,
   "provider_execution_requires_separate_direct_authorization": true,
-  "autoactivate": false
+  "autoactivate": false,
+  "previous_status": "SOURCE_CANDIDATE_NOT_CURRENT"
 }
