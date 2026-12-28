@@ -1530,5 +1530,60 @@
     "next": "Resolve original Coding Profi cooperation, inspect both original plugin releases, implement/verify entrypoint parity, reconcile candidate with current HEAD, run affected host acceptance, metadata refresh, Current Pointer last.",
     "coverage": "AFFECTED_SCOPE_SOURCE_CANDIDATE_ONLY",
     "whole_host_pass": false
+  },
+  "radio_teaser_technical_execution_closure_20261228": {
+    "status": "SOURCE_AND_DUAL_RELEASE_CONTENT_VERIFIED_READY_FOR_SCOPED_POINTER_BINDING",
+    "production_base": "45545645c18126fc459000804f2862d1848f92b1",
+    "original_candidate": "3934715cea237d5f032637d5afaafa225ca81100",
+    "body_head": "0a4269c885fcc78c26989cfa112d098d09650933",
+    "technical_receipt": "LYVRA_NATIVE_RUNTIME/development/RADIO_TEASER_TECHNICAL_EXECUTION_CLOSURE_20261228.json",
+    "technical_receipt_blob": "a893e89647cc626c67548ee5cd7688a81904a524",
+    "verified_source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/FACET_CONTRACT.md": "a72775caf5be02b97b786c2eeb0f2c9165bf7995",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_LIFECIRCLE.md": "88fce01b37caa8d9b9d324c6407dc5f2c9189a1e",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_REHYDRATION.md": "ec37f4eb0547a0946b79d65fe5f7b5fcea8661f0",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CURRENT_STATE.json": "68286bddc6d40e2ba751798ce92375009173b64d",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/TRIGGER_REGISTRY.json": "2e0e542ec6f6c9bcefe71cf3a342289810812bab",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/COOPERATION_CONTRACT.md": "671ab6d76f1f1ec497bfe71eb68319d6fd38d012",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/RENDERER_DEVICE_CONTRACT.md": "9fe2f176de144f61473168986ebe68801f50a49c",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/EVIDENCE_LEDGER.json": "93602e18179204ac02d0e957dc0ac8023f9c8fb4",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/LEARNING_LEDGER.json": "d32897ffae63d96e4bd9ae8995cb668295bc09bf",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CONTINUITY_CONTRACT.md": "b6cc527fb1299bc7c39b3c55b19a02ccc02cf5fb",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/BROADCAST_IDENTITY_REFERENCE.json": "f2a798573be50be74d2626c936df2450e7b17def",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.mjs": "bec4551ae6b2de2475e25380332a394aa7418fbf",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_SUB_LIFECIRCLE_REGISTRY.md": "ea92c519aa83ed242ef6bb8a575a67e3d5b09859",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_FOREGROUND_NAVIGATION.md": "495a2f00865b3e7e7629706071546506f7023811",
+      "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md": "d170d0f705858c863f4e0b44c7cbdef70cf7e4e6",
+      "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "8bfb20d7e4f68374418e879a5a5fb2542056900c",
+      "LYVRA_NATIVE_RUNTIME/current/repository/REPOSITORY_TOPOLOGY.json": "385e39423bf09ebc060ec6883332d9a8a85a9698",
+      "LYVRA_NATIVE_RUNTIME/current/visual/SEMANTIC_CYBER_FIELD_LOCAL_ADAPTIVE_VISUAL_CONTRACT.md": "e0eb994f3488886c6a9e05167a5582677acf04da",
+      "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "27e497b9d2e711c0fa24209dec5265216d69b160",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.test.mjs": "787caf58d135ca32ba9929a693a169e9dd370c9d",
+      "LYVRA_NATIVE_RUNTIME/development/RADIO_TEASER_TECHNICAL_EXECUTION_CLOSURE_20261228.json": "a893e89647cc626c67548ee5cd7688a81904a524"
+    },
+    "plugin_releases": {
+      "native": {
+        "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+        "version": "0.1.101",
+        "release_id": "splugrel_6b321d4166148191a019a7314f6fc57d",
+        "content_readback": "7/7"
+      },
+      "alive": {
+        "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+        "version": "0.13.97",
+        "release_id": "splugrel_6b321d4e81088191a799e7c2216e6dc1",
+        "content_readback": "7/7"
+      }
+    },
+    "regression": "15/15 Node",
+    "independent_fresh_host": "NOT_TESTED",
+    "actual_audio": "NOT_TESTED",
+    "no_foreign_activation": true,
+    "no_autoactivation": true,
+    "studio2": "VERIFIED_SOURCE_AND_PLUGIN_SKILL_UNCHANGED",
+    "required_for": "EXPLICIT_RADIO_TEASER_SCOPE_ONLY_AFTER_PRODUCTIVE_POINTER_PROMOTION",
+    "not_whole_default": true,
+    "prior_candidate": "radio_teaser_candidate_20261228 retained as historical evidence",
+    "cost": "ZERO-ZERO-ZERO"
   }
 }
