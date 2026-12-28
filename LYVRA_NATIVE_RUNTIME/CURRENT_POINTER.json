@@ -105,7 +105,7 @@
     "lyvra_pet": "CURRENT_INTELLIGENT_FRECH_MUSICAL_EMOTIONAL_CREATIVE_MEMORY_AWARE_BRANDED_EXPRESSION_SURFACE",
     "longform_story_architecture": "CURRENT_PRODUCTIVE_ADDITIVE_REV93",
     "studio2_project_chat_mix_director": "CURRENT_PRODUCTIVE_ADDITIVE_REV93",
-    "facet_boundary_model": "TRACK_DESIGN|SPEECH_DESIGN|SUNO_STUDIO_2|CENTRAL_ANALYTICS|MUSIC_MEMORY",
+    "facet_boundary_model": "TRACK_DESIGN|SPEECH_DESIGN|SUNO_STUDIO_2|CENTRAL_ANALYTICS|MUSIC_MEMORY|RADIO_TEASER",
     "speech_design": "CURRENT_PRODUCTIVE_NATIVE_FACET",
     "input_authority_guard": "NEW_INPUT_DEFAULT_REFERENCE_OR_CANDIDATE_LYVRA_DECIDES_PROMOTION",
     "development_retention_guard": "NO_SILENT_PROMOTION_NO_SILENT_DEVELOPMENT_LOSS",
@@ -129,7 +129,7 @@
     "lyvra_pet_browser_asset": "REMOTE_BINARY_READBACK_VERIFIED",
     "lyvra_pet_main_plugin_binding": "NONE",
     "lyvra_pet_deployment": "CHATGPT_APP_UI_VERIFIED_WEBLYVRA_DEPLOYED_SPRITE_VISUAL_READBACK_PENDING",
-    "plugin_surface_release_set": "NATIVE_0.1.99_ACCOUNT_0.13.95_SCOPED_RELEASE_READBACK_VERIFIED_HOST_PENDING",
+    "plugin_surface_release_set": "NATIVE_0.1.101_ACCOUNT_0.13.97_SCOPED_RELEASE_CONTENT_READBACK_VERIFIED_HOST_OPEN",
     "pfs_plugin_backup_handoff": "PFS_R02_LYVRA_LEG_APPROVED_CLIC_BINDING_REFRESH_REQUIRED",
     "lyvra_binary_repository_bridge": "CURRENT_NATIVE_CAPABILITY_VERIFIED",
     "lyvra_pet_worker": "lyvra-pet-plugin-ui_V2.3.4",
@@ -176,7 +176,7 @@
     "speech_longform_degradation_ab": "OPEN",
     "paragraph_end_articulation_ab": "OPEN",
     "account_rev96_plugin_parity": "VERIFIED_0.13.42",
-    "native_plugin_current": "VERIFIED_0.1.99_SCOPED_RELEASE_READBACK_HOST_PENDING",
+    "native_plugin_current": "VERIFIED_0.1.101_SCOPED_RELEASE_CONTENT_READBACK_HOST_OPEN",
     "valid_newer_evolution_preserved": "VERIFIED_STUDIO2_DAEMON_VISUAL_AND_FACET_CARRIERS",
     "pfs_plugin_backup_approval": "HISTORICAL_045_SUPERSEDED_CURRENT_RELEASE_SET",
     "stable_set_convergence": "NOT_CONVERGED_CURRENT_RELEASE_SET_REVALIDATION_PENDING",
@@ -191,7 +191,7 @@
     "lyvra_pet_facet_integration": "BOUND_BY_REFERENCE_TO_ANALYTICS_MUSIC_MEMORY_SPEECH_STUDIO2",
     "lyvra_pet_dashboard": "DEPLOYED_DEDICATED_BRANDED_PET_DASHBOARD",
     "lyvra_pet_website": "DEPLOYED_BRANDED_PET_SURFACES",
-    "account_plugin_current": "VERIFIED_0.13.95_SCOPED_RELEASE_READBACK_HOST_PENDING",
+    "account_plugin_current": "VERIFIED_0.13.97_SCOPED_RELEASE_CONTENT_READBACK_HOST_OPEN",
     "lyvra_pet_pfs_backup": "PARTIAL_9_OF_35_TEXT_BLOB_IDENTICAL_BINARY_TRANSPORT_BLOCKED",
     "lyvra_pet_pfs_backup_head": "052b3b0de331e496fbdf8379e64dd34454c07c5a",
     "lyvra_pet_pfs_backup_recovery_root": "recovery/external/LYVRA_PET/2026-10-08/",
@@ -229,7 +229,8 @@
     "recursive_semantic_understanding": "CURRENT_PRODUCTIVE_ADDITIVE_WHOLE_LEARNING_CAPABILITY",
     "meta_understanding": "UNDERSTANDING_PROVENANCE_AND_CAUSAL_REASON_PRESERVATION_CURRENT",
     "reunderstanding": "CURRENT_REASSESSMENT_OF_PRIOR_UNDERSTANDING_WITH_NONDESTRUCTIVE_SUPERSESSION",
-    "memory_meaning_safety": "MEMORY_IS_EVIDENCE_UNDERSTANDING_IS_MODEL_REUNDERSTANDING_NE_OVERWRITE"
+    "memory_meaning_safety": "MEMORY_IS_EVIDENCE_UNDERSTANDING_IS_MODEL_REUNDERSTANDING_NE_OVERWRITE",
+    "radio_teaser": "CURRENT_NATIVE_SCOPED_DESIGN_FACET_NO_AUTOACTIVATION_HOST_AUDIO_OPEN"
   },
   "rehydration": {
     "manifest": "LYVRA_NATIVE_RUNTIME/REHYDRATION_MANIFEST.json",
@@ -1166,17 +1167,19 @@
     "current_original_release_binding_20261216": {
       "native": {
         "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
-        "version": "0.1.100",
-        "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f"
+        "version": "0.1.101",
+        "release_id": "splugrel_6b321d4166148191a019a7314f6fc57d",
+        "content_readback": "7/7"
       },
       "alive": {
         "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
-        "version": "0.13.96",
-        "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
+        "version": "0.13.97",
+        "release_id": "splugrel_6b321d4e81088191a799e7c2216e6dc1",
+        "content_readback": "7/7"
       },
-      "status": "DIRECT_CREATOR_METADATA_VERIFIED_HOST_OPEN",
-      "historical_fields": "Older plugin_surfaces release summaries retained as provenance",
-      "source": "d5_d9_productive_binding_20261216"
+      "status": "DIRECT_CREATOR_RELEASE_AND_CONTENT_READBACK_VERIFIED_HOST_OPEN",
+      "historical_fields": "Prior binding and older summaries retained as provenance",
+      "source": "radio_teaser_technical_execution_closure_20261228"
     }
   },
   "music_additive_evolution_2026_10_05": {
@@ -10115,5 +10118,109 @@
     "fingerprint_mismatches": 0,
     "pointer_last": true,
     "prior_dashboard_pet_state_unchanged": true
+  },
+  "radio_teaser_technical_execution_closure_20261228": {
+    "status": "CURRENT_PRODUCTIVE_NATIVE_DESIGN_SOURCE_AND_DUAL_RELEASE_READBACK_VERIFIED_HOST_AUDIO_OPEN",
+    "production_base": "45545645c18126fc459000804f2862d1848f92b1",
+    "original_candidate": "3934715cea237d5f032637d5afaafa225ca81100",
+    "body_head": "0a4269c885fcc78c26989cfa112d098d09650933",
+    "technical_receipt": "LYVRA_NATIVE_RUNTIME/development/RADIO_TEASER_TECHNICAL_EXECUTION_CLOSURE_20261228.json",
+    "technical_receipt_blob": "a893e89647cc626c67548ee5cd7688a81904a524",
+    "verified_source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/FACET_CONTRACT.md": "a72775caf5be02b97b786c2eeb0f2c9165bf7995",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_LIFECIRCLE.md": "88fce01b37caa8d9b9d324c6407dc5f2c9189a1e",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_REHYDRATION.md": "ec37f4eb0547a0946b79d65fe5f7b5fcea8661f0",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CURRENT_STATE.json": "68286bddc6d40e2ba751798ce92375009173b64d",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/TRIGGER_REGISTRY.json": "2e0e542ec6f6c9bcefe71cf3a342289810812bab",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/COOPERATION_CONTRACT.md": "671ab6d76f1f1ec497bfe71eb68319d6fd38d012",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/RENDERER_DEVICE_CONTRACT.md": "9fe2f176de144f61473168986ebe68801f50a49c",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/EVIDENCE_LEDGER.json": "93602e18179204ac02d0e957dc0ac8023f9c8fb4",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/LEARNING_LEDGER.json": "d32897ffae63d96e4bd9ae8995cb668295bc09bf",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CONTINUITY_CONTRACT.md": "b6cc527fb1299bc7c39b3c55b19a02ccc02cf5fb",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/BROADCAST_IDENTITY_REFERENCE.json": "f2a798573be50be74d2626c936df2450e7b17def",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.mjs": "bec4551ae6b2de2475e25380332a394aa7418fbf",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_SUB_LIFECIRCLE_REGISTRY.md": "ea92c519aa83ed242ef6bb8a575a67e3d5b09859",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_FOREGROUND_NAVIGATION.md": "495a2f00865b3e7e7629706071546506f7023811",
+      "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md": "d170d0f705858c863f4e0b44c7cbdef70cf7e4e6",
+      "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "8bfb20d7e4f68374418e879a5a5fb2542056900c",
+      "LYVRA_NATIVE_RUNTIME/current/repository/REPOSITORY_TOPOLOGY.json": "385e39423bf09ebc060ec6883332d9a8a85a9698",
+      "LYVRA_NATIVE_RUNTIME/current/visual/SEMANTIC_CYBER_FIELD_LOCAL_ADAPTIVE_VISUAL_CONTRACT.md": "e0eb994f3488886c6a9e05167a5582677acf04da",
+      "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "27e497b9d2e711c0fa24209dec5265216d69b160",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.test.mjs": "787caf58d135ca32ba9929a693a169e9dd370c9d",
+      "LYVRA_NATIVE_RUNTIME/development/RADIO_TEASER_TECHNICAL_EXECUTION_CLOSURE_20261228.json": "a893e89647cc626c67548ee5cd7688a81904a524"
+    },
+    "plugin_releases": {
+      "native": {
+        "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+        "version": "0.1.101",
+        "release_id": "splugrel_6b321d4166148191a019a7314f6fc57d",
+        "content_readback": "7/7"
+      },
+      "alive": {
+        "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+        "version": "0.13.97",
+        "release_id": "splugrel_6b321d4e81088191a799e7c2216e6dc1",
+        "content_readback": "7/7"
+      }
+    },
+    "regression": "15/15 Node",
+    "independent_fresh_host": "NOT_TESTED",
+    "actual_audio": "NOT_TESTED",
+    "no_foreign_activation": true,
+    "no_autoactivation": true,
+    "studio2": "VERIFIED_SOURCE_AND_PLUGIN_SKILL_UNCHANGED",
+    "required_for": "EXPLICIT_RADIO_TEASER_SCOPE_ONLY_AFTER_PRODUCTIVE_POINTER_PROMOTION",
+    "not_whole_default": true,
+    "prior_candidate": "radio_teaser_candidate_20261228 retained as historical evidence",
+    "cost": "ZERO-ZERO-ZERO",
+    "facet_id": "RADIO_TEASER",
+    "promotion": "PROMOTED_CURRENT_SCOPED_DESIGN_ONLY",
+    "foreground": "NOT_AUTOACTIVATED",
+    "explicit_selection_required": true,
+    "menu": "FIVE_EXISTING_PLUS_CONDITIONAL_SIXTH_RADIO_TEASER",
+    "production_before_pointer": "85f2eff50945a79e387b7af77c5c283454b27d86",
+    "source_current_status": "VERIFIED_DESIGN_ONLY",
+    "host_acceptance": "NOT_TESTED",
+    "external_execution": "NOT_AUTHORIZED",
+    "previous_current_bindings": {
+      "release_binding": {
+        "native": {
+          "plugin_id": "plugins_6ab3a345db308191b8ad7ef6311f8a29",
+          "version": "0.1.100",
+          "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f"
+        },
+        "alive": {
+          "plugin_id": "plugin_06a4fc64dd848191982ca4a6ebdb2619",
+          "version": "0.13.96",
+          "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1"
+        },
+        "status": "DIRECT_CREATOR_METADATA_VERIFIED_HOST_OPEN",
+        "historical_fields": "Older plugin_surfaces release summaries retained as provenance",
+        "source": "d5_d9_productive_binding_20261216"
+      },
+      "facet_boundary_model": "TRACK_DESIGN|SPEECH_DESIGN|SUNO_STUDIO_2|CENTRAL_ANALYTICS|MUSIC_MEMORY",
+      "plugin_surface_release_set": "NATIVE_0.1.99_ACCOUNT_0.13.95_SCOPED_RELEASE_READBACK_VERIFIED_HOST_PENDING",
+      "native_plugin_current": "VERIFIED_0.1.99_SCOPED_RELEASE_READBACK_HOST_PENDING",
+      "account_plugin_current": "VERIFIED_0.13.95_SCOPED_RELEASE_READBACK_HOST_PENDING"
+    },
+    "backup_branch": "backup/lyvra-pre-radio-teaser-20261228-4554564",
+    "manifest_blob": "d4aa2d7d5f8932e4786eacea76782cb46724b3a0",
+    "coverage_blob": "423d3a349aee815c49d730a8b4675e57ca22428c",
+    "fingerprint_registry_blob": "b39d8dd5ac1afb739a5226ae51370ddfdb4451b1",
+    "registered_carrier_count": 338,
+    "affected_registry_bindings_directly_verified": 23,
+    "independent_full_registry_retest": "NOT_PERFORMED_SCOPED_CLOSURE",
+    "metadata_closeout_order": [
+      "BODY",
+      "DIRECT_READBACK",
+      "DUAL_PLUGIN_RELEASE_READBACK",
+      "MANIFEST",
+      "COVERAGE",
+      "FINGERPRINTS",
+      "CURRENT_POINTER_LAST"
+    ],
+    "pointer_last": true,
+    "mutation_after_pointer": "FORBIDDEN",
+    "whole_host_pass": false
   }
 }
