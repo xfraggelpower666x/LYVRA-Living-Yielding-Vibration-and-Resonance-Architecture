@@ -1,0 +1,31 @@
+{
+  "scope": "RADIO_TEASER",
+  "schema": 1,
+  "records": [
+    {
+      "id": "RT-E01",
+      "class": "CREATOR_REPORTED_OBSERVATION",
+      "fact": "Sound-/Speech-Versuche lieferten laut Creator teils nur 13, 11 oder 9 Sekunden, nicht alle Worte; einmal fehlte hörbares Musikbett trotz aktivierter Option.",
+      "limits": "Kein Audio-Readback oder universeller Provider-Befund."
+    },
+    {
+      "id": "RT-E02",
+      "class": "CREATOR_CONFIRMED_METHOD",
+      "fact": "Separate Gesamtanweisung und Lyrics in Studio funktionierten laut Creator.",
+      "limits": "Keine quantifizierte A/B-Serie, keine Dauer-/Mix-/Worttreue-Abnahme."
+    },
+    {
+      "id": "RT-E03",
+      "class": "CREATOR_PROPOSED_CAUSAL_CANDIDATE",
+      "fact": "Einleitende Worte sowie einzelne Six. mit getrennten Beat-Cues sollen Auslassung bei 666 reduzieren.",
+      "limits": "Kausalität offen."
+    },
+    {
+      "id": "RT-E04",
+      "class": "CREATOR_REPORTED_UI",
+      "fact": "500-Zeichen-Beschränkung bei Klängen berichtet; weitere durch Wiederholung ermittelte Felddimensionen nicht als offizielle Limits bestätigt.",
+      "limits": "Modus/Device/Version neu prüfen."
+    }
+  ],
+  "source": "Direkte Creator-Rückmeldungen 2026-12-28, abstrahiert; keine privaten Screenshots oder Medien gespeichert."
+}

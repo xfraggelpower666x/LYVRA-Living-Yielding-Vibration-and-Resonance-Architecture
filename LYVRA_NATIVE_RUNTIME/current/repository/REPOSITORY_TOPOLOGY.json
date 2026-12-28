@@ -188,6 +188,15 @@
       ],
       "role": "Shared scoped musical memory and learning.",
       "workspace_selectable": true
+    },
+    {
+      "id": "RADIO_TEASER",
+      "class": "FACET",
+      "roots": [
+        "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/"
+      ],
+      "role": "Broadcast identity, short-form speech/music, temporal and multitrack teaser design.",
+      "workspace_selectable": true
     }
   ],
   "workspace_resolution": {

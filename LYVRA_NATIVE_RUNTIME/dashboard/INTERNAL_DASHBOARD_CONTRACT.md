@@ -307,3 +307,6 @@ PROJECT_VISIBLE_NE_ACTIVE = true
 WHOLE_LYVRA_ALWAYS_PRESENT = true
 ONE_PRIMARY_WORKSPACE_PER_CHAT = true
 REPOSITORY_HEAD_NE_WORKSPACE_SELECTION = true
+
+## RADIO TEASER — additive Whole dashboard work option (2026-12-28)
+Display all existing choices and additional Radio Teaser item bound to explicit LYVRA RADIO TEASER; no new controller. After relevant verified sub-rehydration show: broadcaster/required identity, selected device & renderer evidence, separate Gesamtanweisung/Lyrics copy targets when design available, speech/music/FX timeline and layers, required SIX groups, word fidelity, duration, anti-sameness, Perfect Ending, evidence/learning provenance, scoped studio cooperation and gates, next meaningful action. Only source evidence at candidate stage; do not present as live/ready. Keep existing main, Track, Speech, Studio 2, development, PET opt-in and Operations Center. Internal dashboard only; no public-site or live PET mutation.

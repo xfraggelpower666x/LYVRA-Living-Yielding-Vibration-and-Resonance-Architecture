@@ -1,0 +1,43 @@
+{
+  "status": "CREATOR_SUPPLIED_DESIGN_REFERENCE_NOT_RENDER_PASS",
+  "identities": {
+    "broadcaster": "666SOUNDsDESIGn",
+    "station": "666SOUNDsDESIGn WebRadio",
+    "creator": "FRAGGELPOWER666",
+    "lyvra": "Living Yielding Vibration and Resonance Architecture",
+    "kairon": "Kinetic Acoustic Intelligence – Resonance Orchestration Nexus",
+    "development": "666DEVELOPMENT by 666SOUNDsDESIGn [c]2026"
+  },
+  "identity_lines": [
+    "You are now connected to...",
+    "Six.",
+    "[Beat]",
+    "Six.",
+    "[Beat]",
+    "Six.",
+    "[Massive Bass Impact]",
+    "Sounds Design Webradio.",
+    "By Fraggel Power...",
+    "Six.",
+    "[Beat]",
+    "Six.",
+    "[Beat]",
+    "Six.",
+    "[Deep Bass Impact]",
+    "And LYVRA and KAIRON.",
+    "[Energy Rising]",
+    "PSYCHEDELIC!",
+    "[Spectral Impact]",
+    "PSYCHOACOUSTIC!",
+    "[Dimensional Impact]",
+    "UNDERGROUND!",
+    "[Dark Bass Impact]",
+    "CONNECTED!",
+    "[Explosive Cinematic Impact]",
+    "[All Vocals End Here]",
+    "[Perfect Ending]"
+  ],
+  "initial_target_max_seconds": 60,
+  "reference_not_static_template": true,
+  "dual_identity_variant": "You are connected to Broadcaster and Webradio 666SOUNDsDESIGn; exact order and expanded names selected per brief."
+}

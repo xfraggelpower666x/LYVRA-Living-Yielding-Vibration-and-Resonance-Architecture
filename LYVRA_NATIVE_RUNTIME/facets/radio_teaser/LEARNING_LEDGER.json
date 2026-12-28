@@ -1,0 +1,37 @@
+{
+  "scope": "RADIO_TEASER",
+  "schema": 1,
+  "entries": [
+    {
+      "id": "RT-L01",
+      "evidence": [
+        "RT-E02"
+      ],
+      "status": "CREATOR_CONFIRMED_WORKFLOW_SCOPED",
+      "meaning": "Gesamtanweisung und Lyrics separat, wenn Studio-Surface bestätigt.",
+      "reuse": "Suno Studio, ähnliche Spoken-Word Teaser; vor Übertragung aktuelle Surface prüfen."
+    },
+    {
+      "id": "RT-L02",
+      "evidence": [
+        "RT-E01",
+        "RT-E03"
+      ],
+      "status": "CAUSAL_CANDIDATE",
+      "hypothesis": "Explizite Einführung und getrennte SIX-Aussprache mit Beat-Pausen können Auslassungen reduzieren.",
+      "test": "Bei gesondert autorisierter Produktion Vergleich identischer Wortfolge mit/ohne Pausen; Auslassungen je Gruppe zählen, Dauer/Mix/Ende separat beurteilen.",
+      "promotion": "Erst nach überprüfbarem Outcome; Gegenbeispiele behalten."
+    },
+    {
+      "id": "RT-L03",
+      "evidence": [
+        "RT-E01"
+      ],
+      "status": "CAUSAL_CANDIDATE",
+      "hypothesis": "Getrenntes Voice-/Musikbett-Design und passende Studio-Surface können Musikbett-Ausfall reduzieren.",
+      "test": "Vergleich hörbarer Musikbett-Passagen während der Stimme; keine Behauptung über nicht hörbare Musik."
+    }
+  ],
+  "history_preservation": true,
+  "no_unreviewed_global_promotion": true
+}

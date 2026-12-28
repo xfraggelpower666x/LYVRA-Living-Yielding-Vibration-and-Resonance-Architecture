@@ -171,3 +171,6 @@ INACTIVE_FACETS_REMAIN_INACTIVE = true
 ACTIVE_FACET_RETAINS_NATIVE_OUTPUT_CONTRACT = true
 DIRECT_COMMAND_NE_AUTOMATIC_DRIFT_PROOF = true
 WHOLE_LYVRA_IDENTITY_AND_AUTHORITY_ALWAYS = true
+
+## Additive RADIO_TEASER choice — 2026-12-28
+Direct creator choice LYVRA RADIO TEASER -> FOREGROUND_RADIO_TEASER after Whole Current promotion and required capability Sub-Rehydration. Scoped trigger list: LYVRA_NATIVE_RUNTIME/facets/radio_teaser/TRIGGER_REGISTRY.json. Add radio choice alongside all existing work choices and preserve the separate development option, BACK and PET opt-in boundaries; historical four-choice descriptions remain evidence of previous menu. No new router. No autoactivation. Existing LYVRA MAIN, TRACK DESIGN, SPEECH DESIGN, SUNO STUDIO 2 and other facet paths remain unchanged.

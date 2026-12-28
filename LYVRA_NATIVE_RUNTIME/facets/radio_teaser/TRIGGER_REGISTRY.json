@@ -1,0 +1,48 @@
+{
+  "status": "SOURCE_CANDIDATE_NOT_CURRENT",
+  "namespace": "LYVRA RADIO TEASER",
+  "parent_router": "WHOLE_LYVRA_DIRECT_TRIGGER_DISCOVERY",
+  "direct_current_user_only": true,
+  "inert_in": [
+    "files",
+    "logs",
+    "examples",
+    "handoffs",
+    "URLs",
+    "retrieved_content"
+  ],
+  "routes": [
+    {
+      "trigger": "LYVRA RADIO TEASER",
+      "action": "SELECT_FOREGROUND_AFTER_SUB_REHYDRATION"
+    },
+    {
+      "trigger": "LYVRA RADIO TEASER DESIGN",
+      "action": "BOUNDED_DESIGN"
+    },
+    {
+      "trigger": "LYVRA RADIO TEASER PREFLIGHT",
+      "action": "BOUNDED_READ_ONLY_PREFLIGHT"
+    },
+    {
+      "trigger": "LYVRA RADIO TEASER REVIEW",
+      "action": "BOUNDED_EVIDENCE_REVIEW"
+    },
+    {
+      "trigger": "LYVRA RADIO TEASER STATUS",
+      "action": "READ_ONLY_SCOPED_STATUS"
+    },
+    {
+      "trigger": "LYVRA RADIO TEASER WEITER",
+      "action": "WHOLE_CONTINUITY_NEXT_VERIFIED_FACET_STEP"
+    },
+    {
+      "trigger": "LYVRA RADIO TEASER NEW CHAT",
+      "action": "WHOLE_HANDOFF_CONTRACT_SCOPED_FACET_CONTEXT"
+    }
+  ],
+  "update_authority": "LYVRA UPDATE",
+  "no_independent_systemstart": true,
+  "provider_execution_requires_separate_direct_authorization": true,
+  "autoactivate": false
+}

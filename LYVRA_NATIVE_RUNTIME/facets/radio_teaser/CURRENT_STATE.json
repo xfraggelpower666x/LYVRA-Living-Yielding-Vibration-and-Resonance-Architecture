@@ -1,0 +1,23 @@
+{
+  "facet_id": "RADIO_TEASER",
+  "parent": "WHOLE_LYVRA",
+  "status": "SOURCE_CANDIDATE_NOT_CURRENT",
+  "base_commit": "45545645c18126fc459000804f2862d1848f92b1",
+  "foreground": "NOT_AUTOACTIVATED",
+  "authority": "LYVRA_ONLY",
+  "capability_continuity": "SCOPED",
+  "external_execution": "NOT_AUTHORIZED",
+  "cost_policy": "ZERO-ZERO-ZERO",
+  "device_scope": "EVIDENCE_REQUIRED",
+  "initial_use_case": "666SOUNDsDESIGn WebRadio",
+  "gates": {
+    "source": "CANDIDATE",
+    "native_plugin_parity": "WRITE_BLOCKED",
+    "alive_plugin_parity": "WRITE_BLOCKED",
+    "fresh_host": "NOT_TESTED",
+    "audio": "NOT_TESTED",
+    "renderer_exact_duration": "OPEN",
+    "spoken_word_fidelity": "OPEN"
+  },
+  "no_cross_system_merge": true
+}
