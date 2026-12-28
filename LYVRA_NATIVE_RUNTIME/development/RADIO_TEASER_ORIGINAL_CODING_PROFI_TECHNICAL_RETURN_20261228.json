@@ -1,0 +1,200 @@
+{
+  "schema": "LYVRA_ORIGINAL_CODING_PROFI_TECHNICAL_RETURN_V1",
+  "status": "SPECIALIST_PARTICIPATION_EXECUTED_TECHNICAL_PATCH_CANDIDATE_PREPARED_RELEASE_OPEN",
+  "date": "2026-12-28",
+  "caller": "WHOLE_LYVRA",
+  "specialist": {
+    "package": "sceeri-intelligence",
+    "version": "0.92.6",
+    "invocation": "direct creator selected original 666 CODING PROFI AGENT plugin and submitted exact release handoff in current chat",
+    "technical_execution": "READ_ORIGINAL_PLUGIN_METADATA_AND_SOURCES; BUILD_DUAL_PATCH_CANDIDATE; EXECUTE_NODE_SOURCE_TESTS; RETURN_REVIEW",
+    "no_native_write_authority": true
+  },
+  "scope": "RADIO_TEASER dual original plugin entrypoint parity; no publication or foreign mutation",
+  "production_base": "45545645c18126fc459000804f2862d1848f92b1",
+  "reviewed_candidate_commit": "de20edaadaef99679ee00def997067e4f0af1bec",
+  "reviewed_source_blobs": "17/17 direct SHA matches",
+  "recovery_branch": "backup/lyvra-pre-radio-teaser-20261228-4554564",
+  "plugin_leases": [
+    {
+      "plugin": "native",
+      "version": "0.1.100",
+      "release_id": "splugrel_6b21d9ff95c8819194d5d4a620b2028f",
+      "expected_match": true
+    },
+    {
+      "plugin": "alive",
+      "version": "0.13.96",
+      "release_id": "splugrel_6b21da1326048191824522b9b98ec6b1",
+      "expected_match": true
+    }
+  ],
+  "overlay": {
+    "private_saved_filename": "LYVRA_RADIO_TEASER_DUAL_PLUGIN_PATCH_R01.json",
+    "sha256": "d6bdb773ef93d3d1db38f8dd1b706ea7f29cf98840b64bddd5d1305dbe39c0f2",
+    "bytes": 125338,
+    "private_source_not_published": true,
+    "proposed_versions": {
+      "native": "0.1.101",
+      "alive": "0.13.97"
+    },
+    "paths": {
+      "native": [
+        "skills/lyvra-facet-navigation/SKILL.md",
+        "skills/lyvra-systemstart/SKILL.md",
+        "skills/lyvra-rehydration-completion/SKILL.md",
+        "skills/666-visual-interface/SKILL.md",
+        "skills/lyvra-dashboard/SKILL.md",
+        ".codex-plugin/plugin.json",
+        "plugin.json"
+      ],
+      "alive": [
+        "skills/facet-navigation/SKILL.md",
+        "skills/instructions/SKILL.md",
+        "skills/lyvra-rehydration-completion/SKILL.md",
+        "skills/666-visual-interface/SKILL.md",
+        "skills/lyvra-dashboard/SKILL.md",
+        ".codex-plugin/plugin.json",
+        "plugin.json"
+      ]
+    },
+    "changed_paths_count": 14,
+    "prior_source_and_hashes_kept_in_private_artifact": true,
+    "omitted_files_preserved_on_proposed_overlay": true
+  },
+  "source_reads": {
+    "native_text_paths": 41,
+    "alive_text_paths": 43,
+    "assets": "listed, NOT binary-read or independently backed up",
+    "source_gates": "direct metadata/readback, not host acceptance"
+  },
+  "tests": [
+    {
+      "kind": "STATIC_OVERLAY",
+      "plugin": "native",
+      "changed": 7,
+      "manifest_identity_preserved": true,
+      "all_five_and_conditional_sixth": true,
+      "host": "NOT_TESTED"
+    },
+    {
+      "kind": "STATIC_OVERLAY",
+      "plugin": "alive",
+      "changed": 7,
+      "manifest_identity_preserved": true,
+      "all_five_and_conditional_sixth": true,
+      "host": "NOT_TESTED"
+    },
+    {
+      "kind": "ACTUAL_NODE_PREFLIGHT",
+      "name": "baseline",
+      "actual": "DESIGN_PASS_ONLY",
+      "expected": "DESIGN_PASS_ONLY",
+      "errors": []
+    },
+    {
+      "kind": "ACTUAL_NODE_PREFLIGHT",
+      "name": "group mismatch",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "errors": [
+        "SIX_GROUP_MISMATCH"
+      ]
+    },
+    {
+      "kind": "ACTUAL_NODE_PREFLIGHT",
+      "name": "phrase omitted",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "errors": [
+        "MISSING_REQUIRED_PHRASE:And LYVRA and KAIRON."
+      ]
+    },
+    {
+      "kind": "ACTUAL_NODE_PREFLIGHT",
+      "name": "duration",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "errors": [
+        "TIMELINE_EXCEEDS_TARGET_OR_INVALID"
+      ]
+    },
+    {
+      "kind": "ACTUAL_NODE_PREFLIGHT",
+      "name": "post closure words",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "errors": [
+        "VOCAL_CLOSURE_INVALID"
+      ]
+    },
+    {
+      "kind": "ACTUAL_NODE_PREFLIGHT",
+      "name": "tail overflow",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "errors": [
+        "SPEECH_END_OR_TAIL_INVALID"
+      ]
+    },
+    {
+      "kind": "LIMITATION_PROBE",
+      "name": "stray additional six",
+      "actual": "DESIGN_PASS_ONLY",
+      "errors": [],
+      "meaning": "Preflight counts groups and phrase inclusion, not full exact spoken-word order. Do not equate DESIGN_PASS_ONLY with full script fidelity."
+    },
+    {
+      "kind": "LIMITATION_PROBE",
+      "name": "required phrase order reversed",
+      "actual": "DESIGN_PASS_ONLY",
+      "errors": [],
+      "meaning": "Preflight counts groups and phrase inclusion, not full exact spoken-word order. Do not equate DESIGN_PASS_ONLY with full script fidelity."
+    }
+  ],
+  "findings": [
+    {
+      "id": "RT-B01",
+      "severity": "HIGH_RELEASE",
+      "status": "PATCH_CANDIDATE_PREPARED",
+      "source": "Both plugin visual interface and rehydration-completion plus explicit route entrypoints",
+      "finding": "Original surfaces have five fixed choices and explicit old foreground list. Conditional sixth must be consistent while old five and development #5 remain intact.",
+      "solution": "Private overlay; do not activate unless promoted CURRENT confirms scoped facet."
+    },
+    {
+      "id": "RT-B02",
+      "severity": "HIGH_RELEASE",
+      "status": "OPEN_WHOLE_SOURCE_RECONCILIATION",
+      "source": "current/visual/SEMANTIC_CYBER_FIELD_LOCAL_ADAPTIVE_VISUAL_CONTRACT.md; current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md; current/governance/FACET_FOREGROUND_NAVIGATION.md",
+      "finding": "Legacy fixed menu counts in current visual/governance text conflict with candidate conditional sixth.",
+      "solution": "Whole add explicit narrow supersession of count only and update relevant current fingerprints before pointer-last. Preserve all old destinations, dev and family/PET/SuperCodeForge boundaries."
+    },
+    {
+      "id": "RT-B03",
+      "severity": "MEDIUM_DESIGN_VALIDATION",
+      "status": "REPRODUCED_OPEN",
+      "source": "facets/radio_teaser/teaser-preflight.mjs at reviewed candidate commit",
+      "finding": "Additional ungrouped Six and reversed required phrase order each return DESIGN_PASS_ONLY. Design checker is not exact script fidelity or audio proof.",
+      "solution": "Whole decide scoped repair for exact word sequence and group count, add negative regression cases; do not represent existing checker as full word fidelity."
+    },
+    {
+      "id": "RT-B04",
+      "severity": "RELEASE_GATE",
+      "status": "OPEN",
+      "finding": "No plugin publication, independent fresh host, binary backup/restore test or audio verification occurred.",
+      "solution": "Whole verify target release leases and rollback policy, publish both original overlays only when authorized; perform direct release readback and separate fresh-host acceptance as applicable; reconcile current status then pointer last."
+    }
+  ],
+  "publication": {
+    "status": "NOT_AUTHORIZED_IN_SPECIALIST_HANDOFF",
+    "plugin_mutations": 0,
+    "production_mutations": 0,
+    "host_acceptance": "NOT_TESTED",
+    "audio": "NOT_TESTED",
+    "current_pointer": "UNCHANGED",
+    "music_generation": false,
+    "credits": 0,
+    "paid_downloads": 0
+  },
+  "decision": "Original-specialist execution delivered; both exact original release bindings verified, patch candidate source acceptance only. Recommend no productive promotion yet until open source reconciliation and dual-release/host gates are resolved by Whole LYVRA. Private artifact can be resolved by exact filename in owner's Library."
+}
