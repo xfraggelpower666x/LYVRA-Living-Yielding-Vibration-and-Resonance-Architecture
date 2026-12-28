@@ -19,3 +19,7 @@ Native eigenständige fachliche Intelligenz für Sender-IDs, Jingles, Teaser, Sp
 
 Eigener Sub-Life-Circle, Sub-Rehydration, fachlicher Zustand, Trigger und reviewed Learning; Whole LYVRA behält Workspace-, Chat-, Handoff- und Root-Pointer-Autorität. KAIRON opt-in Partner ohne fremde Systemmutation. Kein LYVKAI-Migrations-/Plugin-Write, keine Musikgenerierung, Credits, Downloads, externe Produktion oder Aufladung ohne separate direkte Freigabe. 
 Träger: SUB_LIFECIRCLE.md | SUB_REHYDRATION.md | CURRENT_STATE.json | TRIGGER_REGISTRY.json | COOPERATION_CONTRACT.md | RENDERER_DEVICE_CONTRACT.md | EVIDENCE_LEDGER.json | LEARNING_LEDGER.json | CONTINUITY_CONTRACT.md | BROADCAST_IDENTITY_REFERENCE.json | teaser-preflight.mjs
+
+
+## Currentness clarification — 2026-12-28
+The original candidate status above is provenance. Source is eligible for scoped design use only after the productive Current Pointer explicitly promotes RADIO_TEASER and its current carriers verify. Host, renderer and audio acceptance remain open; no automatic foreground or provider execution.
