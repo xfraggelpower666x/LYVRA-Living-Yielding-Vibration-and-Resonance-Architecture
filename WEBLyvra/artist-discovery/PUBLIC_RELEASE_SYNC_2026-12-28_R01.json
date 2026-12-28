@@ -1,0 +1,67 @@
+{
+  "schema": "WEBLYVRA_ADDON_PUBLIC_RELEASE_SYNC_V1",
+  "status": "SOURCE_CANDIDATE_SCOPED_TEST_PASS_HOST_PENDING",
+  "date": "2026-12-28",
+  "scope": "WEBLYVRA_ADDON_ONLY",
+  "source_base_head": "56b70ed0e52cbd646b53d030025842b115121456",
+  "recovery_branch": "backup/lyvra-pre-addon-public-release-20261228-r01-56b70ed",
+  "recovery_head": "56b70ed0e52cbd646b53d030025842b115121456",
+  "suno_public_metadata": {
+    "account": "fraggelpower666",
+    "pages": 41,
+    "pagination": "CURSOR_EXHAUSTED",
+    "unique_finished_public_songs": 2013,
+    "retained": 779,
+    "added": 1234,
+    "missing_preexisting": 0,
+    "public_native_albums": 29,
+    "public_playlists": 4,
+    "added_playlists": 2,
+    "private_drafts_exported": 0,
+    "album_and_playlist_urls_distinct_from_song_urls": true,
+    "album_membership_counts": "PROVIDER_METADATA_NOT_DISTINCT_TRACK_ADDITIONS"
+  },
+  "soundcloud": {
+    "sets": 49,
+    "tracks": 205,
+    "unchanged": true
+  },
+  "counts": {
+    "songs": 2013,
+    "newSongs": 1234,
+    "albums": 29,
+    "playlists": 4,
+    "base": 2267,
+    "total": 2300
+  },
+  "source_validation": {
+    "old_song_objects_preserved": 779,
+    "old_discovery_rows_preserved": 1033,
+    "old_playlist_objects_preserved": 2,
+    "metadata_guard": "EXECUTED_PRIVATE_OPERATOR_GUARD_PUBLIC_ONLY",
+    "scoped_addon_integrity": "PASS_TEXT_SOURCE_AND_UI_STATIC_CONTRACTS",
+    "new_album_playlist_regression": "PASS",
+    "main_staging_pre_copy_checks": "PASS_UNCHANGED_MAIN_STAGING_SCRIPT",
+    "binary_artwork": "UNCHANGED_NOT_TRANSFERRED_OR_RETESTED",
+    "actual_browser": "NOT_TESTED",
+    "full_ci": "NOT_RUN",
+    "production_deployment": "NOT_INITIATED"
+  },
+  "other_scopes": {
+    "main_source_unchanged": true,
+    "cloudflare_config_unchanged": true,
+    "native_plugin_unchanged": true,
+    "foreign_systems_unchanged": true,
+    "main_recommendation": "NOT_REQUIRED_NO_MATERIAL_MAIN_SOURCE_IMPACT"
+  },
+  "publication": {
+    "commit_prefix": "[skip ci]",
+    "cloudflare_deploy_trigger": "SKIP_REQUESTED_PER_GITHUB_INTEGRATION_DOCUMENTATION",
+    "host_acceptance": "READBACK_PENDING"
+  },
+  "resource_policy": {
+    "additional_cost": 0,
+    "credits": 0,
+    "media_downloads": 0
+  }
+}

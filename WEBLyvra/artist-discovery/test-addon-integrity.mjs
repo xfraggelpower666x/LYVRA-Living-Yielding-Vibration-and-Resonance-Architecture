@@ -162,3 +162,21 @@ assert.equal(reconcileConfirmedVisibility(projected,[{...song,visibility:'privat
 assert.equal(reconcileConfirmedVisibility(projected,[{...song,visibility:'private',handle:'different'}],policy).removedCount,0);
 for(const token of ['data-discovery-provider','disco-overview','button.dataset.discoveryProvider','5.839 erfasste fertiggestellte Suno-Produktionen','5,839 observed completed Suno productions','21.11.2025','global deduplication not yet fully verified','Only public releases are linked.'])assert.ok(html.includes(token),token);
 console.log('PASS: historical aggregate, confirmed visibility and quick navigation contracts');
+
+// 2026-12-28: native public collections stay separate from the existing diskography/staging inventory.
+const sunoCatalog=JSON.parse(readFileSync(join(root,'data/suno-releases.json'),'utf8'));
+const collections=JSON.parse(html.match(/const sunoCollections=(\[[^;]*\]);\s*const discoItems=/s)[1]);
+assert.ok(suno.length>=2013,'protected 2013-song baseline regressed');
+assert.ok(sunoCatalog.albums.length>=29,'protected native public album baseline regressed');
+assert.ok(sunoCatalog.playlists.length>=4,'protected public playlist baseline regressed');
+const nativeAlbums=collections.filter(x=>x.type==='suno_album');
+const nativePlaylists=collections.filter(x=>x.type==='suno_playlist');
+assert.equal(nativeAlbums.length,sunoCatalog.albums.length);
+assert.equal(nativePlaylists.length,sunoCatalog.playlists.length);
+assert.equal(new Set([...entries,...collections].map(x=>x.url)).size,entries.length+collections.length);
+for(const x of nativeAlbums){assert.match(x.url,/^https:\/\/suno\.com\/album\/[a-f0-9-]{36}$/i);assert.ok(sunoCatalog.albums.some(a=>a.url===x.url&&a.title===x.title&&a.observed_song_count===x.track_count&&a.status==='public_native_album_readback'));}
+for(const x of nativePlaylists){assert.match(x.url,/^https:\/\/suno\.com\/playlist\/[a-f0-9-]{36}$/i);assert.ok(sunoCatalog.playlists.some(a=>a.url===x.url&&a.title===x.title));}
+assert.ok(nativeAlbums.some(x=>x.title==='RISE OF THE AI SYSTEMS'));
+assert.ok(nativePlaylists.some(x=>x.title==='Paradise City')&&nativePlaylists.some(x=>x.title==='Little Lyv'));
+for(const token of ['function discoveryInventory(key)','sunoCollections.filter(x=>x.type===key)','discoItems.filter(x=>x.provider===key)','w.count(Math.min(matches.length,discoState.limit),matches.length)',"['suno_album',w.nativeAlbums]","['suno_playlist',w.playlists]"])assert.ok(html.includes(token),token);
+console.log('PASS: native Suno albums/playlists separated, link counts and searchable bilingual categories verified');

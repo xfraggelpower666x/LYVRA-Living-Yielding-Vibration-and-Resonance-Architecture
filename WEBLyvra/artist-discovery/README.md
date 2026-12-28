@@ -1,5 +1,9 @@
 # WEBLyvra / Artist Discovery Add-on
 
+## Current public releases — 2026-12-28
+
+Full authorized read-only Suno pagination: **2,013 unique public finished song URLs** (41 pages, cursor exhausted), **1,234 additive new URLs**, all 779 previous URLs retained. Source inventory remains **49 SoundCloud sets + 205 SoundCloud tracks/mixes = 254**; the existing song/SoundCloud diskography is therefore **2,267 unique URLs**. Native published/public albums: **29** distinct album destinations; public playlists: **4** distinct destinations (2 new). They are separate first-class filter categories, not extra songs; all visible discovery destinations: **2,300**. RISE OF THE AI SYSTEMS is now published/public. Only public metadata and original URLs are exported; no private drafts, lyrics, provider tokens, audio or raw library responses. Existing platform links, historical statistical statements, source artwork, radio and DE/EN control are retained. The standalone ADDON source alone is changed; MAIN source, staging contract, plugins and native facets remain unchanged. Source verification is distinct from deployment and device acceptance. See `PUBLIC_RELEASE_SYNC_2026-12-28_R01.json`.
+
 ## Current additive Suno import — 2026-10-24
 
 The immutable workspace handoff `a35a5aee-8b41-4865-9caa-a4ca46dbd323` binds **12 directly observed unique Suno song URLs** from a public profile displaying a **462-song counter**. All 450 previously stored UUIDs are preserved. Current source inventory: **462 Suno + 45 SoundCloud sets + 122 SoundCloud tracks = 629 unique public discovery URLs**. The observed 200 recent profile links are not a complete independent reread of all 462. The 2026-10-22 figures below are retained as historical evidence; current public deployment must be independently checked against the exact release commit.
