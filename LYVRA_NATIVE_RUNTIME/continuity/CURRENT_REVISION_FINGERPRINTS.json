@@ -3833,5 +3833,89 @@
       "media_downloads": 0
     },
     "pointer_last": true
+  },
+  "weblyvra_addon_public_release_host_acceptance_20261228_r01": {
+    "status": "PRODUCTION_DEPLOYMENT_AND_CANONICAL_BROWSER_VERIFIED",
+    "scope": "WEBLYVRA_ADDON_ONLY",
+    "supersedes_status_of": "weblyvra_addon_public_release_sync_20261228_r01",
+    "base_head": "04a4e40d7e8c3abfa300a8074c26d9a44a030015",
+    "deployed_source_head": "04a4e40d7e8c3abfa300a8074c26d9a44a030015",
+    "body_commit": "93562e52348a8ddf4a8976e40ccd36475b9ba8b5",
+    "body_tree": "a4b2cc34514c1b68b8243e65d9a9f85b6c119f6d",
+    "recovery_branch": "backup/lyvra-pre-addon-host-acceptance-20261228-r01-04a4e40",
+    "bindings": {
+      "WEBLyvra/artist-discovery/PUBLIC_RELEASE_HOST_ACCEPTANCE_2026-12-28_R01.json": "d61688060b258053a0a707f3cf595c6ac1ca0295"
+    },
+    "deployed_source_bindings": {
+      "WEBLyvra/artist-discovery/data/suno-releases.json": "f9d59cc5b6de1f58cb1161bafc579330741c8458",
+      "WEBLyvra/artist-discovery/index.html": "74d8ff61a088490decf6e67129e703fb47a34078",
+      "WEBLyvra/artist-discovery/README.md": "2a431a80f388a4376e9058559f707ae603f680f2",
+      "WEBLyvra/artist-discovery/test-addon-integrity.mjs": "b7080b9fd62acb7c4878fca6b4e9a119d6d42d7b",
+      "WEBLyvra/artist-discovery/PUBLIC_RELEASE_SYNC_2026-12-28_R01.json": "367a7dc73034535fe5ffa429f17603d005880fbe"
+    },
+    "counts": {
+      "songs": 2013,
+      "newSongs": 1234,
+      "albums": 29,
+      "playlists": 4,
+      "base": 2267,
+      "total": 2300
+    },
+    "soundcloud": {
+      "sets": 49,
+      "tracks": 205
+    },
+    "production_deployment": {
+      "project": "weblyvra-live",
+      "id": "c5e24545-cc90-4de6-b7fd-dbb7712dd9b6",
+      "canonical_url": "https://weblyvra.666soundsdesign-broadcaster.com/artist-discovery/",
+      "source_head": "04a4e40d7e8c3abfa300a8074c26d9a44a030015",
+      "status": "SUCCESS",
+      "completed_utc": "2026-12-28T14:12:47.557379Z"
+    },
+    "independent_host": {
+      "status": "PASS",
+      "browser": "EDGE_DESKTOP",
+      "observed": {
+        "all": "40 von 2300 Einträgen",
+        "suno_tracks": "40 of 2013 entries",
+        "suno_albums": "29 von 29 Einträgen; 29 rendered album links",
+        "suno_playlists": "4 von 4 Einträgen",
+        "soundcloud": "40 of 254 entries",
+        "album_search": {
+          "query": "RISE OF THE AI SYSTEMS",
+          "result": "1 von 1 Einträgen",
+          "title_count": 40,
+          "url": "https://suno.com/album/7e88d500-4847-4855-9c67-744060c60d58"
+        },
+        "de_en": "PASS; German restored",
+        "console_errors": 0
+      },
+      "limitations": [
+        "No playback or third-party destinations opened",
+        "No physical iPhone, screenreader or full visual regression",
+        "Whole LYVRA host and runtime not retested"
+      ]
+    },
+    "regression": "CLOUDFLARE_STAGE_STATIC_RUNTIME_EXPLORERS_PASS; DESKTOP_CANONICAL_BROWSER_PASS",
+    "manifest_blob": "2287ec7480d79d37d29816a788ec3b293a3a28f0",
+    "registered_carrier_count": 338,
+    "critical_carrier_map_unchanged": true,
+    "other_carriers_not_rehashed": true,
+    "metadata_only": true,
+    "main_changed": false,
+    "cloudflare_config_changed": false,
+    "plugin_release_changed": false,
+    "foreign_mutation": false,
+    "whole_rehydration_acceptance": "NOT_RETESTED",
+    "resource_policy": {
+      "suno_credits_used": 0,
+      "media_downloads": 0,
+      "paid_services_ordered": 0,
+      "plan_changes": 0,
+      "existing_pages_builds": 1,
+      "billing_endpoint": "403 billing:read unavailable; exact billing/quota balance not verified"
+    },
+    "pointer_last": true
   }
 }
