@@ -1469,5 +1469,66 @@
     "source_head_before_coverage": "a9e33082e62a333606ba9cd2ab4dedb85f6b51ac",
     "recovery": "lyvra-recovery-pre-littlelyv-closeout-20261022-r03",
     "no_host_pass_claim": true
+  },
+  "radio_teaser_candidate_20261228": {
+    "status": "SOURCE_CANDIDATE_READBACK_VERIFIED_NOT_CURRENT",
+    "base_commit": "45545645c18126fc459000804f2862d1848f92b1",
+    "body_commit": "a78466cab9b33b6495bed0da74252ede1dac4664",
+    "backup_branch": "backup/lyvra-pre-radio-teaser-20261228-4554564",
+    "candidate_branch": "candidate/lyvra-radio-teaser-20261228-4554564",
+    "scope": "RADIO_TEASER",
+    "paths": [
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/FACET_CONTRACT.md",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_LIFECIRCLE.md",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_REHYDRATION.md",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CURRENT_STATE.json",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/TRIGGER_REGISTRY.json",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/COOPERATION_CONTRACT.md",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/RENDERER_DEVICE_CONTRACT.md",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/EVIDENCE_LEDGER.json",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/LEARNING_LEDGER.json",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CONTINUITY_CONTRACT.md",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/BROADCAST_IDENTITY_REFERENCE.json",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.mjs"
+    ],
+    "verified_blobs": {
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/FACET_CONTRACT.md": "2c1e313fcefb566a2d152889784128395e35a03a",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_LIFECIRCLE.md": "96cb812167dfc978c8228fd01acad6ffd7c4071f",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/SUB_REHYDRATION.md": "7c17d63d51ceb4367b21b3c79ecf153e537407ca",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CURRENT_STATE.json": "ff7ad5a5582e85d14254dfd8d2bc8aa98e659359",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/TRIGGER_REGISTRY.json": "40fc6c8848569d8a847a97a16e715478eb6bf1bf",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/COOPERATION_CONTRACT.md": "0b315eb9b740d5db0aa65f1e3af2d97a27444056",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/RENDERER_DEVICE_CONTRACT.md": "8245b87f26fc97f657317c0166720f01e663b8d3",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/EVIDENCE_LEDGER.json": "93602e18179204ac02d0e957dc0ac8023f9c8fb4",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/LEARNING_LEDGER.json": "d32897ffae63d96e4bd9ae8995cb668295bc09bf",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/CONTINUITY_CONTRACT.md": "6aa2582c5d68854aa52acaf883ff43756d5b423a",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/BROADCAST_IDENTITY_REFERENCE.json": "f2a798573be50be74d2626c936df2450e7b17def",
+      "LYVRA_NATIVE_RUNTIME/facets/radio_teaser/teaser-preflight.mjs": "468ded98e39fb90d6d8c2a95ad0c3ca760db16c5",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_SUB_LIFECIRCLE_REGISTRY.md": "ea92c519aa83ed242ef6bb8a575a67e3d5b09859",
+      "LYVRA_NATIVE_RUNTIME/current/governance/FACET_FOREGROUND_NAVIGATION.md": "f375536ad6d4dadfcff4c4b3af135c9862bc0b22",
+      "LYVRA_NATIVE_RUNTIME/current/governance/SHARED_DAEMON_LIFECIRCLE_REHYDRATION.md": "d170d0f705858c863f4e0b44c7cbdef70cf7e4e6",
+      "LYVRA_NATIVE_RUNTIME/dashboard/INTERNAL_DASHBOARD_CONTRACT.md": "8bfb20d7e4f68374418e879a5a5fb2542056900c",
+      "LYVRA_NATIVE_RUNTIME/current/repository/REPOSITORY_TOPOLOGY.json": "385e39423bf09ebc060ec6883332d9a8a85a9698"
+    },
+    "source_readback": "17/17",
+    "peer_and_pointer_readback": "9/9",
+    "design_preflight": "6/6 EXPECTED OUTCOMES; NOT AUDIO OR HOST",
+    "original_peer_contracts_preserved": true,
+    "plugin_native": {
+      "version": "0.1.100",
+      "release": "VERIFIED",
+      "radio_teaser_entrypoint": "ABSENT_IN_FOUR_READ_SKILLS",
+      "publication": "WRITE_BLOCKED"
+    },
+    "plugin_alive": {
+      "current_release": "NOT_DIRECTLY_RESOLVED",
+      "publication": "WRITE_BLOCKED"
+    },
+    "specialist_gate": "ORIGINAL_CODING_PROFI_PARTICIPATION_NOT_EXECUTED",
+    "pointer_status": "UNCHANGED_NOT_PROMOTED",
+    "cost": "ZERO-ZERO-ZERO",
+    "next": "Resolve original Coding Profi cooperation, inspect both original plugin releases, implement/verify entrypoint parity, reconcile candidate with current HEAD, run affected host acceptance, metadata refresh, Current Pointer last.",
+    "coverage": "AFFECTED_SCOPE_SOURCE_CANDIDATE_ONLY",
+    "whole_host_pass": false
   }
 }
