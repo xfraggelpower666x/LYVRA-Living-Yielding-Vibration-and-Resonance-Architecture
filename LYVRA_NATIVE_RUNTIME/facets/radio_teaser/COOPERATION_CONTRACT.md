@@ -12,3 +12,7 @@ Verträge bei Bedarf aktuell lesen; Resultate sind Evidenz/Designvorschläge, ke
 | KAIRON | ausdrücklich erlaubter fachlicher Vorschlag → Resonanz-/Arrangementperspektive | Keine fremde Autoaktivierung, Fremdmutation, Merge | Nur nach verifizierter aktueller Partner-Authority |
 
 STUDIO 2 erhält bei einer echten Projektoperation native Studio-Zuständigkeit für den konkreten Eingriff; Radio Teaser behält Ziel und fachliche Evaluierung. Separate Planung, autorisierte Ausführung, Readback und Lernentscheidung.
+
+
+## Currentness clarification — 2026-12-28
+The original candidate status above is provenance. Source is eligible for scoped design use only after the productive Current Pointer explicitly promotes RADIO_TEASER and its current carriers verify. Host, renderer and audio acceptance remain open; no automatic foreground or provider execution.
