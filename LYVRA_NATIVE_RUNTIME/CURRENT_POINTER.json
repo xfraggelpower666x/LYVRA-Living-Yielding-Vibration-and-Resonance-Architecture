@@ -10576,5 +10576,71 @@
     "pointer_last": true,
     "mutation_after_pointer": "FORBIDDEN",
     "whole_host_pass": false
+  },
+  "weblyvra_addon_public_release_sync_20261228_r01": {
+    "status": "CURRENT_SOURCE_VERIFIED_WEBLYVRA_ADDON_HOST_READBACK_PENDING",
+    "scope": "WEBLYVRA_ADDON_ONLY",
+    "base_head": "56b70ed0e52cbd646b53d030025842b115121456",
+    "body_commit": "b83a1728597505940b7cbcf905d44f250df23278",
+    "body_tree": "34d86b57182836253c7258c26f99de381b68fa2d",
+    "recovery_branch": "backup/lyvra-pre-addon-public-release-20261228-r01-56b70ed",
+    "bindings": {
+      "WEBLyvra/artist-discovery/data/suno-releases.json": "f9d59cc5b6de1f58cb1161bafc579330741c8458",
+      "WEBLyvra/artist-discovery/index.html": "74d8ff61a088490decf6e67129e703fb47a34078",
+      "WEBLyvra/artist-discovery/README.md": "2a431a80f388a4376e9058559f707ae603f680f2",
+      "WEBLyvra/artist-discovery/test-addon-integrity.mjs": "b7080b9fd62acb7c4878fca6b4e9a119d6d42d7b",
+      "WEBLyvra/artist-discovery/PUBLIC_RELEASE_SYNC_2026-12-28_R01.json": "367a7dc73034535fe5ffa429f17603d005880fbe"
+    },
+    "counts": {
+      "songs": 2013,
+      "newSongs": 1234,
+      "albums": 29,
+      "playlists": 4,
+      "base": 2267,
+      "total": 2300
+    },
+    "soundcloud": {
+      "sets": 49,
+      "tracks": 205
+    },
+    "metadata_scan": {
+      "public_finished_songs": 2013,
+      "retained_previous": 779,
+      "new": 1234,
+      "pages": 41,
+      "pagination": "CURSOR_EXHAUSTED",
+      "album_public": 29,
+      "playlist_public": 4
+    },
+    "source_validation": "EXACT_BODY_COMMIT_TREE_AND_5_OF_5_SOURCE_BLOB_BYTE_READBACK_PASS",
+    "regression": "SCOPED_TEXT_SOURCE_UI_STATIC_AND_EXISTING_MAIN_STAGING_PRE_COPY_PASS",
+    "binary_asset_test": "NOT_RETESTED_UNCHANGED",
+    "full_ci": "NOT_RUN",
+    "production_deployment": "NOT_INITIATED_SKIP_CI_PREFIX",
+    "independent_host": "READBACK_PENDING",
+    "main_changed": false,
+    "cloudflare_config_changed": false,
+    "plugin_release_changed": false,
+    "foreign_mutation": false,
+    "main_recommendation": "NOT_REQUIRED_NO_MATERIAL_MAIN_SOURCE_IMPACT",
+    "registered_carrier_count": 338,
+    "critical_carrier_map_unchanged": true,
+    "other_carriers_not_rehashed": true,
+    "whole_rehydration_acceptance": "NOT_RETESTED",
+    "resource_policy": {
+      "additional_cost": 0,
+      "credits": 0,
+      "media_downloads": 0
+    },
+    "pointer_last": true,
+    "registry_commit": "dd4d79d148c366348ff8a960b551bdeb1ee21d05",
+    "fingerprint_registry_blob": "1b9ebac9e92cca2f692974cdb47ac33027200445",
+    "manifest_blob": "2287ec7480d79d37d29816a788ec3b293a3a28f0",
+    "manifest_unchanged": true,
+    "pre_pointer_head": "dd4d79d148c366348ff8a960b551bdeb1ee21d05",
+    "pre_pointer_tree": "a1f86280bd6bb3e106a9ca7d94b0d6f97cd9beea",
+    "return_anchor": "WEBLYVRA_ADDON_PUBLIC_RELEASE_2300_DEPLOY_AND_CANONICAL_HOST_ACCEPTANCE",
+    "newer_valid_evolution_preserved": true,
+    "mutation_after_pointer": "FORBIDDEN"
   }
 }
