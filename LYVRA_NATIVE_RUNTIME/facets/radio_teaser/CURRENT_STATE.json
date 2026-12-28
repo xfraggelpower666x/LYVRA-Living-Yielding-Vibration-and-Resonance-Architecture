@@ -1,7 +1,7 @@
 {
   "facet_id": "RADIO_TEASER",
   "parent": "WHOLE_LYVRA",
-  "status": "SOURCE_CANDIDATE_NOT_CURRENT",
+  "status": "SOURCE_VERIFIED_ELIGIBLE_ONLY_AFTER_PRODUCTIVE_POINTER_PROMOTION",
   "base_commit": "45545645c18126fc459000804f2862d1848f92b1",
   "foreground": "NOT_AUTOACTIVATED",
   "authority": "LYVRA_ONLY",
@@ -11,13 +11,14 @@
   "device_scope": "EVIDENCE_REQUIRED",
   "initial_use_case": "666SOUNDsDESIGn WebRadio",
   "gates": {
-    "source": "CANDIDATE",
-    "native_plugin_parity": "WRITE_BLOCKED",
-    "alive_plugin_parity": "WRITE_BLOCKED",
+    "source": "VERIFIED_DESIGN_ONLY",
+    "native_plugin_parity": "DIRECT_RELEASE_CONTENT_READBACK_VERIFIED",
+    "alive_plugin_parity": "DIRECT_RELEASE_CONTENT_READBACK_VERIFIED",
     "fresh_host": "NOT_TESTED",
     "audio": "NOT_TESTED",
     "renderer_exact_duration": "OPEN",
-    "spoken_word_fidelity": "OPEN"
+    "spoken_word_fidelity": "DESIGN_VALIDATOR_VERIFIED_ACTUAL_AUDIO_OPEN"
   },
-  "no_cross_system_merge": true
+  "no_cross_system_merge": true,
+  "previous_status": "SOURCE_CANDIDATE_NOT_CURRENT"
 }
