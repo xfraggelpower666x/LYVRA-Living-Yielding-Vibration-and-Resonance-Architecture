@@ -3734,5 +3734,95 @@
     "not_whole_default": true,
     "prior_candidate": "radio_teaser_candidate_20261228 retained as historical evidence",
     "cost": "ZERO-ZERO-ZERO"
+  },
+  "lyvkai_repository_reconciliation_20261228": {
+    "status": "VERIFIED_SCOPE_RELATIONAL_SOURCE_AND_PLUGIN_IMPACT",
+    "base_head": "81477a4d86681a1ed7bafbb1d9958ea67663ef98",
+    "backup_branch": "backup/lyvra-pre-lyvkai-authority-reconciliation-20261228-81477a4",
+    "relation": {
+      "status": "VERIFIED_INDEPENDENT_NATIVE_CURRENT_RELATIONAL_REFERENCE_ONLY",
+      "namespace": "LYVKAI",
+      "repository": "xfraggelpower666x/LYVKAI-MUSICINTELLIGENZ-BUNDLE",
+      "branch": "666SOUNDsDESIGn",
+      "pointer": "CURRENT_POINTER.json",
+      "observed_head": "9897c9fb987bed46d7c9c478c6ac88413c9c7a53",
+      "observed_pointer_blob": "b562d13af5250c272753afef0a45ecca632bd06b",
+      "manifest": {
+        "path": "NATIVE/REHYDRATION_MANIFEST.json",
+        "blob": "38bc1153bfa6c050c1fc7b62fd86988a4033b044"
+      },
+      "observed_version": "1.0.21",
+      "observed_release_id": "splugrel_6b3219fbed8081919b1a751e7405f198",
+      "release_receipt": {
+        "path": "RELEASES/1.0.21/RELEASE_RECEIPT.json",
+        "blob": "407f8bf290605ee71f3e434848e9c8495cb55a40"
+      },
+      "source_manifest": {
+        "path": "RELEASES/1.0.21/SOURCE_MANIFEST.json",
+        "blob": "36d4ca8bbc8b115387345ac5be50f95531e0d504"
+      },
+      "relocation_contract": {
+        "path": "MIGRATION/RELOCATION_CONTRACT.json",
+        "blob": "6da0cb4af4e8ece20c7e83b914eaf84470fa5578"
+      },
+      "old_vault": {
+        "repository": "xfraggelpower666x/LYVRA-PRIVATE-VAULT",
+        "scope": "LYVKAI_PATHS_ONLY",
+        "status": "RELOCATED_HISTORY_ONLY",
+        "retirement_commit": "92e88b3162fbfff888044419ec9c99ab309c3831",
+        "notice_blob": "253cdcaf066f691f2f6a0cbee08cd7a155aed54e"
+      },
+      "authority": "LYVKAI_ONLY",
+      "LYVRA_authority": "WHOLE_LYVRA_ONLY",
+      "resolution": "Resolve fresh LYVKAI branch HEAD and Current pointer only when directly relevant to the authorized LYVRA work; observed version and HEAD are evidence, not permanent pins.",
+      "foreign_write": false,
+      "foreign_autoactivation": false,
+      "provider_dispatch": false,
+      "identity_merge": false,
+      "learning_merge": false,
+      "workspace_selectable": false,
+      "facet": false,
+      "host_acceptance": "NOT_OBSERVED",
+      "historical_release_witnesses": [
+        "lyvkai_106_scoped_release_binding_20261211",
+        "lyvkai_107_scoped_release_binding_20261216",
+        "lyvkai_108_scoped_release_binding_20261217"
+      ],
+      "history_status": "Retained as time-bound release evidence; not LYVKAI Current authority. Other vault paths and recovery roles unaffected."
+    },
+    "source_bindings": {
+      "LYVRA_NATIVE_RUNTIME/current/repository/REPOSITORY_TOPOLOGY.json": "82449815e5faae404151776ba898852d3c81a9dc",
+      "LYVRA_NATIVE_RUNTIME/current/governance/REPO_NATIVE_WRITE_GOVERNANCE.md": "221f2f231922e3b10ec8fdaafe04fc93dd0396b5"
+    },
+    "base_tree": "987ff9240f9f4365eb37ad3abf1234e3b0fb924c",
+    "base_registry_matches": "338/338",
+    "lyvkai_manifest_tree_matches": "137/137",
+    "native_manifest_domain_sources": "124 unique paths; direct text reads for all required paths; binary bindings verified by tree",
+    "plugin_parity": {
+      "native": {
+        "version": "0.1.101",
+        "release_id": "splugrel_6b321d4166148191a019a7314f6fc57d",
+        "text_files_read": 44
+      },
+      "alive": {
+        "version": "0.13.97",
+        "release_id": "splugrel_6b321d4e81088191a799e7c2216e6dc1",
+        "text_files_read": 46
+      },
+      "old_lyvkai_locator_matches": 0,
+      "release_required": false,
+      "release_changed": false,
+      "independent_fresh_host": "NOT_TESTED"
+    },
+    "regression": {
+      "relational_assertions": 17,
+      "radio_teaser_node": "15/15 exact current test+implementation blobs",
+      "non_scope_changes": "NONE_EXPECTED_FINAL_TREE_CHECK"
+    },
+    "required_order_unchanged": true,
+    "all_native_facets_preserved": true,
+    "foreign_writes": false,
+    "no_autoactivation": true,
+    "cost": "ZERO-ZERO-ZERO"
   }
 }
